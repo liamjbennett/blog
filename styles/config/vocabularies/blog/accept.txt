@@ -160,6 +160,7 @@ vCloud
 [Yy]ou[Tt]ube?s?
 [Cc]o[Ww]ork
 OpenShift
+Boox
 
 # Abbreviations
 ADRs?
@@ -305,6 +306,7 @@ Windows_scheduled_task
 [Rr]unbooks?
 [Hh]yperscalers?
 delegator
+Entra
 
 # Informal language
 [Cc]leanup
