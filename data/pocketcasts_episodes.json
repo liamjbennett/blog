@@ -1,38 +1,56 @@
 [
   {
+    "show": "Acquired",
+    "episode": "LEGO",
+    "url": "https://pscrb.fm/rss/p/media.transistor.fm/4ee1874c/0e5413b4.mp3",
+    "duration": "4:01:23"
+  },
+  {
+    "show": "Arrested DevOps",
+    "episode": "WTF Is Going On with Marino Wijay",
+    "url": "https://media.blubrry.com/arresteddevops/content.blubrry.com/arresteddevops/arrested-devops-podcast-episode208.mp3",
+    "duration": "36:09"
+  },
+  {
     "show": "Ignore That Feeling with Fern Brady and Alison Spittle",
-    "episode": "Being agents of the patriarchy and Lars von Trier\u2019s Nymphomaniac",
-    "url": "https://sphinx.acast.com/p/open/s/694c1ed009314afbec95a3a6/e/6a9ada892a7730b896505e55/media.mp3",
-    "duration": "46:38"
+    "episode": "Are there too many comedians now?",
+    "url": "https://sphinx.acast.com/p/open/s/694c1ed009314afbec95a3a6/e/6b169c128bb2c8f3b035a82c/media.mp3",
+    "duration": "45:33"
   },
   {
     "show": "Last Week In AWS Podcast",
-    "episode": "Claude Fable 5.1 and Other Bedtime Stories",
-    "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/5bebeaef/557c5267.mp3",
-    "duration": "5:45"
+    "episode": "A re:Invent Wrapup",
+    "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/89b59d4c/71b4df09.mp3",
+    "duration": "3:27"
   },
   {
     "show": "Off Menu with Ed Gamble and James Acaster",
-    "episode": "Jacqueline Novak",
-    "url": "https://sphinx.acast.com/p/acast/s/offmenu/e/6a9ee1bcf8f4d42589de2a05/media.mp3",
-    "duration": "1:19:51"
+    "episode": "Bill Bailey (Christmas Special)",
+    "url": "https://sphinx.acast.com/p/acast/s/offmenu/e/6b0436102e1921ea66cdb3ef/media.mp3",
+    "duration": "1:19:11"
   },
   {
     "show": "Risky Business",
-    "episode": "Risky Business #851 -- Agents are just ones and zeros, and tigers are just atoms",
-    "url": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB851.mp3",
-    "duration": "58:38"
+    "episode": "Risky Business #863 -- Live from the apocalypse",
+    "url": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB863.mp3",
+    "duration": "1:03:21"
   },
   {
     "show": "The Rest Is Entertainment",
-    "episode": "Strictly Hosts Exclusive: The Biggest Job In TV?",
-    "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT1415018609.mp3",
-    "duration": "52:55"
+    "episode": "Spotify Wrapped: A Conspiracy?",
+    "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT8575014854.mp3",
+    "duration": "30:59"
   },
   {
     "show": "The Rest Is Entertainment",
-    "episode": "Have We Found The New Kardashians?",
-    "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT5561814924.mp3",
-    "duration": "1:01:38"
+    "episode": "Who Should Pay to Save the BBC?",
+    "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT8873638990.mp3",
+    "duration": "55:03"
+  },
+  {
+    "show": "Wrong Turns with Jameela Jamil",
+    "episode": "Rhys Darby and Jenny Zigrino",
+    "url": "https://pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/18/rss.art19.com/episodes/6a4a24fe-6a4c-4e56-9a1b-06c8d772a04d.mp3?rss_browser=BAhJIhFQb2NrZXQgQ2FzdHMGOgZFVA%3D%3D--9a7540b1738e8dccad5621cba5faeb89fdae34ca",
+    "duration": "50:46"
   }
 ]

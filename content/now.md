@@ -19,11 +19,14 @@ Writing all the time (see: [writing](/pages#writing))
 
 ## Reading
 
-{{< bookcover src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1645792082i/60493708.jpg" title="36 Streets" url="https://www.goodreads.com/en/book/show/60493708-36-streets" >}}
+{{< bookcover src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1752514552i/6088007.jpg" title="Neuromancer" url="https://www.goodreads.com/en/book/show/6088007-neuromancer" >}}
 
 ## Watching
 
-{{< bookcover src="https://m.media-amazon.com/images/M/MV5BMDkxOTA2MGMtNjI1NC00ZWU1LWIzM2QtZDU5ZGM4ODczNjcxXkEyXkFqcGc@._V1_.jpg" title="Steal" url="https://www.imdb.com/title/tt32499731/" >}}
+{{< bookcovergrid >}}
+{{< bookcover src="https://m.media-amazon.com/images/M/MV5BNWJhMTg4NTItYzNhYy00ZDViLTk0NTAtOGMyZTE4YWUxZmM3XkEyXkFqcGc@._V1_.jpg" title="Station Eleven" url="https://www.imdb.com/title/tt10574236/" >}}
+{{< bookcover src="https://m.media-amazon.com/images/M/MV5BMTU4YTgzNDMtMDM0OC00NzRiLWE2MDgtZjRiMmM3ZTU3ZmJkXkEyXkFqcGc@._V1_.jpg" title="The Resident - S03" url="https://www.imdb.com/title/tt6483832/" >}}
+{{< /bookcovergrid >}}
 
 ## Listening
 
@@ -34,4 +37,4 @@ Writing all the time (see: [writing](/pages#writing))
 {{< spotify url="https://open.spotify.com/playlist/7dd6lGDBBm2f7fs3lPlNEu" title="Spotify Listening" height="370" >}}
 
 ---
-Last Updated: 12-Sep-2026
+Last Updated: 12-Dec-2026
