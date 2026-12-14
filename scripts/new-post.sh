@@ -1,10 +1,10 @@
 #!/bin/bash
 
-# Directory for posts
-POST_DIR="content/posts"
-
 # Get today's date
 TODAY=$(date +%Y-%m-%d)
+
+# Directory for posts
+POST_DIR="content/posts/${TODAY%%-*}"
 
 # Check if title was provided
 if [ -z "$1" ]; then
@@ -22,6 +22,12 @@ SLUG=$(echo "$TITLE" | tr '[:upper:]' '[:lower:]' | sed -E 's/[^a-z0-9]+/-/g' | 
 
 # Filename format: YYYY-MM-DD-title.md
 FILENAME="${POST_DIR}/${TODAY}-${SLUG}.md"
+
+# Ensure the directory for this year's posts exists
+if ! mkdir -p "$POST_DIR"; then
+  echo "❌ Error: Could not create post directory: $POST_DIR" >&2
+  exit 1
+fi
 
 # Create the markdown file with frontmatter
 cat > "$FILENAME" <<EOF
