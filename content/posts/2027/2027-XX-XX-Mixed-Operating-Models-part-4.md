@@ -17,8 +17,8 @@ aliases:
 
 ## DevOps vs ITIL - Working together with thoughtful consideration
 
-- preparing to change Change
-- avoiding CAB theater. Retrospective on CABs (yo dog I heard you like meetings about meetings!)
+- preparing to manage change
+- avoiding CAB theatre. Retrospective on CAB meetings (yo dog I heard you like meetings about meetings!)
 - stopping the beast eating the org - defining scope and defining normal change
 - Tools do help
 
