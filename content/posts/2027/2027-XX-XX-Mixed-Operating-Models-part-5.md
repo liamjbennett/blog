@@ -1,7 +1,7 @@
 ---
 author: "liamjbennett"
 title: "Mixed Operating Models - part 5"
-date: "2027-XX-XX"
+date: "2027-01-01"
 description: ""
 tags: [""]
 ShowToc: false

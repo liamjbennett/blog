@@ -1,7 +1,7 @@
 ---
 author: "liamjbennett"
 title: "5 Clouds in 5 Days"
-date: "2027-XX-XX"
+date: "2027-01-01"
 description: ""
 tags: [""]
 ShowToc: false

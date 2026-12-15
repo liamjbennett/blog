@@ -1,7 +1,7 @@
 ---
 author: "liamjbennett"
 title: "Portfolio Strategy and Gameplay"
-date: "2027-XX-XX"
+date: "2027-01-01"
 description: ""
 tags: [""]
 ShowToc: false
