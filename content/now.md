@@ -37,4 +37,4 @@ Writing all the time (see: [writing](/pages#writing))
 {{< spotify url="https://open.spotify.com/playlist/7dd6lGDBBm2f7fs3lPlNEu" title="Spotify Listening" height="370" >}}
 
 ---
-Last Updated: 12-Dec-2026
+Last Updated: 15-Dec-2026

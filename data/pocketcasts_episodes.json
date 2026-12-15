@@ -15,7 +15,13 @@
     "show": "Ignore That Feeling with Fern Brady and Alison Spittle",
     "episode": "Are there too many comedians now?",
     "url": "https://sphinx.acast.com/p/open/s/694c1ed009314afbec95a3a6/e/6b169c128bb2c8f3b035a82c/media.mp3",
-    "duration": "45:33"
+    "duration": "38:55"
+  },
+  {
+    "show": "Last Week In AWS Podcast",
+    "episode": "No-Reply Newsletters Can Get Out of the Way",
+    "url": "https://dts.podtrac.com/redirect.mp3/media.transistor.fm/3b4adb9e/164f0848.mp3",
+    "duration": "4:51"
   },
   {
     "show": "Last Week In AWS Podcast",
@@ -27,7 +33,7 @@
     "show": "Off Menu with Ed Gamble and James Acaster",
     "episode": "Bill Bailey (Christmas Special)",
     "url": "https://sphinx.acast.com/p/acast/s/offmenu/e/6b0436102e1921ea66cdb3ef/media.mp3",
-    "duration": "1:19:11"
+    "duration": "1:17:04"
   },
   {
     "show": "Risky Business",
@@ -37,20 +43,32 @@
   },
   {
     "show": "The Rest Is Entertainment",
+    "episode": "Social Media - The New Cigarettes?",
+    "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT1069499335.mp3",
+    "duration": "55:12"
+  },
+  {
+    "show": "The Rest Is Entertainment",
     "episode": "Spotify Wrapped: A Conspiracy?",
     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT8575014854.mp3",
-    "duration": "30:59"
+    "duration": "28:00"
   },
   {
     "show": "The Rest Is Entertainment",
     "episode": "Who Should Pay to Save the BBC?",
     "url": "https://pdst.fm/e/traffic.megaphone.fm/GLT8873638990.mp3",
-    "duration": "55:03"
+    "duration": "51:59"
+  },
+  {
+    "show": "Unknown Podcast",
+    "episode": "Which Chatbot Is the Best Secret Santa? + Updates on Jensen, Math and Meta",
+    "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-143588/npr.simplecastaudio.com/af4ad3f4-8915-48de-8722-fbf6b9409a6b/episodes/18351166-7d02-4a28-9c41-026a7c6435ce/audio/128/default.mp3?awCollectionId=af4ad3f4-8915-48de-8722-fbf6b9409a6b&awEpisodeId=18351166-7d02-4a28-9c41-026a7c6435ce&feed=QbdJo2GN&t=podcast&e=nx-s1-6072476&p=g-s1-143588&d=3437&size=54996785",
+    "duration": "1:01:32"
   },
   {
     "show": "Wrong Turns with Jameela Jamil",
     "episode": "Rhys Darby and Jenny Zigrino",
     "url": "https://pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/18/rss.art19.com/episodes/6a4a24fe-6a4c-4e56-9a1b-06c8d772a04d.mp3?rss_browser=BAhJIhFQb2NrZXQgQ2FzdHMGOgZFVA%3D%3D--9a7540b1738e8dccad5621cba5faeb89fdae34ca",
-    "duration": "50:46"
+    "duration": "46:48"
   }
 ]
