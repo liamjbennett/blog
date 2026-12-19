@@ -3,7 +3,8 @@
 
 Task names are sent to IMDb's suggestion service, and the first title match is
 selected automatically. Markdown is written to standard output. The Todoist
-token is read from op://Personal/Todoist/token.
+token is read from op://Personal/Todoist/token. Multiple seasons of the same
+show are combined in ascending order.
 """
 
 from __future__ import annotations
@@ -135,6 +136,28 @@ def format_item(name: str, url: str) -> str:
     return f"* [{escaped_name}]({url})"
 
 
+def group_seasons(tasks: list[str]) -> list[str]:
+    grouped = []
+    show_indexes = {}
+    seasons_by_show = {}
+    for task in tasks:
+        suffix = SEASON_SUFFIX.search(task)
+        if not suffix:
+            grouped.append(task)
+            continue
+        title = task[:suffix.start()].strip()
+        seasons = {int(number) for number in re.findall(r"S(\d+)", suffix.group(), re.IGNORECASE)}
+        if title not in show_indexes:
+            show_indexes[title] = len(grouped)
+            seasons_by_show[title] = seasons
+            grouped.append(task)
+        else:
+            seasons_by_show[title].update(seasons)
+            season_labels = (f"S{season:02d}" for season in sorted(seasons_by_show[title]))
+            grouped[show_indexes[title]] = f"{title} - {'+'.join(season_labels)}"
+    return grouped
+
+
 def main() -> int:
     argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter).parse_args()
     try:
@@ -145,7 +168,7 @@ def main() -> int:
         if not tasks:
             print("No completed TV & Films tasks in the last 7 days.", file=sys.stderr)
             return 0
-        lines = [format_item(name, choose_imdb_url(name)) for name in tasks]
+        lines = [format_item(name, choose_imdb_url(name)) for name in group_seasons(tasks)]
         print("\n".join(lines))
         return 0
     except RuntimeError as error:

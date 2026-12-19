@@ -61,6 +61,21 @@ class WatchingHistoryTests(unittest.TestCase):
             r"* [Title \[US\] - S01](https://www.imdb.com/title/tt123/)",
         )
 
+    def test_group_seasons_sorts_and_deduplicates_without_reordering_other_tasks(self):
+        self.assertEqual(
+            history.group_seasons([
+                "Example - S10", "Film", "Other - S01", "Example - S04 & S05",
+                "Example - s5", "Example 2 - S01", "Example - S02",
+            ]),
+            ["Example - S02+S04+S05+S10", "Film", "Other - S01", "Example 2 - S01"],
+        )
+
+    def test_group_seasons_preserves_single_entries(self):
+        self.assertEqual(
+            history.group_seasons(["Example – S01, S02", "Film", "Example"]),
+            ["Example – S01, S02", "Film", "Example"],
+        )
+
     def test_main_outputs_only_markdown(self):
         output, errors = io.StringIO(), io.StringIO()
         with (
@@ -75,6 +90,20 @@ class WatchingHistoryTests(unittest.TestCase):
             self.assertEqual(history.main(), 0)
         self.assertEqual(output.getvalue(), "* [Example - S01](https://www.imdb.com/title/tt123/)\n")
         self.assertEqual(errors.getvalue(), "")
+
+    def test_main_combines_seasons_before_imdb_lookup(self):
+        output = io.StringIO()
+        with (
+            patch.object(sys, "argv", ["tv_watching_history.py"]),
+            patch.object(history, "get_token", return_value="token"),
+            patch.object(history, "get_project_id", return_value="project"),
+            patch.object(history, "get_completed_tasks", return_value=["The Resident - S05", "The Resident - S04"]),
+            patch.object(history, "search_imdb", return_value=[{"id": "tt6483832", "l": "The Resident"}]) as search,
+            contextlib.redirect_stdout(output),
+        ):
+            self.assertEqual(history.main(), 0)
+        self.assertEqual(output.getvalue(), "* [The Resident - S04+S05](https://www.imdb.com/title/tt6483832/)\n")
+        search.assert_called_once_with("The Resident")
 
 
 if __name__ == "__main__":
