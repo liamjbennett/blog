@@ -15,6 +15,9 @@ categories:
 * Update pages to use internet archive links
 * Add additional rss feeds for snippets
 
+## December 2026
+* Added weeknotes and snippets to the homepage.
+
 ## May 2026
 * Creating snippets from Readwise bookmarks
 
