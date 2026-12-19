@@ -409,18 +409,22 @@
   },
   "2024-10-12": {
     "https://www.goodreads.com/book/show/33369254-the-manager-s-path": {
+      "closest_to_post_date": true,
       "timestamp": "20241111143803",
       "url": "https://web.archive.org/web/20241111143803/https://www.goodreads.com/book/show/33369254-the-manager-s-path"
     },
     "https://www.goodreads.com/book/show/35747076-accelerate": {
+      "closest_to_post_date": true,
       "timestamp": "20240917193548",
       "url": "https://web.archive.org/web/20240917193548/https://www.goodreads.com/book/show/35747076-accelerate"
     },
     "https://www.goodreads.com/book/show/44135420-team-topologies": {
+      "closest_to_post_date": true,
       "timestamp": "20240928211922",
       "url": "https://web.archive.org/web/20240928211922/https://www.goodreads.com/book/show/44135420-team-topologies"
     },
     "https://www.goodreads.com/book/show/58330567-atlas-of-the-heart": {
+      "closest_to_post_date": true,
       "timestamp": "20240926144706",
       "url": "https://web.archive.org/web/20240926144706/https://www.goodreads.com/book/show/58330567-atlas-of-the-heart"
     },
@@ -1218,8 +1222,14 @@
       "url": "https://web.archive.org/web/20260119011045/https://www.imdb.com/title/tt0163025"
     },
     "https://www.imdb.com/title/tt0369610/": {
+      "closest_to_post_date": true,
       "timestamp": "20251216214122",
       "url": "https://web.archive.org/web/20251216214122/https://www.imdb.com/title/tt0369610/"
+    },
+    "https://www.imdb.com/title/tt35624850/": {
+      "closest_to_post_date": true,
+      "timestamp": "20251115180542",
+      "url": "https://web.archive.org/web/20251115180542/https://www.imdb.com/title/tt35624850"
     },
     "https://www.imdb.com/title/tt4881806/": {
       "closest_to_post_date": true,
@@ -1237,6 +1247,11 @@
       "closest_to_post_date": true,
       "timestamp": "20251106073031",
       "url": "https://web.archive.org/web/20251106073031/https://www.imdb.com/title/tt32138566/"
+    },
+    "https://www.imdb.com/title/tt39267615/": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219170302",
+      "url": "https://web.archive.org/web/20261219170302/https://www.imdb.com/title/tt39267615/"
     },
     "https://www.imdb.com/title/tt4574334/": {
       "closest_to_post_date": true,
@@ -1311,6 +1326,7 @@
       "url": "https://web.archive.org/web/20260103230829/https://www.imdb.com/title/tt4574334/"
     },
     "https://www.imdb.com/title/tt4779682/": {
+      "closest_to_post_date": true,
       "timestamp": "20260111141316",
       "url": "https://web.archive.org/web/20260111141316/https://www.imdb.com/title/tt4779682/"
     },
@@ -1415,6 +1431,7 @@
       "url": "https://web.archive.org/web/20260303182051/https://panzura.com/"
     },
     "https://www.imdb.com/title/tt1515193/": {
+      "closest_to_post_date": true,
       "timestamp": "20260318042720",
       "url": "https://web.archive.org/web/20260318042720/https://www.imdb.com/title/tt1515193/"
     },
@@ -1462,6 +1479,7 @@
   },
   "2026-03-29": {
     "https://www.goodreads.com/book/show/214490408-house-of-huawei": {
+      "closest_to_post_date": true,
       "timestamp": "20260304085418",
       "url": "https://web.archive.org/web/20260304085418/https://www.goodreads.com/book/show/214490408-house-of-huawei"
     },
@@ -1535,6 +1553,7 @@
   },
   "2026-04-04": {
     "https://www.goodreads.com/book/show/214490408-house-of-huawei": {
+      "closest_to_post_date": true,
       "timestamp": "20260304085418",
       "url": "https://web.archive.org/web/20260304085418/https://www.goodreads.com/book/show/214490408-house-of-huawei"
     },
@@ -1565,6 +1584,11 @@
     }
   },
   "2026-04-12": {
+    "https://www.goodreads.com/book/show/954674.Little_Brother": {
+      "closest_to_post_date": true,
+      "timestamp": "20260217233750",
+      "url": "https://web.archive.org/web/20260217233750/https://www.goodreads.com/book/show/954674.Little_Brother"
+    },
     "https://www.imdb.com/title/tt10982034/": {
       "closest_to_post_date": true,
       "timestamp": "20260501022514",
@@ -1619,6 +1643,11 @@
       "timestamp": "20260412172019",
       "url": "https://web.archive.org/web/20260412172019/https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en"
     },
+    "https://www.goodreads.com/book/show/954674.Little_Brother": {
+      "closest_to_post_date": true,
+      "timestamp": "20260217233750",
+      "url": "https://web.archive.org/web/20260217233750/https://www.goodreads.com/book/show/954674.Little_Brother"
+    },
     "https://www.imdb.com/title/tt10982034/": {
       "closest_to_post_date": true,
       "timestamp": "20260501022514",
@@ -1661,6 +1690,11 @@
     }
   },
   "2026-04-25": {
+    "https://www.goodreads.com/book/show/954674.Little_Brother": {
+      "closest_to_post_date": true,
+      "timestamp": "20260217233750",
+      "url": "https://web.archive.org/web/20260217233750/https://www.goodreads.com/book/show/954674.Little_Brother"
+    },
     "https://www.imdb.com/title/tt8201186/": {
       "closest_to_post_date": true,
       "timestamp": "20260423154915",
@@ -1668,6 +1702,11 @@
     }
   },
   "2026-05-04": {
+    "https://www.goodreads.com/book/show/954674.Little_Brother": {
+      "closest_to_post_date": true,
+      "timestamp": "20260217233750",
+      "url": "https://web.archive.org/web/20260217233750/https://www.goodreads.com/book/show/954674.Little_Brother"
+    },
     "https://www.imdb.com/title/tt22091076/": {
       "closest_to_post_date": true,
       "timestamp": "20260503144455",
@@ -1680,6 +1719,11 @@
     }
   },
   "2026-05-09": {
+    "https://www.goodreads.com/book/show/12917338-homeland": {
+      "closest_to_post_date": true,
+      "timestamp": "20260217235456",
+      "url": "https://web.archive.org/web/20260217235456/https://www.goodreads.com/book/show/12917338-homeland"
+    },
     "https://www.imdb.com/title/tt14879018": {
       "closest_to_post_date": true,
       "timestamp": "20260502043751",
@@ -1692,6 +1736,11 @@
     }
   },
   "2026-05-16": {
+    "https://www.goodreads.com/book/show/12917338-homeland": {
+      "closest_to_post_date": true,
+      "timestamp": "20260217235456",
+      "url": "https://web.archive.org/web/20260217235456/https://www.goodreads.com/book/show/12917338-homeland"
+    },
     "https://www.imdb.com/title/tt4771108/": {
       "closest_to_post_date": true,
       "timestamp": "20260517124055",
@@ -1699,6 +1748,11 @@
     }
   },
   "2026-05-23": {
+    "https://www.goodreads.com/book/show/12917338-homeland": {
+      "closest_to_post_date": true,
+      "timestamp": "20260217235456",
+      "url": "https://web.archive.org/web/20260217235456/https://www.goodreads.com/book/show/12917338-homeland"
+    },
     "https://www.imdb.com/title/tt0413573/": {
       "closest_to_post_date": true,
       "timestamp": "20260521202654",
@@ -1721,6 +1775,11 @@
     }
   },
   "2026-05-30": {
+    "https://www.goodreads.com/book/show/12917338-homeland": {
+      "closest_to_post_date": true,
+      "timestamp": "20260217235456",
+      "url": "https://web.archive.org/web/20260217235456/https://www.goodreads.com/book/show/12917338-homeland"
+    },
     "https://www.imdb.com/title/tt10970762/": {
       "closest_to_post_date": true,
       "timestamp": "20260530230244",
@@ -1753,6 +1812,11 @@
     }
   },
   "2026-06-06": {
+    "https://www.goodreads.com/book/show/12917338-homeland": {
+      "closest_to_post_date": true,
+      "timestamp": "20260217235456",
+      "url": "https://web.archive.org/web/20260217235456/https://www.goodreads.com/book/show/12917338-homeland"
+    },
     "https://www.imdb.com/title/tt27557289/": {
       "closest_to_post_date": true,
       "timestamp": "20260608103829",
@@ -1765,6 +1829,11 @@
     }
   },
   "2026-06-13": {
+    "https://www.goodreads.com/book/show/12917338-homeland": {
+      "closest_to_post_date": true,
+      "timestamp": "20260217235456",
+      "url": "https://web.archive.org/web/20260217235456/https://www.goodreads.com/book/show/12917338-homeland"
+    },
     "https://www.imdb.com/title/tt27444205/": {
       "closest_to_post_date": true,
       "timestamp": "20260615101106",
@@ -1854,6 +1923,11 @@
     }
   },
   "2026-06-20": {
+    "https://www.goodreads.com/en/book/show/240019874-platform-decay": {
+      "closest_to_post_date": true,
+      "timestamp": "20260507132927",
+      "url": "https://web.archive.org/web/20260507132927/https://www.goodreads.com/en/book/show/240019874-platform-decay"
+    },
     "https://www.imdb.com/title/tt27444205/": {
       "closest_to_post_date": true,
       "timestamp": "20260615101108",
@@ -1866,6 +1940,11 @@
     }
   },
   "2026-06-27": {
+    "https://www.goodreads.com/en/book/show/240019874-platform-decay": {
+      "closest_to_post_date": true,
+      "timestamp": "20260507132927",
+      "url": "https://web.archive.org/web/20260507132927/https://www.goodreads.com/en/book/show/240019874-platform-decay"
+    },
     "https://www.imdb.com/title/tt32146518/": {
       "closest_to_post_date": true,
       "timestamp": "20260627200325",
@@ -1882,6 +1961,11 @@
       "timestamp": "20260629131508",
       "url": "https://web.archive.org/web/20260629131508/https://www.claranet.com/uk/news/claranet-acquires-six-degrees/"
     },
+    "https://www.goodreads.com/en/book/show/240019874-platform-decay": {
+      "closest_to_post_date": true,
+      "timestamp": "20260507132927",
+      "url": "https://web.archive.org/web/20260507132927/https://www.goodreads.com/en/book/show/240019874-platform-decay"
+    },
     "https://www.imdb.com/title/tt2845786/": {
       "closest_to_post_date": true,
       "timestamp": "20260707010911",
@@ -1889,6 +1973,11 @@
     }
   },
   "2026-07-11": {
+    "https://www.goodreads.com/en/book/show/240019874-platform-decay": {
+      "closest_to_post_date": true,
+      "timestamp": "20260901153252",
+      "url": "https://web.archive.org/web/20260901153252/https://www.goodreads.com/en/book/show/240019874-platform-decay"
+    },
     "https://www.imdb.com/title/tt31938062/": {
       "closest_to_post_date": true,
       "timestamp": "20260707212709",
@@ -1901,6 +1990,11 @@
     }
   },
   "2026-07-18": {
+    "https://www.goodreads.com/en/book/show/240019874-platform-decay": {
+      "closest_to_post_date": true,
+      "timestamp": "20260901153252",
+      "url": "https://web.archive.org/web/20260901153252/https://www.goodreads.com/en/book/show/240019874-platform-decay"
+    },
     "https://www.imdb.com/title/tt2845786/": {
       "closest_to_post_date": true,
       "timestamp": "20260707010912",
@@ -1913,6 +2007,11 @@
     }
   },
   "2026-07-26": {
+    "https://www.goodreads.com/book/show/53518409-good-services": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219165047",
+      "url": "https://web.archive.org/web/20261219165047/https://www.goodreads.com/book/show/53518409-good-services"
+    },
     "https://www.imdb.com/title/tt15557874/": {
       "closest_to_post_date": true,
       "timestamp": "20260709204928",
@@ -1930,6 +2029,11 @@
     }
   },
   "2026-08-02": {
+    "https://www.goodreads.com/book/show/53518409-good-services": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219165047",
+      "url": "https://web.archive.org/web/20261219165047/https://www.goodreads.com/book/show/53518409-good-services"
+    },
     "https://www.imdb.com/title/tt35768911/": {
       "closest_to_post_date": true,
       "timestamp": "20260616015951",
@@ -1947,6 +2051,11 @@
     }
   },
   "2026-08-08": {
+    "https://www.goodreads.com/book/show/53518409-good-services": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219165047",
+      "url": "https://web.archive.org/web/20261219165047/https://www.goodreads.com/book/show/53518409-good-services"
+    },
     "https://www.imdb.com/title/tt2845786/": {
       "closest_to_post_date": true,
       "timestamp": "20260906213634",
@@ -1955,6 +2064,7 @@
   },
   "2026-08-15": {
     "https://www.goodreads.com/book/show/182733784-nuclear-war": {
+      "closest_to_post_date": true,
       "timestamp": "20260823090938",
       "url": "https://web.archive.org/web/20260823090938/https://www.goodreads.com/book/show/182733784-nuclear-war"
     },
@@ -1977,6 +2087,7 @@
   },
   "2026-08-29": {
     "https://www.goodreads.com/book/show/182733784-nuclear-war": {
+      "closest_to_post_date": true,
       "timestamp": "20260823090938",
       "url": "https://web.archive.org/web/20260823090938/https://www.goodreads.com/book/show/182733784-nuclear-war"
     },
@@ -1992,6 +2103,11 @@
     }
   },
   "2026-09-05": {
+    "https://www.goodreads.com/en/book/show/60493708-36-streets": {
+      "closest_to_post_date": true,
+      "timestamp": "20251223102737",
+      "url": "https://web.archive.org/web/20251223102737/https://www.goodreads.com/en/book/show/60493708-36-streets"
+    },
     "https://www.imdb.com/title/tt11958610/": {
       "closest_to_post_date": true,
       "timestamp": "20260907151514",
@@ -2009,6 +2125,11 @@
     }
   },
   "2026-09-12": {
+    "https://www.goodreads.com/en/book/show/60493708-36-streets": {
+      "closest_to_post_date": true,
+      "timestamp": "20251223102737",
+      "url": "https://web.archive.org/web/20251223102737/https://www.goodreads.com/en/book/show/60493708-36-streets"
+    },
     "https://www.imdb.com/title/tt32499731/": {
       "closest_to_post_date": true,
       "timestamp": "20260922050817",
@@ -2016,6 +2137,11 @@
     }
   },
   "2026-09-19": {
+    "https://www.goodreads.com/en/book/show/60493708-36-streets": {
+      "closest_to_post_date": true,
+      "timestamp": "20251223102737",
+      "url": "https://web.archive.org/web/20251223102737/https://www.goodreads.com/en/book/show/60493708-36-streets"
+    },
     "https://www.imdb.com/title/tt13210838/": {
       "closest_to_post_date": true,
       "timestamp": "20260919220122",
@@ -2038,6 +2164,11 @@
     }
   },
   "2026-09-26": {
+    "https://www.goodreads.com/en/book/show/60493708-36-streets": {
+      "closest_to_post_date": true,
+      "timestamp": "20251223102737",
+      "url": "https://web.archive.org/web/20251223102737/https://www.goodreads.com/en/book/show/60493708-36-streets"
+    },
     "https://www.imdb.com/title/tt13210838/": {
       "closest_to_post_date": true,
       "timestamp": "20260925160204",
@@ -2055,6 +2186,11 @@
     }
   },
   "2026-10-03": {
+    "https://www.goodreads.com/en/book/show/60493708-36-streets": {
+      "closest_to_post_date": true,
+      "timestamp": "20251223102737",
+      "url": "https://web.archive.org/web/20251223102737/https://www.goodreads.com/en/book/show/60493708-36-streets"
+    },
     "https://www.imdb.com/title/tt15822846/": {
       "closest_to_post_date": true,
       "timestamp": "20260903193524",
@@ -2072,6 +2208,11 @@
     }
   },
   "2026-10-10": {
+    "https://www.goodreads.com/en/book/show/40864002-a-psalm-for-the-wild-built": {
+      "closest_to_post_date": true,
+      "timestamp": "20221024012941",
+      "url": "https://web.archive.org/web/20221024012941/https://www.goodreads.com/en/book/show/40864002-a-psalm-for-the-wild-built"
+    },
     "https://www.imdb.com/title/tt10986410/": {
       "closest_to_post_date": true,
       "timestamp": "20261008125235",
@@ -2089,6 +2230,11 @@
     }
   },
   "2026-10-18": {
+    "https://www.goodreads.com/en/book/show/40864002-a-psalm-for-the-wild-built": {
+      "closest_to_post_date": true,
+      "timestamp": "20221024012941",
+      "url": "https://web.archive.org/web/20221024012941/https://www.goodreads.com/en/book/show/40864002-a-psalm-for-the-wild-built"
+    },
     "https://www.imdb.com/title/tt12327578/": {
       "closest_to_post_date": true,
       "timestamp": "20261018195001",
@@ -2105,6 +2251,11 @@
       "timestamp": "20261028135614",
       "url": "https://web.archive.org/web/20261028135614/https://learn.microsoft.com/en-us/microsoft-365/managed-apps/?view=o365-worldwide"
     },
+    "https://www.goodreads.com/en/book/show/40864002-a-psalm-for-the-wild-built": {
+      "closest_to_post_date": true,
+      "timestamp": "20221024012941",
+      "url": "https://web.archive.org/web/20221024012941/https://www.goodreads.com/en/book/show/40864002-a-psalm-for-the-wild-built"
+    },
     "https://www.imdb.com/title/tt32159809/": {
       "closest_to_post_date": true,
       "timestamp": "20261019141105",
@@ -2117,6 +2268,7 @@
       "url": "https://web.archive.org/web/20261031040334/https://blog.readwise.io/readwise-books/"
     },
     "https://www.goodreads.com/en/book/show/6088007-neuromancer": {
+      "closest_to_post_date": true,
       "timestamp": "20261106015934",
       "url": "https://web.archive.org/web/20261106015934/https://www.goodreads.com/en/book/show/6088007-neuromancer"
     },
@@ -2148,6 +2300,7 @@
   },
   "2026-11-07": {
     "https://www.goodreads.com/en/book/show/6088007-neuromancer": {
+      "closest_to_post_date": true,
       "timestamp": "20261106015934",
       "url": "https://web.archive.org/web/20261106015934/https://www.goodreads.com/en/book/show/6088007-neuromancer"
     },
@@ -2179,8 +2332,9 @@
   },
   "2026-11-21": {
     "https://www.goodreads.com/en/book/show/6088007-neuromancer": {
-      "timestamp": "20261219162126",
-      "url": "https://web.archive.org/web/20261219162126/https://www.goodreads.com/en/book/show/6088007-neuromancer"
+      "closest_to_post_date": true,
+      "timestamp": "20261106015934",
+      "url": "https://web.archive.org/web/20261106015934/https://www.goodreads.com/en/book/show/6088007-neuromancer"
     },
     "https://www.imdb.com/title/tt13138834/": {
       "closest_to_post_date": true,
@@ -2200,6 +2354,7 @@
   },
   "2026-11-28": {
     "https://www.goodreads.com/en/book/show/6088007-neuromancer": {
+      "closest_to_post_date": true,
       "timestamp": "20261206231929",
       "url": "https://web.archive.org/web/20261206231929/https://www.goodreads.com/en/book/show/6088007-neuromancer"
     },
@@ -2216,8 +2371,9 @@
   },
   "2026-12-05": {
     "https://www.goodreads.com/en/book/show/6088007-neuromancer": {
-      "timestamp": "20261219162126",
-      "url": "https://web.archive.org/web/20261219162126/https://www.goodreads.com/en/book/show/6088007-neuromancer"
+      "closest_to_post_date": true,
+      "timestamp": "20261206231929",
+      "url": "https://web.archive.org/web/20261206231929/https://www.goodreads.com/en/book/show/6088007-neuromancer"
     },
     "https://www.imdb.com/title/tt21906238/": {
       "closest_to_post_date": true,
@@ -2236,6 +2392,7 @@
       "url": "https://web.archive.org/web/20261211081215/https://beready.campaign.gov.uk/"
     },
     "https://www.goodreads.com/en/book/show/6088007-neuromancer": {
+      "closest_to_post_date": true,
       "timestamp": "20261219162126",
       "url": "https://web.archive.org/web/20261219162126/https://www.goodreads.com/en/book/show/6088007-neuromancer"
     },

@@ -6,8 +6,8 @@ Only published posts and weeknotes are scanned. The resulting data file is
 used by the Markdown link render hook. Warnings identify links that need manual
 attention; network errors cause a nonzero exit. Confirmed matches are saved
 as they are found, so a stopped run can be resumed with the same command.
-IMDb links use the closest capture regardless of age; other links require a
-capture within one calendar month of the post date.
+IMDb, Goodreads and youtu.be links use the closest capture regardless of age;
+other links require a capture within one calendar month of the post date.
 """
 
 import argparse
@@ -30,6 +30,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data" / "wayback.json"
 USER_AGENT = "liamjbennett-blog-archive-maintenance/1.0"
 WAYBACK_HOST = "web.archive.org"
+CLOSEST_CAPTURE_DOMAINS = ("imdb.com", "goodreads.com", "youtu.be")
 
 
 class ServiceUnavailable(RuntimeError):
@@ -54,14 +55,14 @@ def is_wayback(url):
     return (urlsplit(url).hostname or "").lower() == WAYBACK_HOST
 
 
-def is_imdb(url):
-    host = (urlsplit(url).hostname or "").lower()
-    return host == "imdb.com" or host.endswith(".imdb.com")
+def use_closest_capture(url):
+    host = (urlsplit(url).hostname or "").lower().rstrip(".")
+    return any(host == domain or host.endswith("." + domain) for domain in CLOSEST_CAPTURE_DOMAINS)
 
 
 def valid_capture(url, post_date, timestamp):
     within_window = in_window(post_date, timestamp)
-    return within_window or is_imdb(url)
+    return within_window or use_closest_capture(url)
 
 
 class ContentLinks(HTMLParser):
@@ -166,7 +167,7 @@ def find_snapshot(url, post_date):
     nearest = lookup(post_date)
     if nearest is None:
         nearest = request_json("https://archive.org/wayback/available", {"url": url})
-        if nearest is not None and is_imdb(url):
+        if nearest is not None and use_closest_capture(url):
             raise RuntimeError(f"Internet Archive could not find a date-specific closest capture for {url}.")
     if nearest is None or valid_capture(url, post_date, nearest["timestamp"]):
         return nearest, nearest is not None
@@ -282,7 +283,7 @@ def main():
                 continue
             existing = data.get(post_date.isoformat(), {}).get(url)
             if (existing and valid_capture(url, post_date, existing["timestamp"])
-                    and (not is_imdb(url) or existing.get("closest_to_post_date") is True)):
+                    and (not use_closest_capture(url) or existing.get("closest_to_post_date") is True)):
                 continue
             pending.setdefault(url, {}).setdefault(post_date, set()).add(path)
         for url, dates in pending.items():
@@ -294,7 +295,7 @@ def main():
                         errors += 1
                         print(f"Error: {path}: {url}: {error}", file=sys.stderr, flush=True)
                 if snapshot:
-                    if is_imdb(url):
+                    if use_closest_capture(url):
                         snapshot = {**snapshot, "closest_to_post_date": True}
                     data.setdefault(post_date.isoformat(), {})[url] = snapshot
                     write_data(data)
