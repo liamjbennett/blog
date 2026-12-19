@@ -7,6 +7,19 @@
   text-decoration: underline;
 }
 
+.post-content a.archive-reference-link {
+  display: inline-block;
+  margin-inline-start: 0.2em;
+  line-height: 0;
+  vertical-align: text-top;
+}
+
+.post-content a.archive-reference-link img {
+  display: block;
+  width: 0.85em;
+  height: 0.85em;
+}
+
 .post-content a[href^="#"] {
   text-decoration: underline;
   text-decoration-style: dotted;

@@ -12,11 +12,11 @@ categories:
 ---
 
 ## Future
-* Update pages to use internet archive links
 * Add additional rss feeds for snippets
 
 ## December 2026
 * Added weeknotes and snippets to the homepage.
+* Added Internet Archive references to published posts and weeknotes where matching captures are available. Run `python3 scripts/archive_links.py` to update them and report links needing attention; rerun it to resume after a rate limit.
 
 ## May 2026
 * Creating snippets from Readwise bookmarks
