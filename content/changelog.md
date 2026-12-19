@@ -16,7 +16,8 @@ categories:
 
 ## December 2026
 * Added weeknotes and snippets to the homepage.
-* Added Internet Archive references to published posts and weeknotes where matching captures are available. Run `python3 scripts/archive_links.py` to update them and report links needing attention; rerun it to resume after a rate limit.
+* Added Internet Archive references to published posts and weeknotes where matching captures are available. IMDb links use the closest capture; other links require a capture within one month. Run `python3 scripts/archive_links.py` to update them and report links needing attention; rerun it to resume after a rate limit.
+* Added `python3 scripts/check_dead_links.py` to check links in posts and weeknotes, including drafts, while ignoring archive.org links.
 
 ## May 2026
 * Creating snippets from Readwise bookmarks

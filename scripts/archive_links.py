@@ -6,6 +6,8 @@ Only published posts and weeknotes are scanned. The resulting data file is
 used by the Markdown link render hook. Warnings identify links that need manual
 attention; network errors cause a nonzero exit. Confirmed matches are saved
 as they are found, so a stopped run can be resumed with the same command.
+IMDb links use the closest capture regardless of age; other links require a
+capture within one calendar month of the post date.
 """
 
 import argparse
@@ -52,6 +54,16 @@ def is_wayback(url):
     return (urlsplit(url).hostname or "").lower() == WAYBACK_HOST
 
 
+def is_imdb(url):
+    host = (urlsplit(url).hostname or "").lower()
+    return host == "imdb.com" or host.endswith(".imdb.com")
+
+
+def valid_capture(url, post_date, timestamp):
+    within_window = in_window(post_date, timestamp)
+    return within_window or is_imdb(url)
+
+
 class ContentLinks(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -75,15 +87,17 @@ class ContentLinks(HTMLParser):
             self.depth -= 1
 
 
-def published_links(paths):
+def rendered_pages(paths, *, include_unpublished=False):
     try:
         result = subprocess.run(
             ["hugo", "list", "all"], cwd=ROOT, text=True, capture_output=True, check=True
         )
         with tempfile.TemporaryDirectory(prefix="blog-archive-") as directory:
+            command = ["hugo", "--quiet", "--destination", directory]
+            if include_unpublished:
+                command.extend(["--buildDrafts", "--buildFuture", "--buildExpired"])
             subprocess.run(
-                ["hugo", "--quiet", "--destination", directory],
-                cwd=ROOT, check=True,
+                command, cwd=ROOT, text=True, capture_output=True, check=True,
             )
             for row in csv.DictReader(result.stdout.splitlines()):
                 path = row["path"]
@@ -91,13 +105,23 @@ def published_links(paths):
                     continue
                 page = Path(directory) / urlsplit(row["permalink"]).path.lstrip("/") / "index.html"
                 if not page.is_file():
+                    if include_unpublished:
+                        raise RuntimeError(f"Hugo did not render {path}: {page}")
                     continue
-                parser = ContentLinks()
-                parser.feed(page.read_text(encoding="utf-8"))
-                for url, rendered_by_hook in parser.links:
-                    yield path, date.fromisoformat(row["date"][:10]), url, rendered_by_hook
-    except (OSError, subprocess.CalledProcessError) as error:
+                yield path, date.fromisoformat(row["date"][:10]), row["permalink"], Path(directory), page
+    except subprocess.CalledProcessError as error:
+        detail = error.stderr.strip() or error.stdout.strip() or str(error)
+        raise RuntimeError(f"Could not build or list Hugo content: {detail}") from error
+    except OSError as error:
         raise RuntimeError(f"Could not build or list Hugo content: {error}") from error
+
+
+def published_links(paths):
+    for path, post_date, _, _, page in rendered_pages(paths):
+        parser = ContentLinks()
+        parser.feed(page.read_text(encoding="utf-8"))
+        for url, rendered_by_hook in parser.links:
+            yield path, post_date, url, rendered_by_hook
 
 
 def request_json(url, params):
@@ -142,7 +166,9 @@ def find_snapshot(url, post_date):
     nearest = lookup(post_date)
     if nearest is None:
         nearest = request_json("https://archive.org/wayback/available", {"url": url})
-    if nearest is None or in_window(post_date, nearest["timestamp"]):
+        if nearest is not None and is_imdb(url):
+            raise RuntimeError(f"Internet Archive could not find a date-specific closest capture for {url}.")
+    if nearest is None or valid_capture(url, post_date, nearest["timestamp"]):
         return nearest, nearest is not None
     # Calendar-month windows may have different lengths on either side.
     for boundary, time in ((shift_month(post_date, -1), "000000"), (shift_month(post_date, 1), "235959")):
@@ -206,7 +232,7 @@ def process_url(url, dates):
                         capture_error = str(error)
                         raise
                 snapshot = capture
-                valid = in_window(post_date, snapshot["timestamp"])
+                valid = valid_capture(url, post_date, snapshot["timestamp"])
                 if not valid:
                     warning = "new capture is outside the date window"
             elif not valid:
@@ -255,7 +281,8 @@ def main():
                 print(f"Warning: {path}: link bypasses the Markdown render hook: {url}", file=sys.stderr)
                 continue
             existing = data.get(post_date.isoformat(), {}).get(url)
-            if existing and in_window(post_date, existing["timestamp"]):
+            if (existing and valid_capture(url, post_date, existing["timestamp"])
+                    and (not is_imdb(url) or existing.get("closest_to_post_date") is True)):
                 continue
             pending.setdefault(url, {}).setdefault(post_date, set()).add(path)
         for url, dates in pending.items():
@@ -267,6 +294,8 @@ def main():
                         errors += 1
                         print(f"Error: {path}: {url}: {error}", file=sys.stderr, flush=True)
                 if snapshot:
+                    if is_imdb(url):
+                        snapshot = {**snapshot, "closest_to_post_date": True}
                     data.setdefault(post_date.isoformat(), {})[url] = snapshot
                     write_data(data)
                     print(f"Archived: {', '.join(sorted(paths))}: {url}", flush=True)

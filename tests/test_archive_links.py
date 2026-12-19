@@ -29,6 +29,24 @@ class ArchiveLinksTests(unittest.TestCase):
         self.assertEqual(archive.find_snapshot("https://example.com", date(2024, 3, 31)), (inside, True))
         self.assertEqual(request.call_args.args[1]["timestamp"], "20240430235959")
 
+    @patch.object(archive, "request_json")
+    def test_imdb_uses_closest_capture_outside_month_without_boundary_searches(self, request):
+        closest = {"timestamp": "20200116000000", "url": "https://web.archive.org/web/20200116000000/x"}
+        request.return_value = closest
+        self.assertEqual(archive.find_snapshot("https://www.imdb.com/title/tt123/", date(2024, 1, 15)),
+                         (closest, True))
+        request.assert_called_once()
+        self.assertTrue(archive.valid_capture("https://m.IMDb.com/title/tt123/", date(2024, 1, 15),
+                                              closest["timestamp"]))
+        self.assertFalse(archive.valid_capture("https://imdb.com.example.org/", date(2024, 1, 15),
+                                               closest["timestamp"]))
+
+    @patch.object(archive, "request_json")
+    def test_imdb_does_not_treat_latest_as_closest_when_date_lookup_is_empty(self, request):
+        request.side_effect = [None, {"timestamp": "20200116000000", "url": "https://web.archive.org/web/20200116000000/x"}]
+        with self.assertRaisesRegex(RuntimeError, "date-specific closest"):
+            archive.find_snapshot("https://imdb.com/title/tt123/", date(2024, 1, 15))
+
     def test_content_links_only_extracts_page_body_and_skips_generated_archive_links(self):
         parser = archive.ContentLinks()
         parser.feed(
@@ -80,6 +98,36 @@ class ArchiveLinksTests(unittest.TestCase):
         request.assert_called_once_with("https://a.test")
         self.assertEqual(len(results), 2)
         self.assertTrue(all(result[2] is None and result[3] for result in results))
+
+    def test_new_imdb_capture_is_accepted_outside_month(self):
+        capture = {"timestamp": "20261219000000", "url": "https://web.archive.org/web/20261219000000/https://imdb.com/title/tt1/"}
+        with (
+            patch.object(archive, "find_snapshot", return_value=(None, False)),
+            patch.object(archive, "request_capture", return_value=capture),
+        ):
+            result = list(archive.process_url("https://imdb.com/title/tt1/", {date(2024, 1, 15): {"post.md"}}))
+        self.assertEqual(result[0][2], capture)
+        self.assertIsNone(result[0][3])
+
+    def test_imdb_legacy_cache_is_refreshed_once_and_then_reused(self):
+        url = "https://www.imdb.com/title/tt1/"
+        old = {"timestamp": "20240116000000", "url": "https://web.archive.org/web/20240116000000/https://www.imdb.com/title/tt1/"}
+        closest = {"timestamp": "20200116000000", "url": "https://web.archive.org/web/20200116000000/https://www.imdb.com/title/tt1/"}
+        with tempfile.TemporaryDirectory() as directory:
+            data_file = Path(directory) / "wayback.json"
+            data_file.write_text(json.dumps({"2024-01-15": {url: old}}))
+            with (
+                patch.object(sys, "argv", ["archive_links.py"]),
+                patch.object(archive, "DATA_FILE", data_file),
+                patch.object(archive, "published_links", return_value=[("post.md", date(2024, 1, 15), url, True)]),
+                patch.object(archive, "find_snapshot", return_value=(closest, True)) as find,
+                contextlib.redirect_stdout(io.StringIO()),
+            ):
+                self.assertEqual(archive.main(), 0)
+                self.assertEqual(archive.main(), 0)
+            find.assert_called_once_with(url, date(2024, 1, 15))
+            self.assertEqual(json.loads(data_file.read_text())["2024-01-15"][url],
+                             {**closest, "closest_to_post_date": True})
 
     @patch.object(archive, "urlopen")
     def test_api_error_is_not_treated_as_missing_archive(self, urlopen):
