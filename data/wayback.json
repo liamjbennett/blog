@@ -1,20 +1,1652 @@
 {
+  "2021-08-21": {
+    "http://feedly.com/": {
+      "timestamp": "20210820201655",
+      "url": "https://web.archive.org/web/20210820201655/https://feedly.com/"
+    },
+    "http://twitter.com/": {
+      "timestamp": "20210821000049",
+      "url": "https://web.archive.org/web/20210821000049/https://twitter.com/"
+    },
+    "https://getpocket.com/": {
+      "timestamp": "20210821000335",
+      "url": "https://web.archive.org/web/20210821000335/https://getpocket.com/"
+    },
+    "https://news.ycombinator.com/": {
+      "timestamp": "20210821000402",
+      "url": "https://web.archive.org/web/20210821000402/https://news.ycombinator.com/"
+    },
+    "https://slashdot.org/": {
+      "timestamp": "20210820221107",
+      "url": "https://web.archive.org/web/20210820221107/https://slashdot.org/"
+    },
+    "https://www.pocketcasts.com/": {
+      "timestamp": "20210816002932",
+      "url": "https://web.archive.org/web/20210816002932/https://www.pocketcasts.com/"
+    },
+    "https://www.reddit.com/": {
+      "timestamp": "20210820235550",
+      "url": "https://web.archive.org/web/20210820235550/https://www.reddit.com/"
+    }
+  },
+  "2022-02-16": {
+    "https://hbr.org/2019/10/why-reverse-mentoring-works-and-how-to-do-it-right": {
+      "timestamp": "20220225132305",
+      "url": "https://web.archive.org/web/20220225132305/https://hbr.org/2019/10/why-reverse-mentoring-works-and-how-to-do-it-right"
+    },
+    "https://skamille.medium.com/structural-lessons-in-engineering-management-f32b5ffaa1aa": {
+      "timestamp": "20220202170844",
+      "url": "https://web.archive.org/web/20220202170844/https://skamille.medium.com/structural-lessons-in-engineering-management-f32b5ffaa1aa"
+    }
+  },
+  "2022-03-28": {
+    "https://blog.gardeviance.org/2015/03/on-pioneers-settlers-town-planners-and.html": {
+      "timestamp": "20220427102822",
+      "url": "https://web.archive.org/web/20220427102822/https://blog.gardeviance.org/2015/03/on-pioneers-settlers-town-planners-and.html"
+    }
+  },
+  "2022-07-13": {
+    "https://liamjbennett.me/posts/2022-03-28-operating-models-1/": {
+      "timestamp": "20220713124255",
+      "url": "https://web.archive.org/web/20220713124255/https://www.liamjbennett.me/posts/2022-03-28-operating-models-1/"
+    },
+    "https://sdtimes.com/devops/the-most-important-tool-in-devops-value-stream-mapping/": {
+      "timestamp": "20220706165816",
+      "url": "https://web.archive.org/web/20220706165816/https://sdtimes.com/devops/the-most-important-tool-in-devops-value-stream-mapping/"
+    }
+  },
+  "2022-12-23": {
+    "https://blog.readwise.io/readwise-reading-app/": {
+      "timestamp": "20221220192207",
+      "url": "https://web.archive.org/web/20221220192207/https://blog.readwise.io/readwise-reading-app/"
+    },
+    "https://en.wikipedia.org/wiki/Acquisition_of_Twitter_by_Elon_Musk#Post-acquisition": {
+      "timestamp": "20221223034801",
+      "url": "https://web.archive.org/web/20221223034801/https://en.wikipedia.org/wiki/Acquisition_of_Twitter_by_Elon_Musk#Post-acquisition"
+    },
+    "https://www.theverge.com/2022/12/20/23518325/mastodon-monthly-active-users-twitter-elon-musk": {
+      "timestamp": "20221222093748",
+      "url": "https://web.archive.org/web/20221222093748/https://www.theverge.com/2022/12/20/23518325/mastodon-monthly-active-users-twitter-elon-musk"
+    }
+  },
+  "2023-02-17": {
+    "https://blog.gardeviance.org/2016/07/what-makes-map.html": {
+      "timestamp": "20230127101545",
+      "url": "https://web.archive.org/web/20230127101545/https://blog.gardeviance.org/2016/07/what-makes-map.html"
+    },
+    "https://edition.cnn.com/2023/01/18/tech/microsoft-layoffs/index.html": {
+      "timestamp": "20230208122727",
+      "url": "https://web.archive.org/web/20230208122727/https://edition.cnn.com/2023/01/18/tech/microsoft-layoffs/index.html"
+    },
+    "https://jvns.ca/blog/brag-documents/": {
+      "timestamp": "20230215100134",
+      "url": "https://web.archive.org/web/20230215100134/https://jvns.ca/blog/brag-documents/"
+    },
+    "https://learnwardleymapping.com/": {
+      "timestamp": "20230223152426",
+      "url": "https://web.archive.org/web/20230223152426/https://learnwardleymapping.com/"
+    },
+    "https://learnwardleymapping.com/landscape/": {
+      "timestamp": "20230205041853",
+      "url": "https://web.archive.org/web/20230205041853/https://learnwardleymapping.com/landscape/"
+    },
+    "https://www.reuters.com/business/retail-consumer/amazon-lay-off-over-17000-workers-wsj-2023-01-04/": {
+      "timestamp": "20230216161033",
+      "url": "https://web.archive.org/web/20230216161033/https://www.reuters.com/business/retail-consumer/amazon-lay-off-over-17000-workers-wsj-2023-01-04/"
+    }
+  },
+  "2023-05-06": {
+    "https://blog.gardeviance.org/2014/03/on-mapping-and-evolution-axis.html": {
+      "timestamp": "20230602211403",
+      "url": "https://web.archive.org/web/20230602211403/https://blog.gardeviance.org/2014/03/on-mapping-and-evolution-axis.html"
+    }
+  },
+  "2024-03-26": {
+    "https://openrss.org/": {
+      "timestamp": "20240324183445",
+      "url": "https://web.archive.org/web/20240324183445/https://openrss.org/"
+    },
+    "https://openrss.org/blog/how-google-helped-destroy-adoption-of-rss-feeds": {
+      "timestamp": "20240327022527",
+      "url": "https://web.archive.org/web/20240327022527/https://openrss.org/blog/how-google-helped-destroy-adoption-of-rss-feeds"
+    },
+    "https://rss.com/blog/how-do-rss-feeds-work/": {
+      "timestamp": "20240325213947",
+      "url": "https://web.archive.org/web/20240325213947/https://rss.com/blog/how-do-rss-feeds-work/"
+    }
+  },
+  "2024-04-05": {
+    "http://Risky.Biz": {
+      "timestamp": "20240405072920",
+      "url": "https://web.archive.org/web/20240405072920/https://risky.biz/"
+    },
+    "https://blog.annkempster.com/": {
+      "timestamp": "20240324142307",
+      "url": "https://web.archive.org/web/20240324142307/https://blog.annkempster.com/"
+    },
+    "https://en.wikipedia.org/wiki/Rubber_duck_debugging": {
+      "timestamp": "20240404035758",
+      "url": "https://web.archive.org/web/20240404035758/https://en.wikipedia.org/wiki/Rubber_Duck_Debugging"
+    }
+  },
+  "2024-04-12": {
+    "https://changelog.com/practicalai": {
+      "timestamp": "20240411174107",
+      "url": "https://web.archive.org/web/20240411174107/https://changelog.com/practicalai"
+    },
+    "https://open.spotify.com/album/0RQPuyaKyrEG8lSkl089zC": {
+      "timestamp": "20240412101902",
+      "url": "https://web.archive.org/web/20240412101902/https://open.spotify.com/album/0RQPuyaKyrEG8lSkl089zC"
+    },
+    "https://theprogressivecio.com/revisiting-patrick-lencionis-first-team-its-a-fractal/": {
+      "timestamp": "20240413222552",
+      "url": "https://web.archive.org/web/20240413222552/https://theprogressivecio.com/revisiting-patrick-lencionis-first-team-its-a-fractal/"
+    },
+    "https://www.denofgeek.com/tv/for-all-mankind-creators-discuss-their-seven-season-plan/": {
+      "timestamp": "20240411132240",
+      "url": "https://web.archive.org/web/20240411132240/https://www.denofgeek.com/tv/for-all-mankind-creators-discuss-their-seven-season-plan/"
+    },
+    "https://www.independent.co.uk/life-style/dr-andrew-huberman-girlfriend-podcast-cheating-b2522631.html": {
+      "timestamp": "20240410103323",
+      "url": "https://web.archive.org/web/20240410103323/https://www.independent.co.uk/life-style/dr-andrew-huberman-girlfriend-podcast-cheating-b2522631.html"
+    },
+    "https://www.netflix.com/gb/title/81600418": {
+      "timestamp": "20240410110727",
+      "url": "https://web.archive.org/web/20240410110727/https://www.netflix.com/gb/title/81600418"
+    }
+  },
+  "2024-04-19": {
+    "https://risky.biz/": {
+      "timestamp": "20240419124831",
+      "url": "https://web.archive.org/web/20240419124831/https://risky.biz/"
+    },
+    "https://www.stefanjudis.com/blogroll/": {
+      "timestamp": "20240329095220",
+      "url": "https://web.archive.org/web/20240329095220/https://www.stefanjudis.com/blogroll/"
+    }
+  },
+  "2024-04-26": {
+    "https://alondoninheritance.com/": {
+      "timestamp": "20240423012904",
+      "url": "https://web.archive.org/web/20240423012904/http://alondoninheritance.com/"
+    },
+    "https://basicappleguy.com/": {
+      "timestamp": "20240422093426",
+      "url": "https://web.archive.org/web/20240422093426/https://basicappleguy.com/"
+    },
+    "https://brenebrown.com/podcast-show/unlocking-us/": {
+      "timestamp": "20240426065857",
+      "url": "https://web.archive.org/web/20240426065857/https://brenebrown.com/podcast-show/unlocking-us/"
+    },
+    "https://www.amazon.co.uk/Fallout-Season-1/dp/B0CN4H661T": {
+      "timestamp": "20240423103404",
+      "url": "https://web.archive.org/web/20240423103404/https://www.amazon.co.uk/Fallout-Season-1/dp/B0CN4H661T"
+    },
+    "https://www.bbc.co.uk/iplayer/episodes/p0f2cxpr/blue-lights": {
+      "timestamp": "20240425202901",
+      "url": "https://web.archive.org/web/20240425202901/https://www.bbc.co.uk/iplayer/episodes/p0f2cxpr/blue-lights"
+    },
+    "https://www.hashicorp.com/blog/hashicorp-joins-ibm": {
+      "timestamp": "20240425195430",
+      "url": "https://web.archive.org/web/20240425195430/https://www.hashicorp.com/blog/hashicorp-joins-ibm"
+    }
+  },
+  "2024-05-03": {
+    "https://jamesclear.com/atomic-habits": {
+      "timestamp": "20240503023300",
+      "url": "https://web.archive.org/web/20240503023300/https://jamesclear.com/atomic-habits"
+    },
+    "https://www.lastweekinai.com/": {
+      "timestamp": "20240428184007",
+      "url": "https://web.archive.org/web/20240428184007/https://www.lastweekinai.com/"
+    },
+    "https://www.netflix.com/gb/title/81024821": {
+      "timestamp": "20240423135350",
+      "url": "https://web.archive.org/web/20240423135350/https://www.netflix.com/gb/title/81024821"
+    },
+    "https://www.synthesia.io/avatars": {
+      "timestamp": "20240427110621",
+      "url": "https://web.archive.org/web/20240427110621/https://www.synthesia.io/avatars"
+    }
+  },
+  "2024-05-10": {
+    "https://arxiv.org/pdf/1706.03762": {
+      "timestamp": "20240508231342",
+      "url": "https://web.archive.org/web/20240508231342/https://arxiv.org/pdf/1706.03762"
+    },
+    "https://arxiv.org/pdf/2404.15758": {
+      "timestamp": "20240508071636",
+      "url": "https://web.archive.org/web/20240508071636/http://arxiv.org/pdf/2404.15758"
+    },
+    "https://tv.apple.com/gb/show/slow-horses/umc.cmc.2szz3fdt71tl1ulnbp8utgq5o": {
+      "timestamp": "20240509192457",
+      "url": "https://web.archive.org/web/20240509192457/https://tv.apple.com/gb/show/slow-horses/umc.cmc.2szz3fdt71tl1ulnbp8utgq5o"
+    }
+  },
+  "2024-05-15": {
+    "https://brandingstrategyinsider.com/uniting-innovation-and-branding-in-a-down-market/": {
+      "timestamp": "20240615174400",
+      "url": "https://web.archive.org/web/20240615174400/https://brandingstrategyinsider.com/uniting-innovation-and-branding-in-a-down-market/"
+    },
+    "https://en.wikipedia.org/wiki/Acqui-hiring": {
+      "timestamp": "20240430123412",
+      "url": "https://web.archive.org/web/20240430123412/https://en.wikipedia.org/wiki/Acqui-hiring"
+    },
+    "https://en.wikipedia.org/wiki/Open-source_intelligence": {
+      "timestamp": "20240515065148",
+      "url": "https://web.archive.org/web/20240515065148/https://en.wikipedia.org/wiki/Open-source_intelligence"
+    },
+    "https://www.claranet.com/uk/claranet-secures-position-gartner-magic-quadrant": {
+      "timestamp": "20240525022150",
+      "url": "https://web.archive.org/web/20240525022150/https://www.claranet.com/uk/claranet-secures-position-gartner-magic-quadrant"
+    },
+    "https://www.corporate-rebels.com/blog/why-haier-introduced-ecosystems-and-how-they-work": {
+      "timestamp": "20240530185928",
+      "url": "https://web.archive.org/web/20240530185928/https://www.corporate-rebels.com/blog/why-haier-introduced-ecosystems-and-how-they-work"
+    },
+    "https://www.reply.com/en": {
+      "timestamp": "20240512224629",
+      "url": "https://web.archive.org/web/20240512224629/https://www.reply.com/en"
+    }
+  },
+  "2024-05-17": {
+    "https://buttondown.email/ainews/archive/": {
+      "timestamp": "20240515024152",
+      "url": "https://web.archive.org/web/20240515024152/https://buttondown.email/ainews/archive/"
+    },
+    "https://www.bbc.co.uk/iplayer/episodes/p0b61z9j/the-responder?seriesId=m001yzpz": {
+      "timestamp": "20240517020207",
+      "url": "https://web.archive.org/web/20240517020207/https://www.bbc.co.uk/iplayer/episodes/p0b61z9j/the-responder?seriesId=m001yzpz"
+    }
+  },
+  "2024-05-24": {
+    "https://news.microsoft.com/build-2024-book-of-news/": {
+      "timestamp": "20240523195321",
+      "url": "https://web.archive.org/web/20240523195321/https://news.microsoft.com/build-2024-book-of-news/"
+    },
+    "https://slashpages.net/": {
+      "timestamp": "20240524010412",
+      "url": "https://web.archive.org/web/20240524010412/https://slashpages.net/"
+    },
+    "https://taylor.lnk.to/TTPD-theanthology": {
+      "timestamp": "20240522174327",
+      "url": "https://web.archive.org/web/20240522174327/https://taylor.lnk.to/ttpd-theanthology"
+    },
+    "https://www.bbc.co.uk/iplayer/episodes/p0gglvqn/doctor-who": {
+      "timestamp": "20240523015412",
+      "url": "https://web.archive.org/web/20240523015412/https://www.bbc.co.uk/iplayer/episodes/p0gglvqn/doctor-who"
+    }
+  },
+  "2024-05-31": {
+    "https://dberkholz.com/2024/02/05/the-lazy-technologists-guide-to-fitness/": {
+      "timestamp": "20240515190816",
+      "url": "https://web.archive.org/web/20240515190816/https://dberkholz.com/2024/02/05/the-lazy-technologists-guide-to-fitness/"
+    },
+    "https://gilest.org/weeknotes-tips.html": {
+      "timestamp": "20240627160809",
+      "url": "https://web.archive.org/web/20240627160809/https://gilest.org/weeknotes-tips.html"
+    },
+    "https://indieweb.org/week_note": {
+      "timestamp": "20240520033843",
+      "url": "https://web.archive.org/web/20240520033843/https://indieweb.org/week_note"
+    },
+    "https://maggieappleton.com/garden-history": {
+      "timestamp": "20240530002600",
+      "url": "https://web.archive.org/web/20240530002600/https://maggieappleton.com/garden-history"
+    },
+    "https://walkolution.com/pages/animated-motion-video-backgrounds-for-video-meetings": {
+      "timestamp": "20240620080110",
+      "url": "https://web.archive.org/web/20240620080110/https://walkolution.com/pages/animated-motion-video-backgrounds-for-video-meetings"
+    },
+    "https://www.disneyplus.com/en-gb/series/greys-anatomy/6P4ZI3bWwSDj": {
+      "timestamp": "20240514224912",
+      "url": "https://web.archive.org/web/20240514224912/https://www.disneyplus.com/en-gb/series/greys-anatomy/6P4ZI3bWwSDj"
+    }
+  },
+  "2024-06-07": {
+    "https://en.wikipedia.org/wiki/The_Murderbot_Diaries": {
+      "timestamp": "20240627205023",
+      "url": "https://web.archive.org/web/20240627205023/https://en.wikipedia.org/wiki/The_Murderbot_Diaries"
+    },
+    "https://open.spotify.com/album/5htcBxqWfEWaZ7CCETXcH9": {
+      "timestamp": "20240523012547",
+      "url": "https://web.archive.org/web/20240523012547/https://open.spotify.com/album/5htcBxqWfEWaZ7CCETXcH9"
+    }
+  },
+  "2024-06-14": {
+    "https://www.netflix.com/title/81284301": {
+      "timestamp": "20240612195545",
+      "url": "https://web.archive.org/web/20240612195545/https://www.netflix.com/title/81284301"
+    }
+  },
+  "2024-06-28": {
+    "https://www.bbc.co.uk/iplayer/episodes/p0gglvqn/doctor-who": {
+      "timestamp": "20240628032348",
+      "url": "https://web.archive.org/web/20240628032348/https://www.bbc.co.uk/iplayer/episodes/p0gglvqn/doctor-who"
+    }
+  },
+  "2024-07-12": {
+    "https://arxiv.org/": {
+      "timestamp": "20240711231506",
+      "url": "https://web.archive.org/web/20240711231506/http://arxiv.org/"
+    },
+    "https://endoflife.date/": {
+      "timestamp": "20240711122253",
+      "url": "https://web.archive.org/web/20240711122253/https://endoflife.date/"
+    }
+  },
+  "2024-07-19": {
+    "https://www.mimecast.com/resources/press-releases/mimecast-hrm-platform/": {
+      "timestamp": "20240717180336",
+      "url": "https://web.archive.org/web/20240717180336/https://www.mimecast.com/resources/press-releases/mimecast-hrm-platform/"
+    },
+    "https://www.youtube.com/@figureai": {
+      "timestamp": "20240720175225",
+      "url": "https://web.archive.org/web/20240720175225/https://www.youtube.com/@figureai"
+    },
+    "https://www.youtube.com/watch?v=E2ATOhL4ewg": {
+      "timestamp": "20240731105145",
+      "url": "https://web.archive.org/web/20240731105145/https://www.youtube.com/watch?v=E2ATOhL4ewg"
+    },
+    "https://www.youtube.com/watch?v=OtpCyjQDW0w": {
+      "timestamp": "20240726095848",
+      "url": "https://web.archive.org/web/20240726095848/https://www.youtube.com/watch?v=OtpCyjQDW0w"
+    },
+    "https://www.youtube.com/watch?v=xD7hAbBJst8": {
+      "timestamp": "20240717063910",
+      "url": "https://web.archive.org/web/20240717063910/https://www.youtube.com/watch?v=xD7hAbBJst8"
+    }
+  },
+  "2024-08-09": {
+    "https://www.bentasker.co.uk/posts/blog/software-development/automatically-preserving-linked-urls-to-defend-against-link-rot.html": {
+      "timestamp": "20240812130124",
+      "url": "https://web.archive.org/web/20240812130124/https://www.bentasker.co.uk/posts/blog/software-development/automatically-preserving-linked-urls-to-defend-against-link-rot.html"
+    }
+  },
+  "2024-08-24": {
+    "https://tv.apple.com/us/show/severance/umc.cmc.1srk2goyh2q2zdxcx605w8vtx": {
+      "timestamp": "20240824043320",
+      "url": "https://web.archive.org/web/20240824043320/https://tv.apple.com/us/show/severance/umc.cmc.1srk2goyh2q2zdxcx605w8vtx"
+    }
+  },
+  "2024-09-14": {
+    "https://controlmonkey.io/": {
+      "timestamp": "20240914103525",
+      "url": "https://web.archive.org/web/20240914103525/https://controlmonkey.io/"
+    }
+  },
+  "2024-09-28": {
+    "https://endoflife.date/": {
+      "timestamp": "20240922172100",
+      "url": "https://web.archive.org/web/20240922172100/https://endoflife.date/"
+    }
+  },
+  "2024-10-05": {
+    "https://youtube.com/watch?v=2ccPTpDq05A": {
+      "timestamp": "20241004181840",
+      "url": "https://web.archive.org/web/20241004181840/https://www.youtube.com/watch?trk=public_post_comment-text&v=2ccPTpDq05A"
+    },
+    "https://youtube.com/watch?v=Sb6LMPXRdVc": {
+      "timestamp": "20241003073013",
+      "url": "https://web.archive.org/web/20241003073013/https://www.youtube.com/watch?si=C3kxB-xnhjCDvLzW&v=Sb6LMPXRdVc&feature=youtu.be"
+    }
+  },
+  "2024-10-12": {
+    "https://www.goodreads.com/book/show/33369254-the-manager-s-path": {
+      "timestamp": "20241111143803",
+      "url": "https://web.archive.org/web/20241111143803/https://www.goodreads.com/book/show/33369254-the-manager-s-path"
+    },
+    "https://www.goodreads.com/book/show/35747076-accelerate": {
+      "timestamp": "20240917193548",
+      "url": "https://web.archive.org/web/20240917193548/https://www.goodreads.com/book/show/35747076-accelerate"
+    },
+    "https://www.goodreads.com/book/show/44135420-team-topologies": {
+      "timestamp": "20240928211922",
+      "url": "https://web.archive.org/web/20240928211922/https://www.goodreads.com/book/show/44135420-team-topologies"
+    },
+    "https://www.goodreads.com/book/show/58330567-atlas-of-the-heart": {
+      "timestamp": "20240926144706",
+      "url": "https://web.archive.org/web/20240926144706/https://www.goodreads.com/book/show/58330567-atlas-of-the-heart"
+    },
+    "https://www.hume.ai": {
+      "timestamp": "20241009211814",
+      "url": "https://web.archive.org/web/20241009211814/https://www.hume.ai/"
+    }
+  },
+  "2024-10-19": {
+    "https://tv.apple.com/us/show/slow-horses/umc.cmc.2szz3fdt71tl1ulnbp8utgq5o": {
+      "timestamp": "20241018214541",
+      "url": "https://web.archive.org/web/20241018214541/https://tv.apple.com/us/show/slow-horses/umc.cmc.2szz3fdt71tl1ulnbp8utgq5o"
+    }
+  },
+  "2024-11-02": {
+    "https://dnsdumpster.com/": {
+      "timestamp": "20241102135947",
+      "url": "https://web.archive.org/web/20241102135947/https://dnsdumpster.com/"
+    }
+  },
+  "2024-11-16": {
+    "https://github.com/BAndysc/AvaloniaVisualBasic6": {
+      "timestamp": "20241116013243",
+      "url": "https://web.archive.org/web/20241116013243/https://github.com/BAndysc/AvaloniaVisualBasic6"
+    },
+    "https://satellitemap.space/?constellation=starlink": {
+      "timestamp": "20241116124318",
+      "url": "https://web.archive.org/web/20241116124318/https://satellitemap.space/?constellation=starlink"
+    }
+  },
+  "2024-11-23": {
+    "https://aws-news.com/custom_feed/AdvXK": {
+      "timestamp": "20241121085726",
+      "url": "https://web.archive.org/web/20241121085726/https://aws-news.com/custom_feed/AdvXK"
+    },
+    "https://aws.amazon.com/blogs/aws/centrally-managing-root-access-for-customers-using-aws-organizations/": {
+      "timestamp": "20241120164335",
+      "url": "https://web.archive.org/web/20241120164335/https://aws.amazon.com/blogs/aws/centrally-managing-root-access-for-customers-using-aws-organizations/"
+    },
+    "https://news.microsoft.com/ignite-2024-book-of-news/": {
+      "timestamp": "20241123004053",
+      "url": "https://web.archive.org/web/20241123004053/https://news.microsoft.com/ignite-2024-book-of-news/"
+    },
+    "https://www.disneyplus.com/en-gb/series/only-murders-in-the-building/2EfP45PYWY5s": {
+      "timestamp": "20241129111028",
+      "url": "https://web.archive.org/web/20241129111028/https://www.disneyplus.com/en-gb/series/only-murders-in-the-building/2EfP45PYWY5s"
+    },
+    "https://www.disneyplus.com/en-gb/series/the-bear/52m6nx7HoP5F": {
+      "timestamp": "20241129110857",
+      "url": "https://web.archive.org/web/20241129110857/https://www.disneyplus.com/en-gb/series/the-bear/52m6nx7HoP5F"
+    }
+  },
+  "2024-12-07": {
+    "https://www.itv.com/watch/joan/10a3918": {
+      "timestamp": "20241208185405",
+      "url": "https://web.archive.org/web/20241208185405/https://www.itv.com/watch/joan/10a3918"
+    }
+  },
+  "2024-12-14": {
+    "https://abc.com/show/b7d90f97-dbb2-4ab5-b141-f9cbeae53581/season/21": {
+      "timestamp": "20241127034553",
+      "url": "https://web.archive.org/web/20241127034553/https://abc.com/show/b7d90f97-dbb2-4ab5-b141-f9cbeae53581/season/21"
+    }
+  },
+  "2024-12-22": {
+    "https://londonhorseshow.com": {
+      "timestamp": "20241223080606",
+      "url": "https://web.archive.org/web/20241223080606/https://londonhorseshow.com/"
+    },
+    "https://www.netflix.com/gb/title/80160037": {
+      "timestamp": "20241216205547",
+      "url": "https://web.archive.org/web/20241216205547/https://www.netflix.com/gb/title/80160037"
+    },
+    "https://www.netflix.com/gb/title/81557196": {
+      "timestamp": "20241216190943",
+      "url": "https://web.archive.org/web/20241216190943/https://www.netflix.com/gb/title/81557196"
+    }
+  },
+  "2025-01-04": {
+    "https://www.netflix.com/gb/title/81682935": {
+      "timestamp": "20241229120544",
+      "url": "https://web.archive.org/web/20241229120544/https://www.netflix.com/gb/title/81682935"
+    }
+  },
+  "2025-01-11": {
+    "https://todoist.com/": {
+      "timestamp": "20250111122756",
+      "url": "https://web.archive.org/web/20250111122756/https://todoist.com/"
+    },
+    "https://www.itv.com/watch/playing-nice/10a4723": {
+      "timestamp": "20250112010336",
+      "url": "https://web.archive.org/web/20250112010336/https://www.itv.com/watch/playing-nice/10a4723"
+    },
+    "https://www.netflix.com/gb/title/81040344": {
+      "timestamp": "20250110221139",
+      "url": "https://web.archive.org/web/20250110221139/https://www.netflix.com/gb/title/81040344"
+    }
+  },
+  "2025-01-12": {
+    "https://maggieappleton.com/garden-history/": {
+      "timestamp": "20250114132354",
+      "url": "https://web.archive.org/web/20250114132354/https://maggieappleton.com/garden-history"
+    }
+  },
+  "2025-01-25": {
+    "https://www.imdb.com/title/tt0099582/": {
+      "timestamp": "20250123064039",
+      "url": "https://web.archive.org/web/20250123064039/https://www.imdb.com/title/tt0099582/"
+    },
+    "https://www.imdb.com/title/tt0102685": {
+      "timestamp": "20250125011148",
+      "url": "https://web.archive.org/web/20250125011148/https://www.imdb.com/title/tt0102685/"
+    },
+    "https://www.imdb.com/title/tt0108174": {
+      "timestamp": "20250124144711",
+      "url": "https://web.archive.org/web/20250124144711/https://www.imdb.com/title/tt0108174/"
+    },
+    "https://www.imdb.com/title/tt0114369": {
+      "timestamp": "20250206165427",
+      "url": "https://web.archive.org/web/20250206165427/https://www.imdb.com:443/title/tt0114369/"
+    },
+    "https://www.imdb.com/title/tt0114614": {
+      "timestamp": "20250120074044",
+      "url": "https://web.archive.org/web/20250120074044/https://www.imdb.com/title/tt0114614/"
+    },
+    "https://www.imdb.com/title/tt0116483": {
+      "timestamp": "20250206164732",
+      "url": "https://web.archive.org/web/20250206164732/https://www.imdb.com/title/tt0116483/"
+    },
+    "https://www.imdb.com/title/tt0120148": {
+      "timestamp": "20250112054959",
+      "url": "https://web.archive.org/web/20250112054959/https://www.imdb.com/title/tt0120148/"
+    },
+    "https://www.imdb.com/title/tt0167404": {
+      "timestamp": "20250124182451",
+      "url": "https://web.archive.org/web/20250124182451/https://www.imdb.com/title/tt0167404/"
+    }
+  },
+  "2025-02-08": {
+    "https://dearevanhansen.com/": {
+      "timestamp": "20250207185644",
+      "url": "https://web.archive.org/web/20250207185644/https://dearevanhansen.com"
+    },
+    "https://www.disneyplus.com/en-gb/series/agatha-all-along/6Nf0RIVHbJnh": {
+      "timestamp": "20250217212048",
+      "url": "https://web.archive.org/web/20250217212048/https://www.disneyplus.com/en-gb/series/agatha-all-along/6Nf0RIVHbJnh"
+    }
+  },
+  "2025-02-15": {
+    "https://www.amazon.co.uk/The-Rig-Season-1/dp/B0B8S82796": {
+      "timestamp": "20250128012511",
+      "url": "https://web.archive.org/web/20250128012511/https://www.amazon.co.uk/The-Rig-Season-1/dp/B0B8S82796"
+    }
+  },
+  "2025-02-22": {
+    "https://www.imdb.com/title/tt13406094/": {
+      "timestamp": "20250224150838",
+      "url": "https://web.archive.org/web/20250224150838/https://www.imdb.com/title/tt13406094/"
+    },
+    "https://www.imdb.com/title/tt33305711/": {
+      "timestamp": "20250206080401",
+      "url": "https://web.archive.org/web/20250206080401/https://www.imdb.com/title/tt33305711/"
+    }
+  },
+  "2025-03-01": {
+    "https://www.imdb.com/title/tt13406094/": {
+      "timestamp": "20250303091008",
+      "url": "https://web.archive.org/web/20250303091008/https://www.imdb.com/title/tt13406094/"
+    },
+    "https://www.imdb.com/title/tt15792042/": {
+      "timestamp": "20250303051304",
+      "url": "https://web.archive.org/web/20250303051304/https://www.imdb.com/title/tt15792042/"
+    },
+    "https://www.imdb.com/title/tt16030542/": {
+      "timestamp": "20250209095436",
+      "url": "https://web.archive.org/web/20250209095436/https://www.imdb.com/title/tt16030542/"
+    },
+    "https://www.imdb.com/title/tt26748649/": {
+      "timestamp": "20250219053707",
+      "url": "https://web.archive.org/web/20250219053707/https://www.imdb.com/title/tt26748649/"
+    }
+  },
+  "2025-03-08": {
+    "https://www.imdb.com/title/tt13406094/": {
+      "timestamp": "20250311070330",
+      "url": "https://web.archive.org/web/20250311070330/https://www.imdb.com/title/tt13406094/"
+    },
+    "https://www.imdb.com/title/tt32252772/": {
+      "timestamp": "20250228195925",
+      "url": "https://web.archive.org/web/20250228195925/https://www.imdb.com/title/tt32252772/"
+    }
+  },
+  "2025-03-15": {
+    "https://www.imdb.com/title/tt7908628/": {
+      "timestamp": "20250328121414",
+      "url": "https://web.archive.org/web/20250328121414/https://www.imdb.com/title/tt7908628/"
+    }
+  },
+  "2025-03-29": {
+    "https://www.imdb.com/title/tt35050741/": {
+      "timestamp": "20250329021252",
+      "url": "https://web.archive.org/web/20250329021252/https://www.imdb.com/title/tt35050741"
+    },
+    "https://www.imdb.com/title/tt8740614/": {
+      "timestamp": "20250330063621",
+      "url": "https://web.archive.org/web/20250330063621/https://www.imdb.com/title/tt8740614"
+    },
+    "https://www.imdb.com/title/tt9288030/": {
+      "timestamp": "20250328150302",
+      "url": "https://web.archive.org/web/20250328150302/https://www.imdb.com/title/tt9288030/"
+    }
+  },
+  "2025-04-05": {
+    "https://anbernic.com/en-gb/products/rg-40xxv": {
+      "timestamp": "20250429230550",
+      "url": "https://web.archive.org/web/20250429230550/https://anbernic.com/en-gb/products/rg-40xxv"
+    },
+    "https://www.imdb.com/title/tt14879018/": {
+      "timestamp": "20250404052032",
+      "url": "https://web.archive.org/web/20250404052032/https://www.imdb.com/title/tt14879018/"
+    },
+    "https://www.imdb.com/title/tt1888075/": {
+      "timestamp": "20250424020613",
+      "url": "https://web.archive.org/web/20250424020613/https://www.imdb.com/title/tt1888075/"
+    },
+    "https://www.imdb.com/title/tt31806037/": {
+      "timestamp": "20250402190145",
+      "url": "https://web.archive.org/web/20250402190145/https://www.imdb.com/title/tt31806037/"
+    }
+  },
+  "2025-04-12": {
+    "https://loopio.com/": {
+      "timestamp": "20250418223507",
+      "url": "https://web.archive.org/web/20250418223507/https://loopio.com/"
+    }
+  },
+  "2025-04-19": {
+    "https://www.imdb.com/title/tt2085059/": {
+      "timestamp": "20250420103908",
+      "url": "https://web.archive.org/web/20250420103908/https://www.imdb.com/title/tt2085059/"
+    }
+  },
+  "2025-04-24": {
+    "https://countryhouselibrary.co.uk/collections/ladybird-all": {
+      "timestamp": "20250330204434",
+      "url": "https://web.archive.org/web/20250330204434/https://countryhouselibrary.co.uk/collections/ladybird-all"
+    },
+    "https://en.wikipedia.org/wiki/Amstrad_CPC": {
+      "timestamp": "20250426044929",
+      "url": "https://web.archive.org/web/20250426044929/https://en.wikipedia.org/wiki/Amstrad_CPC"
+    },
+    "https://en.wikipedia.org/wiki/Half-Life_%28video_game%29": {
+      "timestamp": "20250423231021",
+      "url": "https://web.archive.org/web/20250423231021/https://en.wikipedia.org/wiki/Half-Life_(video_game)"
+    },
+    "https://en.wikipedia.org/wiki/ICQ": {
+      "timestamp": "20250424060531",
+      "url": "https://web.archive.org/web/20250424060531/https://en.wikipedia.org/wiki/ICQ"
+    },
+    "https://en.wikipedia.org/wiki/MSN_Messenger": {
+      "timestamp": "20250420232438",
+      "url": "https://web.archive.org/web/20250420232438/https://en.wikipedia.org/wiki/MSN_Messenger"
+    },
+    "https://en.wikipedia.org/wiki/Team_Fortress_Classic": {
+      "timestamp": "20250503230336",
+      "url": "https://web.archive.org/web/20250503230336/https://en.wikipedia.org/wiki/Team_Fortress_Classic"
+    },
+    "https://www.4corn.co.uk/archimedes.php": {
+      "timestamp": "20250423075047",
+      "url": "https://web.archive.org/web/20250423075047/https://www.4corn.co.uk/archimedes.php"
+    }
+  },
+  "2025-04-26": {
+    "https://www.imdb.com/title/tt14688458/": {
+      "timestamp": "20250327084821",
+      "url": "https://web.archive.org/web/20250327084821/https://www.imdb.com/title/tt14688458/"
+    },
+    "https://www.imdb.com/title/tt28228082/": {
+      "timestamp": "20250420234538",
+      "url": "https://web.archive.org/web/20250420234538/https://www.imdb.com/title/tt28228082"
+    },
+    "https://www.imdb.com/title/tt29359584/": {
+      "timestamp": "20250417190744",
+      "url": "https://web.archive.org/web/20250417190744/https://www.imdb.com/title/tt29359584"
+    },
+    "https://www.imdb.com/title/tt4236770": {
+      "timestamp": "20250428031200",
+      "url": "https://web.archive.org/web/20250428031200/https://www.imdb.com/title/tt4236770/"
+    },
+    "https://www.imdb.com/title/tt7661390": {
+      "timestamp": "20250426194900",
+      "url": "https://web.archive.org/web/20250426194900/https://www.imdb.com/title/tt7661390/"
+    }
+  },
+  "2025-05-03": {
+    "https://www.imdb.com/title/tt0090163/": {
+      "timestamp": "20250430150200",
+      "url": "https://web.archive.org/web/20250430150200/https://www.imdb.com/title/tt0090163/"
+    }
+  },
+  "2025-05-10": {
+    "https://www.imdb.com/title/tt9909248/": {
+      "timestamp": "20250421001821",
+      "url": "https://web.archive.org/web/20250421001821/https://www.imdb.com/title/tt9909248/"
+    }
+  },
+  "2025-05-18": {
+    "https://dubaifintechsummit.com/": {
+      "timestamp": "20250514035937",
+      "url": "https://web.archive.org/web/20250514035937/https://dubaifintechsummit.com/"
+    }
+  },
+  "2025-05-19": {
+    "https://falconllm.tii.ae/": {
+      "timestamp": "20250505113901",
+      "url": "https://web.archive.org/web/20250505113901/https://falconllm.tii.ae/"
+    },
+    "https://ifm.mbzuai.ac.ae/": {
+      "timestamp": "20250523142633",
+      "url": "https://web.archive.org/web/20250523142633/https://ifm.mbzuai.ac.ae/"
+    },
+    "https://thefintechtimes.com/uae-among-most-targeted-countries-by-malware-attacks-reveals-acronis/": {
+      "timestamp": "20250613005707",
+      "url": "https://web.archive.org/web/20250613005707/https://thefintechtimes.com/uae-among-most-targeted-countries-by-malware-attacks-reveals-acronis/"
+    },
+    "https://www.intelligentcio.com/me/2025/05/11/ransomware-attacks-in-uae-increased-32-yoy-in-2024-says-uae-cybersecurity-council/": {
+      "timestamp": "20250514064013",
+      "url": "https://web.archive.org/web/20250514064013/https://www.intelligentcio.com/me/2025/05/11/ransomware-attacks-in-uae-increased-32-yoy-in-2024-says-uae-cybersecurity-council/"
+    }
+  },
+  "2025-05-31": {
+    "https://www.imdb.com/title/tt10813940/": {
+      "timestamp": "20250605155901",
+      "url": "https://web.archive.org/web/20250605155901/https://www.imdb.com/title/tt10813940/"
+    },
+    "https://www.imdb.com/title/tt36590949/": {
+      "timestamp": "20250518191536",
+      "url": "https://web.archive.org/web/20250518191536/https://www.imdb.com/title/tt36590949/"
+    }
+  },
+  "2025-06-07": {
+    "https://www.imdb.com/title/tt10813940/": {
+      "timestamp": "20250605155901",
+      "url": "https://web.archive.org/web/20250605155901/https://www.imdb.com/title/tt10813940/"
+    },
+    "https://www.imdb.com/title/tt31433814": {
+      "timestamp": "20250531231846",
+      "url": "https://web.archive.org/web/20250531231846/https://www.imdb.com/title/tt31433814/"
+    }
+  },
+  "2025-06-13": {
+    "https://www.imdb.com/title/tt10813940/": {
+      "timestamp": "20250605155901",
+      "url": "https://web.archive.org/web/20250605155901/https://www.imdb.com/title/tt10813940/"
+    },
+    "https://www.imdb.com/title/tt3581920": {
+      "timestamp": "20250616180057",
+      "url": "https://web.archive.org/web/20250616180057/https://www.imdb.com/title/tt3581920/"
+    }
+  },
+  "2025-06-29": {
+    "https://www.imdb.com/title/tt11280740/": {
+      "timestamp": "20250616215755",
+      "url": "https://web.archive.org/web/20250616215755/https://www.imdb.com/title/tt11280740/"
+    }
+  },
+  "2025-07-05": {
+    "https://www.imdb.com/title/tt32146518/": {
+      "timestamp": "20250717084209",
+      "url": "https://web.archive.org/web/20250717084209/https://www.imdb.com/title/tt32146518/"
+    }
+  },
+  "2025-07-26": {
+    "https://www.imdb.com/title/tt14269590/": {
+      "timestamp": "20250713124347",
+      "url": "https://web.archive.org/web/20250713124347/https://www.imdb.com/title/tt14269590"
+    },
+    "https://www.imdb.com/title/tt27995114": {
+      "timestamp": "20250810043049",
+      "url": "https://web.archive.org/web/20250810043049/https://www.imdb.com/title/tt27995114/"
+    },
+    "https://www.imdb.com/title/tt30406366/": {
+      "timestamp": "20250725082647",
+      "url": "https://web.archive.org/web/20250725082647/https://www.imdb.com/title/tt30406366/"
+    }
+  },
+  "2025-08-02": {
+    "https://www.imdb.com/title/tt10919420": {
+      "timestamp": "20250730051913",
+      "url": "https://web.archive.org/web/20250730051913/https://www.imdb.com/title/tt10919420/"
+    },
+    "https://www.imdb.com/title/tt28118211": {
+      "timestamp": "20250810044016",
+      "url": "https://web.archive.org/web/20250810044016/https://www.imdb.com/title/tt28118211/"
+    },
+    "https://www.imdb.com/title/tt32066226/": {
+      "timestamp": "20250806200429",
+      "url": "https://web.archive.org/web/20250806200429/https://www.imdb.com/title/tt32066226"
+    },
+    "https://www.imdb.com/title/tt37439438": {
+      "timestamp": "20250719074103",
+      "url": "https://web.archive.org/web/20250719074103/https://www.imdb.com/title/tt37439438"
+    }
+  },
+  "2025-08-15": {
+    "https://www.imdb.com/title/tt5834204/": {
+      "timestamp": "20250810043121",
+      "url": "https://web.archive.org/web/20250810043121/https://www.imdb.com/title/tt5834204/"
+    }
+  },
+  "2025-08-31": {
+    "https://www.imdb.com/title/tt13918776/": {
+      "timestamp": "20250919180815",
+      "url": "https://web.archive.org/web/20250919180815/https://www.imdb.com/title/tt13918776/"
+    },
+    "https://www.imdb.com/title/tt37694631/": {
+      "timestamp": "20250830172341",
+      "url": "https://web.archive.org/web/20250830172341/https://www.imdb.com/title/tt37694631"
+    }
+  },
+  "2025-09-06": {
+    "https://www.imdb.com/title/tt13918776/": {
+      "timestamp": "20250919180815",
+      "url": "https://web.archive.org/web/20250919180815/https://www.imdb.com/title/tt13918776/"
+    },
+    "https://www.imdb.com/title/tt36981721/": {
+      "timestamp": "20250827192012",
+      "url": "https://web.archive.org/web/20250827192012/https://www.imdb.com/title/tt36981721"
+    },
+    "https://www.imdb.com/title/tt7826376": {
+      "timestamp": "20250831090707",
+      "url": "https://web.archive.org/web/20250831090707/https://www.imdb.com/title/tt7826376/"
+    }
+  },
+  "2025-09-14": {
+    "https://www.imdb.com/title/tt13443470/": {
+      "timestamp": "20250913071602",
+      "url": "https://web.archive.org/web/20250913071602/https://www.imdb.com/title/tt13443470/"
+    },
+    "https://www.imdb.com/title/tt33043892/": {
+      "timestamp": "20250913071553",
+      "url": "https://web.archive.org/web/20250913071553/https://www.imdb.com/title/tt33043892"
+    },
+    "https://www.imdb.com/title/tt37806493/": {
+      "timestamp": "20250910194259",
+      "url": "https://web.archive.org/web/20250910194259/https://www.imdb.com/title/tt37806493/"
+    }
+  },
+  "2025-09-21": {
+    "https://www.imdb.com/title/tt32267726/": {
+      "timestamp": "20250922112051",
+      "url": "https://web.archive.org/web/20250922112051/https://www.imdb.com/title/tt32267726/"
+    }
+  },
+  "2025-09-27": {
+    "https://www.imdb.com/title/tt28615598/": {
+      "timestamp": "20250828103444",
+      "url": "https://web.archive.org/web/20250828103444/https://www.imdb.com/title/tt28615598"
+    }
+  },
+  "2025-10-04": {
+    "https://www.imdb.com/title/tt4934214/": {
+      "timestamp": "20251025020140",
+      "url": "https://web.archive.org/web/20251025020140/https://www.imdb.com/title/tt4934214/"
+    }
+  },
   "2025-10-11": {
+    "https://www.imdb.com/title/tt0421099/": {
+      "timestamp": "20251108162716",
+      "url": "https://web.archive.org/web/20251108162716/https://www.imdb.com/title/tt0421099/"
+    },
     "https://www.imdb.com/title/tt12327578/": {
       "timestamp": "20251002171446",
       "url": "https://web.archive.org/web/20251002171446/https://www.imdb.com/title/tt12327578/"
+    },
+    "https://www.imdb.com/title/tt27427326/": {
+      "timestamp": "20251009011732",
+      "url": "https://web.archive.org/web/20251009011732/https://www.imdb.com/title/tt27427326/"
+    },
+    "https://www.imdb.com/title/tt31183637/": {
+      "timestamp": "20251006221025",
+      "url": "https://web.archive.org/web/20251006221025/https://www.imdb.com/title/tt31183637/"
+    }
+  },
+  "2025-10-18": {
+    "https://www.imdb.com/title/tt0421099/": {
+      "timestamp": "20251108162716",
+      "url": "https://web.archive.org/web/20251108162716/https://www.imdb.com/title/tt0421099/"
     }
   },
   "2025-11-01": {
     "https://www.imdb.com/title/tt14466018/": {
       "timestamp": "20251113171709",
       "url": "https://web.archive.org/web/20251113171709/https://www.imdb.com/title/tt14466018/"
+    },
+    "https://www.imdb.com/title/tt32315888/": {
+      "timestamp": "20251026183628",
+      "url": "https://web.archive.org/web/20251026183628/https://www.imdb.com/title/tt32315888/"
+    }
+  },
+  "2025-11-09": {
+    "https://www.imdb.com/title/tt11691774/": {
+      "timestamp": "20251107043213",
+      "url": "https://web.archive.org/web/20251107043213/https://www.imdb.com/title/tt11691774"
+    },
+    "https://www.imdb.com/title/tt13159924/": {
+      "timestamp": "20251107041531",
+      "url": "https://web.archive.org/web/20251107041531/https://www.imdb.com/title/tt13159924"
+    },
+    "https://www.imdb.com/title/tt33248156/": {
+      "timestamp": "20251102160236",
+      "url": "https://web.archive.org/web/20251102160236/https://www.imdb.com/title/tt33248156/"
     }
   },
   "2025-11-15": {
+    "https://www.imdb.com/title/tt11958610/": {
+      "timestamp": "20251124115257",
+      "url": "https://web.archive.org/web/20251124115257/https://www.imdb.com/title/tt11958610/"
+    },
     "https://www.imdb.com/title/tt26933824/": {
       "timestamp": "20251115192534",
       "url": "https://web.archive.org/web/20251115192534/https://www.imdb.com/title/tt26933824/"
+    },
+    "https://www.imdb.com/title/tt4934214/": {
+      "timestamp": "20251115195635",
+      "url": "https://web.archive.org/web/20251115195635/https://www.imdb.com/title/tt4934214"
+    }
+  },
+  "2025-11-22": {
+    "https://www.imdb.com/title/tt35615598/": {
+      "timestamp": "20251116004852",
+      "url": "https://web.archive.org/web/20251116004852/https://www.imdb.com/title/tt35615598"
+    }
+  },
+  "2025-12-07": {
+    "https://www.imdb.com/title/tt4354880/": {
+      "timestamp": "20251202004205",
+      "url": "https://web.archive.org/web/20251202004205/https://www.imdb.com/title/tt4354880"
+    },
+    "https://www.imdb.com/title/tt5875444/": {
+      "timestamp": "20251202223738",
+      "url": "https://web.archive.org/web/20251202223738/https://www.imdb.com/title/tt5875444/"
+    }
+  },
+  "2025-12-13": {
+    "https://www.imdb.com/title/tt11098386/": {
+      "timestamp": "20251203094845",
+      "url": "https://web.archive.org/web/20251203094845/https://www.imdb.com/title/tt11098386"
+    },
+    "https://www.imdb.com/title/tt4354880/": {
+      "timestamp": "20251202004205",
+      "url": "https://web.archive.org/web/20251202004205/https://www.imdb.com/title/tt4354880"
+    }
+  },
+  "2025-12-19": {
+    "https://www.imdb.com/title/tt0100157/": {
+      "timestamp": "20251221114811",
+      "url": "https://web.archive.org/web/20251221114811/https://www.imdb.com/title/tt0100157/"
+    },
+    "https://www.imdb.com/title/tt0107290/": {
+      "timestamp": "20251224153506",
+      "url": "https://web.archive.org/web/20251224153506/https://www.imdb.com/title/tt0107290/"
+    },
+    "https://www.imdb.com/title/tt0119567/": {
+      "timestamp": "20251226081403",
+      "url": "https://web.archive.org/web/20251226081403/https://www.imdb.com/title/tt0119567/"
+    },
+    "https://www.imdb.com/title/tt0163025/": {
+      "timestamp": "20260119011045",
+      "url": "https://web.archive.org/web/20260119011045/https://www.imdb.com/title/tt0163025"
+    },
+    "https://www.imdb.com/title/tt0369610/": {
+      "timestamp": "20251216214122",
+      "url": "https://web.archive.org/web/20251216214122/https://www.imdb.com/title/tt0369610/"
+    },
+    "https://www.imdb.com/title/tt4881806/": {
+      "timestamp": "20251216080802",
+      "url": "https://web.archive.org/web/20251216080802/https://www.imdb.com/title/tt4881806/"
+    },
+    "https://www.imdb.com/title/tt8740790/": {
+      "timestamp": "20260108101421",
+      "url": "https://web.archive.org/web/20260108101421/https://www.imdb.com/title/tt8740790/"
+    }
+  },
+  "2025-12-28": {
+    "https://www.imdb.com/title/tt4574334/": {
+      "timestamp": "20251227002814",
+      "url": "https://web.archive.org/web/20251227002814/https://www.imdb.com/title/tt4574334/"
+    },
+    "https://www.imdb.com/title/tt8740790/": {
+      "timestamp": "20260108101421",
+      "url": "https://web.archive.org/web/20260108101421/https://www.imdb.com/title/tt8740790/"
+    }
+  },
+  "2026-01-03": {
+    "https://www.imdb.com/title/tt0073195/": {
+      "timestamp": "20260102102257",
+      "url": "https://web.archive.org/web/20260102102257/https://www.imdb.com/title/tt0073195/"
+    },
+    "https://www.imdb.com/title/tt0387764/": {
+      "timestamp": "20251222114225",
+      "url": "https://web.archive.org/web/20251222114225/https://www.imdb.com/title/tt0387764/"
+    },
+    "https://www.imdb.com/title/tt10374610/": {
+      "timestamp": "20260102071354",
+      "url": "https://web.archive.org/web/20260102071354/https://www.imdb.com/title/tt10374610/"
+    },
+    "https://www.imdb.com/title/tt14364480/": {
+      "timestamp": "20260103004444",
+      "url": "https://web.archive.org/web/20260103004444/https://www.imdb.com/title/tt14364480/"
+    },
+    "https://www.imdb.com/title/tt33022767/": {
+      "timestamp": "20260107005334",
+      "url": "https://web.archive.org/web/20260107005334/https://www.imdb.com/title/tt33022767"
+    },
+    "https://www.imdb.com/title/tt33378120/": {
+      "timestamp": "20260105040755",
+      "url": "https://web.archive.org/web/20260105040755/https://www.imdb.com/title/tt33378120"
+    },
+    "https://www.imdb.com/title/tt35629777/": {
+      "timestamp": "20251229235052",
+      "url": "https://web.archive.org/web/20251229235052/https://www.imdb.com/title/tt35629777/"
+    },
+    "https://www.imdb.com/title/tt39089566/": {
+      "timestamp": "20260128053944",
+      "url": "https://web.archive.org/web/20260128053944/https://www.imdb.com/title/tt39089566/"
+    },
+    "https://www.imdb.com/title/tt4574334/": {
+      "timestamp": "20260103230829",
+      "url": "https://web.archive.org/web/20260103230829/https://www.imdb.com/title/tt4574334/"
+    },
+    "https://www.imdb.com/title/tt4779682/": {
+      "timestamp": "20260111141316",
+      "url": "https://web.archive.org/web/20260111141316/https://www.imdb.com/title/tt4779682/"
+    },
+    "https://www.imdb.com/title/tt9224104/": {
+      "timestamp": "20260129171414",
+      "url": "https://web.archive.org/web/20260129171414/https://www.imdb.com/title/tt9224104"
+    },
+    "https://www.imdb.com/title/tt9619824/": {
+      "timestamp": "20260104045913",
+      "url": "https://web.archive.org/web/20260104045913/https://www.imdb.com/title/tt9619824/"
+    }
+  },
+  "2026-01-17": {
+    "https://en.wikipedia.org/wiki/ISO/IEC_20000": {
+      "timestamp": "20260114095852",
+      "url": "https://web.archive.org/web/20260114095852/https://en.wikipedia.org/wiki/ISO/IEC_20000"
+    },
+    "https://www.boys-hall.com/": {
+      "timestamp": "20260115062101",
+      "url": "https://web.archive.org/web/20260115062101/https://www.boys-hall.com/"
+    },
+    "https://www.imdb.com/title/tt31091039/": {
+      "timestamp": "20260113151636",
+      "url": "https://web.archive.org/web/20260113151636/https://www.imdb.com/title/tt31091039"
+    },
+    "https://www.imdb.com/title/tt4574334/": {
+      "timestamp": "20260116121110",
+      "url": "https://web.archive.org/web/20260116121110/https://www.imdb.com/title/tt4574334/"
+    }
+  },
+  "2026-01-25": {
+    "https://www.imdb.com/title/tt23743442/": {
+      "timestamp": "20260201080501",
+      "url": "https://web.archive.org/web/20260201080501/https://www.imdb.com/title/tt23743442"
+    },
+    "https://www.imdb.com/title/tt31495377/": {
+      "timestamp": "20260118010619",
+      "url": "https://web.archive.org/web/20260118010619/https://www.imdb.com/title/tt31495377/"
+    },
+    "https://www.imdb.com/title/tt4574334/": {
+      "timestamp": "20260126151316",
+      "url": "https://web.archive.org/web/20260126151316/https://www.imdb.com/title/tt4574334/"
+    }
+  },
+  "2026-01-31": {
+    "https://www.imdb.com/title/tt7259746/": {
+      "timestamp": "20260124182721",
+      "url": "https://web.archive.org/web/20260124182721/https://www.imdb.com/title/tt7259746/"
+    }
+  },
+  "2026-02-07": {
+    "https://www.imdb.com/title/tt39298503/": {
+      "timestamp": "20260107201839",
+      "url": "https://web.archive.org/web/20260107201839/https://www.imdb.com/title/tt39298503"
+    }
+  },
+  "2026-02-14": {
+    "https://www.imdb.com/title/tt12637874/": {
+      "timestamp": "20260215000912",
+      "url": "https://web.archive.org/web/20260215000912/https://www.imdb.com/title/tt12637874/"
+    },
+    "https://www.imdb.com/title/tt31974288/": {
+      "timestamp": "20260216160709",
+      "url": "https://web.archive.org/web/20260216160709/https://www.imdb.com/title/tt31974288"
+    },
+    "https://www.imdb.com/title/tt34258509/": {
+      "timestamp": "20260212190238",
+      "url": "https://web.archive.org/web/20260212190238/https://www.imdb.com/title/tt34258509/"
+    }
+  },
+  "2026-02-21": {
+    "https://www.imdb.com/title/tt1515193/": {
+      "timestamp": "20260318042720",
+      "url": "https://web.archive.org/web/20260318042720/https://www.imdb.com/title/tt1515193/"
+    }
+  },
+  "2026-02-28": {
+    "https://www.imdb.com/title/tt1515193/": {
+      "timestamp": "20260318042720",
+      "url": "https://web.archive.org/web/20260318042720/https://www.imdb.com/title/tt1515193/"
+    }
+  },
+  "2026-03-08": {
+    "https://www.imdb.com/title/tt11041332/": {
+      "timestamp": "20260223131514",
+      "url": "https://web.archive.org/web/20260223131514/https://www.imdb.com/title/tt11041332/"
+    },
+    "https://www.imdb.com/title/tt8740790/": {
+      "timestamp": "20260307154319",
+      "url": "https://web.archive.org/web/20260307154319/https://www.imdb.com/title/tt8740790/"
+    }
+  },
+  "2026-03-14": {
+    "https://www.imdb.com/title/tt1515193/": {
+      "timestamp": "20260318042720",
+      "url": "https://web.archive.org/web/20260318042720/https://www.imdb.com/title/tt1515193/"
+    },
+    "https://www.imdb.com/title/tt35836615/": {
+      "timestamp": "20260327035044",
+      "url": "https://web.archive.org/web/20260327035044/https://www.imdb.com/title/tt35836615/"
+    }
+  },
+  "2026-03-21": {
+    "https://www.imdb.com/title/tt39792948/": {
+      "timestamp": "20260319195446",
+      "url": "https://web.archive.org/web/20260319195446/https://www.imdb.com/title/tt39792948/"
+    },
+    "https://www.imdb.com/title/tt8622160/": {
+      "timestamp": "20260316204120",
+      "url": "https://web.archive.org/web/20260316204120/https://www.imdb.com/title/tt8622160/"
+    }
+  },
+  "2026-03-29": {
+    "https://www.goodreads.com/book/show/214490408-house-of-huawei": {
+      "timestamp": "20260304085418",
+      "url": "https://web.archive.org/web/20260304085418/https://www.goodreads.com/book/show/214490408-house-of-huawei"
+    },
+    "https://www.imdb.com/title/tt38504111/": {
+      "timestamp": "20260311214716",
+      "url": "https://web.archive.org/web/20260311214716/https://www.imdb.com/title/tt38504111/"
+    }
+  },
+  "2026-03-31": {
+    "https://agilemanifesto.org/": {
+      "timestamp": "20260329165727",
+      "url": "https://web.archive.org/web/20260329165727/https://agilemanifesto.org/"
+    },
+    "https://en.wikipedia.org/wiki/C4_model": {
+      "timestamp": "20260416123805",
+      "url": "https://web.archive.org/web/20260416123805/https://en.wikipedia.org/wiki/C4_model"
+    },
+    "https://en.wikipedia.org/wiki/Capability_Maturity_Model_Integration": {
+      "timestamp": "20260331140352",
+      "url": "https://web.archive.org/web/20260331140352/https://en.wikipedia.org/wiki/Capability_Maturity_Model_Integration"
+    },
+    "https://en.wikipedia.org/wiki/ISO/IEC_12207": {
+      "timestamp": "20260403130719",
+      "url": "https://web.archive.org/web/20260403130719/https://en.wikipedia.org/wiki/ISO/IEC_12207"
+    },
+    "https://en.wikipedia.org/wiki/ITIL": {
+      "timestamp": "20260326081410",
+      "url": "https://web.archive.org/web/20260326081410/https://en.wikipedia.org/wiki/ITIL"
+    },
+    "https://en.wikipedia.org/wiki/MIL-STD-498": {
+      "timestamp": "20260416023052",
+      "url": "https://web.archive.org/web/20260416023052/https://en.wikipedia.org/wiki/MIL-STD-498"
+    },
+    "https://en.wikipedia.org/wiki/Unified_Modeling_Language": {
+      "timestamp": "20260401104330",
+      "url": "https://web.archive.org/web/20260401104330/https://en.wikipedia.org/wiki/Unified_Modeling_Language"
+    },
+    "https://github.com/lgazo/drawio-mcp-server": {
+      "timestamp": "20260311112236",
+      "url": "https://web.archive.org/web/20260311112236/https://github.com/lgazo/drawio-mcp-server"
+    },
+    "https://github.com/patrickchugh/terravision": {
+      "timestamp": "20260328180354",
+      "url": "https://web.archive.org/web/20260328180354/https://github.com/patrickchugh/terravision"
+    },
+    "https://martinfowler.com/bliki/ArchitectureDecisionRecord.html": {
+      "timestamp": "20260327040735",
+      "url": "https://web.archive.org/web/20260327040735/https://martinfowler.com/bliki/ArchitectureDecisionRecord.html"
+    },
+    "https://mermaid.js.org/": {
+      "timestamp": "20260330212337",
+      "url": "https://web.archive.org/web/20260330212337/https://mermaid.js.org/"
+    },
+    "https://thomasthornton.cloud/draw-io-mcp-for-diagram-generation-why-its-worth-using/": {
+      "timestamp": "20260319031847",
+      "url": "https://web.archive.org/web/20260319031847/https://thomasthornton.cloud/draw-io-mcp-for-diagram-generation-why-its-worth-using/"
+    },
+    "https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions": {
+      "timestamp": "20260317091836",
+      "url": "https://web.archive.org/web/20260317091836/https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions"
+    },
+    "https://www.drawio.com/": {
+      "timestamp": "20260401015121",
+      "url": "https://web.archive.org/web/20260401015121/https://www.drawio.com/"
+    }
+  },
+  "2026-04-04": {
+    "https://www.goodreads.com/book/show/214490408-house-of-huawei": {
+      "timestamp": "20260304085418",
+      "url": "https://web.archive.org/web/20260304085418/https://www.goodreads.com/book/show/214490408-house-of-huawei"
+    },
+    "https://www.imdb.com/title/tt1888075/": {
+      "timestamp": "20260324020017",
+      "url": "https://web.archive.org/web/20260324020017/https://www.imdb.com/title/tt1888075/"
+    },
+    "https://www.imdb.com/title/tt31938062/": {
+      "timestamp": "20260403223140",
+      "url": "https://web.archive.org/web/20260403223140/https://www.imdb.com/title/tt31938062/"
+    },
+    "https://www.imdb.com/title/tt39999105/": {
+      "timestamp": "20260316234420",
+      "url": "https://web.archive.org/web/20260316234420/https://www.imdb.com/title/tt39999105/"
+    },
+    "https://www.imdb.com/title/tt7120662/": {
+      "timestamp": "20260411053817",
+      "url": "https://web.archive.org/web/20260411053817/https://www.imdb.com/title/tt7120662/"
+    }
+  },
+  "2026-04-12": {
+    "https://www.imdb.com/title/tt10982034/": {
+      "timestamp": "20260501022514",
+      "url": "https://web.archive.org/web/20260501022514/https://www.imdb.com/title/tt10982034"
+    },
+    "https://www.imdb.com/title/tt27557666/": {
+      "timestamp": "20260406230111",
+      "url": "https://web.archive.org/web/20260406230111/https://www.imdb.com/title/tt27557666/"
+    },
+    "https://www.imdb.com/title/tt35050741/": {
+      "timestamp": "20260321050601",
+      "url": "https://web.archive.org/web/20260321050601/https://www.imdb.com/title/tt35050741/"
+    },
+    "https://www.imdb.com/title/tt8201186/": {
+      "timestamp": "20260410002006",
+      "url": "https://web.archive.org/web/20260410002006/https://www.imdb.com/title/tt8201186"
+    },
+    "https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/09/copilot-cowork-a-new-way-of-getting-work-done/": {
+      "timestamp": "20260412001039",
+      "url": "https://web.archive.org/web/20260412001039/https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/09/copilot-cowork-a-new-way-of-getting-work-done/"
+    }
+  },
+  "2026-04-19": {
+    "https://aws.amazon.com/fis/": {
+      "timestamp": "20260423054305",
+      "url": "https://web.archive.org/web/20260423054305/https://aws.amazon.com/fis/"
+    },
+    "https://datamatters.sidley.com/2025/01/07/uk-operational-resilience-rules-are-you-ready-for-31-march-2025/": {
+      "timestamp": "20260412034440",
+      "url": "https://web.archive.org/web/20260412034440/https://datamatters.sidley.com/2025/01/07/uk-operational-resilience-rules-are-you-ready-for-31-march-2025/"
+    },
+    "https://principlesofchaos.org/": {
+      "timestamp": "20260419050057",
+      "url": "https://web.archive.org/web/20260419050057/https://principlesofchaos.org/"
+    },
+    "https://www.bankofengland.co.uk/financial-stability/operational-resilience-of-the-financial-sector/cbest-threat-intelligence-led-assessments-implementation-guide": {
+      "timestamp": "20260515194405",
+      "url": "https://web.archive.org/web/20260515194405/https://www.bankofengland.co.uk/financial-stability/operational-resilience-of-the-financial-sector/cbest-threat-intelligence-led-assessments-implementation-guide"
+    },
+    "https://www.bcs.org/articles-opinion-and-research/25-years-ago-the-iloveyou-worm/": {
+      "timestamp": "20260411221335",
+      "url": "https://web.archive.org/web/20260411221335/https://www.bcs.org/articles-opinion-and-research/25-years-ago-the-iloveyou-worm/"
+    },
+    "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en": {
+      "timestamp": "20260412172019",
+      "url": "https://web.archive.org/web/20260412172019/https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en"
+    },
+    "https://www.imdb.com/title/tt10982034/": {
+      "timestamp": "20260501022514",
+      "url": "https://web.archive.org/web/20260501022514/https://www.imdb.com/title/tt10982034"
+    },
+    "https://www.imdb.com/title/tt36957934/": {
+      "timestamp": "20260415031207",
+      "url": "https://web.archive.org/web/20260415031207/https://www.imdb.com/title/tt36957934/"
+    },
+    "https://www.imdb.com/title/tt8201186/": {
+      "timestamp": "20260423154913",
+      "url": "https://web.archive.org/web/20260423154913/https://www.imdb.com/title/tt8201186"
+    },
+    "https://www.isms.online/iso-27001/annex-a-2022/8-13-information-backup-2022/": {
+      "timestamp": "20260513161813",
+      "url": "https://web.archive.org/web/20260513161813/https://www.isms.online/iso-27001/annex-a-2022/8-13-information-backup-2022/"
+    },
+    "https://www.prnewswire.co.uk/news-releases/organisations-in-the-us-uk-and-germany-unprepared-for-large-scale-digital-disruption-new-study-finds-302741040.html": {
+      "timestamp": "20260415032221",
+      "url": "https://web.archive.org/web/20260415032221/https://www.prnewswire.co.uk/news-releases/organisations-in-the-us-uk-and-germany-unprepared-for-large-scale-digital-disruption-new-study-finds-302741040.html"
+    },
+    "https://www.theregister.com/off-prem/2025/10/20/aws-outage-exposes-achilles-heel-central-control-plane/1236001": {
+      "timestamp": "20260506100455",
+      "url": "https://web.archive.org/web/20260506100455/https://www.theregister.com/off-prem/2025/10/20/aws-outage-exposes-achilles-heel-central-control-plane/1236001"
+    },
+    "https://www.theregister.com/off-prem/2025/10/29/microsoft-azure-challenges-aws-for-downtime-crown/1253365": {
+      "timestamp": "20260506185825",
+      "url": "https://web.archive.org/web/20260506185825/https://www.theregister.com/off-prem/2025/10/29/microsoft-azure-challenges-aws-for-downtime-crown/1253365"
+    },
+    "https://www.yeswehack.com/news/cve-surge-record-jump-vulnerabilities": {
+      "timestamp": "20260416173739",
+      "url": "https://web.archive.org/web/20260416173739/https://www.yeswehack.com/news/cve-surge-record-jump-vulnerabilities"
+    }
+  },
+  "2026-04-25": {
+    "https://www.imdb.com/title/tt8201186/": {
+      "timestamp": "20260423154915",
+      "url": "https://web.archive.org/web/20260423154915/https://www.imdb.com/title/tt8201186"
+    }
+  },
+  "2026-05-04": {
+    "https://www.imdb.com/title/tt22091076/": {
+      "timestamp": "20260503144455",
+      "url": "https://web.archive.org/web/20260503144455/https://www.imdb.com/title/tt22091076/"
+    },
+    "https://www.imdb.com/title/tt35931863/": {
+      "timestamp": "20260410172845",
+      "url": "https://web.archive.org/web/20260410172845/https://www.imdb.com/title/tt35931863"
+    }
+  },
+  "2026-05-09": {
+    "https://www.imdb.com/title/tt14879018": {
+      "timestamp": "20260502043751",
+      "url": "https://web.archive.org/web/20260502043751/https://www.imdb.com/title/tt14879018/"
+    },
+    "https://www.imdb.com/title/tt31631142/": {
+      "timestamp": "20260428191056",
+      "url": "https://web.archive.org/web/20260428191056/https://www.imdb.com/title/tt31631142"
+    }
+  },
+  "2026-05-23": {
+    "https://www.imdb.com/title/tt0413573/": {
+      "timestamp": "20260521202654",
+      "url": "https://web.archive.org/web/20260521202654/https://www.imdb.com/title/tt0413573/"
+    },
+    "https://www.imdb.com/title/tt1190634/": {
+      "timestamp": "20260522154919",
+      "url": "https://web.archive.org/web/20260522154919/https://www.imdb.com/title/tt1190634/"
+    },
+    "https://www.imdb.com/title/tt30826447/": {
+      "timestamp": "20260528170138",
+      "url": "https://web.archive.org/web/20260528170138/https://www.imdb.com/title/tt30826447/"
+    },
+    "https://www.imdb.com/title/tt33305711/": {
+      "timestamp": "20260605012822",
+      "url": "https://web.archive.org/web/20260605012822/https://www.imdb.com/title/tt33305711"
+    }
+  },
+  "2026-05-30": {
+    "https://www.imdb.com/title/tt10970762/": {
+      "timestamp": "20260530230244",
+      "url": "https://web.archive.org/web/20260530230244/https://www.imdb.com/title/tt10970762/"
+    },
+    "https://www.imdb.com/title/tt32477632/": {
+      "timestamp": "20260519175347",
+      "url": "https://web.archive.org/web/20260519175347/https://www.imdb.com/title/tt32477632/"
+    },
+    "https://www.imdb.com/title/tt33265765/": {
+      "timestamp": "20260608103633",
+      "url": "https://web.archive.org/web/20260608103633/https://www.imdb.com/title/tt33265765/"
+    },
+    "https://www.imdb.com/title/tt36118374/": {
+      "timestamp": "20260525130044",
+      "url": "https://web.archive.org/web/20260525130044/https://www.imdb.com/title/tt36118374"
+    }
+  },
+  "2026-06-06": {
+    "https://www.imdb.com/title/tt27557289/": {
+      "timestamp": "20260608103829",
+      "url": "https://web.archive.org/web/20260608103829/https://www.imdb.com/title/tt27557289/"
+    },
+    "https://www.imdb.com/title/tt30826447/": {
+      "timestamp": "20260608103155",
+      "url": "https://web.archive.org/web/20260608103155/https://www.imdb.com/title/tt30826447/"
+    }
+  },
+  "2026-06-13": {
+    "https://www.imdb.com/title/tt27444205/": {
+      "timestamp": "20260615101106",
+      "url": "https://web.archive.org/web/20260615101106/https://www.imdb.com/title/tt27444205/"
+    }
+  },
+  "2026-06-14": {
+    "https://copilot.microsoft.com/": {
+      "timestamp": "20260613205847",
+      "url": "https://web.archive.org/web/20260613205847/https://copilot.microsoft.com/"
+    },
+    "https://ctl.stanford.edu/weekly-planning-time-blocking-method": {
+      "timestamp": "20260610004455",
+      "url": "https://web.archive.org/web/20260610004455/https://ctl.stanford.edu/weekly-planning-time-blocking-method"
+    },
+    "https://github.com/features/copilot": {
+      "timestamp": "20260614012433",
+      "url": "https://web.archive.org/web/20260614012433/https://github.com/features/copilot"
+    },
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-faq#can-i-create-my-own-custom-skills": {
+      "timestamp": "20260618000323",
+      "url": "https://web.archive.org/web/20260618000323/https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-faq#can-i-create-my-own-custom-skills"
+    },
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-plugin-development#convert-an-existing-claude-plugin": {
+      "timestamp": "20260611212551",
+      "url": "https://web.archive.org/web/20260611212551/https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-plugin-development#convert-an-existing-claude-plugin"
+    },
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/": {
+      "timestamp": "20260702004843",
+      "url": "https://web.archive.org/web/20260702004843/https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/"
+    },
+    "https://openai.com/index/introducing-workspace-agents-in-chatgpt/": {
+      "timestamp": "20260610233835",
+      "url": "https://web.archive.org/web/20260610233835/https://openai.com/index/introducing-workspace-agents-in-chatgpt/"
+    },
+    "https://robquickenden.blog/2026/06/what-is-microsoft-scout/": {
+      "timestamp": "20260615150310",
+      "url": "https://web.archive.org/web/20260615150310/https://robquickenden.blog/2026/06/what-is-microsoft-scout/"
+    },
+    "https://support.claude.com/en/articles/13947068-assign-tasks-from-anywhere-in-claude-cowork": {
+      "timestamp": "20260615051711",
+      "url": "https://web.archive.org/web/20260615051711/https://support.claude.com/en/articles/13947068-assign-tasks-from-anywhere-in-claude-cowork"
+    },
+    "https://support.microsoft.com/en-us/teams/copilot/facilitator-in-microsoft-teams-meetings": {
+      "timestamp": "20260614164519",
+      "url": "https://web.archive.org/web/20260614164519/https://support.microsoft.com/en-US/teams/copilot/facilitator-in-microsoft-teams-meetings"
+    },
+    "https://www.anthropic.com/product/claude-cowork": {
+      "timestamp": "20260613030428",
+      "url": "https://web.archive.org/web/20260613030428/https://www.anthropic.com/product/claude-cowork"
+    },
+    "https://www.britannica.com/procon/artificial-intelligence-AI-debate": {
+      "timestamp": "20260705193653",
+      "url": "https://web.archive.org/web/20260705193653/https://www.britannica.com/procon/artificial-intelligence-AI-debate"
+    },
+    "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-program": {
+      "timestamp": "20260614010853",
+      "url": "https://web.archive.org/web/20260614010853/https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-program"
+    },
+    "https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/09/copilot-cowork-a-new-way-of-getting-work-done/": {
+      "timestamp": "20260619230252",
+      "url": "https://web.archive.org/web/20260619230252/https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/09/copilot-cowork-a-new-way-of-getting-work-done/"
+    },
+    "https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/30/copilot-cowork-now-available-in-frontier/": {
+      "timestamp": "20260601041259",
+      "url": "https://web.archive.org/web/20260601041259/https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/30/copilot-cowork-now-available-in-frontier/"
+    },
+    "https://www.promptarmor.com/resources/microsoft-copilot-cowork-exfiltrates-files": {
+      "timestamp": "20260613060505",
+      "url": "https://web.archive.org/web/20260613060505/https://www.promptarmor.com/resources/microsoft-copilot-cowork-exfiltrates-files"
+    },
+    "https://www.youtube.com/watch?v=0_mqsU7yh5Q": {
+      "timestamp": "20260605124918",
+      "url": "https://web.archive.org/web/20260605124918/https://www.youtube.com/watch?v=0_mqsU7yh5Q&feature=youtu.be"
+    },
+    "https://www.youtube.com/watch?v=PoSWJl3xWrI": {
+      "timestamp": "20260606062745",
+      "url": "https://web.archive.org/web/20260606062745/https://www.youtube.com/watch?v=PoSWJl3xWrI"
+    }
+  },
+  "2026-06-20": {
+    "https://www.imdb.com/title/tt27444205/": {
+      "timestamp": "20260615101108",
+      "url": "https://web.archive.org/web/20260615101108/https://www.imdb.com/title/tt27444205/"
+    },
+    "https://www.imdb.com/title/tt2845786/": {
+      "timestamp": "20260621144818",
+      "url": "https://web.archive.org/web/20260621144818/https://www.imdb.com/title/tt2845786/"
+    }
+  },
+  "2026-06-27": {
+    "https://www.imdb.com/title/tt32146518/": {
+      "timestamp": "20260627200325",
+      "url": "https://web.archive.org/web/20260627200325/https://www.imdb.com/title/tt32146518/"
+    },
+    "https://www.imdb.com/title/tt7671070/": {
+      "timestamp": "20260701194925",
+      "url": "https://web.archive.org/web/20260701194925/https://www.imdb.com/title/tt7671070/"
+    }
+  },
+  "2026-07-04": {
+    "https://www.claranet.com/uk/news/claranet-acquires-six-degrees/": {
+      "timestamp": "20260629131508",
+      "url": "https://web.archive.org/web/20260629131508/https://www.claranet.com/uk/news/claranet-acquires-six-degrees/"
+    },
+    "https://www.imdb.com/title/tt2845786/": {
+      "timestamp": "20260707010911",
+      "url": "https://web.archive.org/web/20260707010911/https://www.imdb.com/title/tt2845786"
+    }
+  },
+  "2026-07-11": {
+    "https://www.imdb.com/title/tt31938062/": {
+      "timestamp": "20260707212709",
+      "url": "https://web.archive.org/web/20260707212709/https://www.imdb.com/title/tt31938062/"
+    },
+    "https://www.imdb.com/title/tt7671070/": {
+      "timestamp": "20260706034015",
+      "url": "https://web.archive.org/web/20260706034015/https://www.imdb.com/title/tt7671070"
+    }
+  },
+  "2026-07-18": {
+    "https://www.imdb.com/title/tt2845786/": {
+      "timestamp": "20260707010912",
+      "url": "https://web.archive.org/web/20260707010912/https://www.imdb.com/title/tt2845786"
+    },
+    "https://www.imdb.com/title/tt7671070/": {
+      "timestamp": "20260706034015",
+      "url": "https://web.archive.org/web/20260706034015/https://www.imdb.com/title/tt7671070"
+    }
+  },
+  "2026-07-26": {
+    "https://www.imdb.com/title/tt15557874/": {
+      "timestamp": "20260709204928",
+      "url": "https://web.archive.org/web/20260709204928/https://www.imdb.com/title/tt15557874/"
+    },
+    "https://www.imdb.com/title/tt27550719/": {
+      "timestamp": "20260726101445",
+      "url": "https://web.archive.org/web/20260726101445/https://www.imdb.com/title/tt27550719/"
+    },
+    "https://www.imdb.com/title/tt7671070/": {
+      "timestamp": "20260706034015",
+      "url": "https://web.archive.org/web/20260706034015/https://www.imdb.com/title/tt7671070"
+    }
+  },
+  "2026-08-02": {
+    "https://www.imdb.com/title/tt7671070/": {
+      "timestamp": "20260816142202",
+      "url": "https://web.archive.org/web/20260816142202/https://www.imdb.com/title/tt7671070/"
+    },
+    "https://www.imdb.com/title/tt7939800/": {
+      "timestamp": "20260706101734",
+      "url": "https://web.archive.org/web/20260706101734/https://www.imdb.com/title/tt7939800"
+    }
+  },
+  "2026-08-08": {
+    "https://www.imdb.com/title/tt2845786/": {
+      "timestamp": "20260906213634",
+      "url": "https://web.archive.org/web/20260906213634/https://www.imdb.com/title/tt2845786/"
+    }
+  },
+  "2026-08-15": {
+    "https://www.goodreads.com/book/show/182733784-nuclear-war": {
+      "timestamp": "20260823090938",
+      "url": "https://web.archive.org/web/20260823090938/https://www.goodreads.com/book/show/182733784-nuclear-war"
+    }
+  },
+  "2026-08-22": {
+    "https://www.goodreads.com/book/show/182733784-nuclear-war": {
+      "timestamp": "20260823090938",
+      "url": "https://web.archive.org/web/20260823090938/https://www.goodreads.com/book/show/182733784-nuclear-war"
+    }
+  },
+  "2026-08-29": {
+    "https://www.goodreads.com/book/show/182733784-nuclear-war": {
+      "timestamp": "20260823090938",
+      "url": "https://web.archive.org/web/20260823090938/https://www.goodreads.com/book/show/182733784-nuclear-war"
+    },
+    "https://www.imdb.com/title/tt31974367/": {
+      "timestamp": "20260903110842",
+      "url": "https://web.archive.org/web/20260903110842/https://www.imdb.com/title/tt31974367/"
+    },
+    "https://www.imdb.com/title/tt33332385/": {
+      "timestamp": "20260901231334",
+      "url": "https://web.archive.org/web/20260901231334/https://www.imdb.com/title/tt33332385/"
+    }
+  },
+  "2026-09-05": {
+    "https://www.imdb.com/title/tt11958610/": {
+      "timestamp": "20260907151514",
+      "url": "https://web.archive.org/web/20260907151514/https://www.imdb.com/title/tt11958610/"
+    },
+    "https://www.imdb.com/title/tt33332385/": {
+      "timestamp": "20260905090424",
+      "url": "https://web.archive.org/web/20260905090424/https://www.imdb.com/title/tt33332385/"
+    }
+  },
+  "2026-09-12": {
+    "https://www.imdb.com/title/tt32499731/": {
+      "timestamp": "20260922050817",
+      "url": "https://web.archive.org/web/20260922050817/https://www.imdb.com/title/tt32499731/"
+    }
+  },
+  "2026-09-19": {
+    "https://www.imdb.com/title/tt13210838/": {
+      "timestamp": "20260919220122",
+      "url": "https://web.archive.org/web/20260919220122/https://www.imdb.com/title/tt13210838/"
+    },
+    "https://www.imdb.com/title/tt27846061/": {
+      "timestamp": "20260918235914",
+      "url": "https://web.archive.org/web/20260918235914/https://www.imdb.com/title/tt27846061"
+    },
+    "https://www.imdb.com/title/tt28251824/": {
+      "timestamp": "20261007020026",
+      "url": "https://web.archive.org/web/20261007020026/https://www.imdb.com/title/tt28251824/"
+    },
+    "https://www.imdb.com/title/tt9288030/": {
+      "timestamp": "20260919222425",
+      "url": "https://web.archive.org/web/20260919222425/https://www.imdb.com/title/tt9288030"
+    }
+  },
+  "2026-09-26": {
+    "https://www.imdb.com/title/tt13210838/": {
+      "timestamp": "20260925160204",
+      "url": "https://web.archive.org/web/20260925160204/https://www.imdb.com/title/tt13210838/"
+    },
+    "https://www.imdb.com/title/tt27846061/": {
+      "timestamp": "20260925160800",
+      "url": "https://web.archive.org/web/20260925160800/https://www.imdb.com/title/tt27846061/"
+    },
+    "https://www.imdb.com/title/tt9288030/": {
+      "timestamp": "20260925160223",
+      "url": "https://web.archive.org/web/20260925160223/https://www.imdb.com/title/tt9288030/"
+    }
+  },
+  "2026-10-03": {
+    "https://www.imdb.com/title/tt15822846/": {
+      "timestamp": "20260903193524",
+      "url": "https://web.archive.org/web/20260903193524/https://www.imdb.com/title/tt15822846/"
+    },
+    "https://www.imdb.com/title/tt37367168/": {
+      "timestamp": "20260920013925",
+      "url": "https://web.archive.org/web/20260920013925/https://www.imdb.com/title/tt37367168/"
+    },
+    "https://www.imdb.com/title/tt8128344/": {
+      "timestamp": "20260903174201",
+      "url": "https://web.archive.org/web/20260903174201/https://www.imdb.com/title/tt8128344/"
+    }
+  },
+  "2026-10-10": {
+    "https://www.imdb.com/title/tt10986410/": {
+      "timestamp": "20261008125235",
+      "url": "https://web.archive.org/web/20261008125235/https://www.imdb.com/title/tt10986410/"
+    },
+    "https://www.imdb.com/title/tt31510819/": {
+      "timestamp": "20261010185836",
+      "url": "https://web.archive.org/web/20261010185836/https://www.imdb.com/title/tt31510819/"
     }
   },
   "2026-10-18": {
@@ -42,6 +1674,14 @@
       "timestamp": "20261031040334",
       "url": "https://web.archive.org/web/20261031040334/https://blog.readwise.io/readwise-books/"
     },
+    "https://www.goodreads.com/en/book/show/6088007-neuromancer": {
+      "timestamp": "20261106015934",
+      "url": "https://web.archive.org/web/20261106015934/https://www.goodreads.com/en/book/show/6088007-neuromancer"
+    },
+    "https://www.imdb.com/title/tt1068912/": {
+      "timestamp": "20261022120956",
+      "url": "https://web.archive.org/web/20261022120956/https://www.imdb.com/title/tt1068912/"
+    },
     "https://www.imdb.com/title/tt14466018/": {
       "timestamp": "20261018194407",
       "url": "https://web.archive.org/web/20261018194407/https://www.imdb.com/title/tt14466018/"
@@ -56,6 +1696,10 @@
     }
   },
   "2026-11-07": {
+    "https://www.goodreads.com/en/book/show/6088007-neuromancer": {
+      "timestamp": "20261106015934",
+      "url": "https://web.archive.org/web/20261106015934/https://www.goodreads.com/en/book/show/6088007-neuromancer"
+    },
     "https://www.imdb.com/title/tt10915286/": {
       "timestamp": "20261029021532",
       "url": "https://web.archive.org/web/20261029021532/https://www.imdb.com/title/tt10915286/"
@@ -63,6 +1707,10 @@
     "https://www.imdb.com/title/tt33248156/": {
       "timestamp": "20261019233522",
       "url": "https://web.archive.org/web/20261019233522/https://www.imdb.com/title/tt33248156/"
+    },
+    "https://www.imdb.com/title/tt35949226/": {
+      "timestamp": "20261105125102",
+      "url": "https://web.archive.org/web/20261105125102/https://www.imdb.com/title/tt35949226/"
     },
     "https://www.imdb.com/title/tt44941753/": {
       "timestamp": "20261107234921",
