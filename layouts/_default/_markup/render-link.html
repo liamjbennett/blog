@@ -11,6 +11,6 @@
 <a href="{{ $destination | safeURL }}" class="{{ $linkClass }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}{{- if $isExternal -}}<span class="external-link-icon" aria-hidden="true">{{ partial "icons/external-link.html" . }}</span>{{- end -}}</a>
 {{- if and $isExternal (in (slice "posts" "weeknotes") .Page.Section) }}
   {{- with index hugo.Data.wayback (.Page.Date.Format "2006-01-02") }}
-    {{- with index . $destination }}<a class="archive-reference-link" href="{{ .url | safeURL }}" aria-label="Internet Archive copy of {{ $linkText }}" title="View on Internet Archive"><img src="{{ "img/main/internet-archive.ico" | relURL }}" alt="" /></a>{{- end }}
+    {{- with index . $destination }}<a class="archive-reference-link" href="{{ .url | safeURL }}" aria-label="Internet Archive copy of {{ $linkText }}" title="View on Internet Archive">{{ partial "icons/internet-archive.html" . }}</a>{{- end }}
   {{- end }}
 {{- end }}
