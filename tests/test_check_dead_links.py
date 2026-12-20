@@ -9,10 +9,11 @@ from datetime import date
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from socket import EAI_AGAIN, EAI_NONAME, gaierror
+from types import SimpleNamespace
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, urlsplit
 from urllib.request import Request
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import archive_links
@@ -139,6 +140,100 @@ class DeadLinkTests(unittest.TestCase):
                     self.assertIsNone(request.get_header("Range"))
                     self.assertIn("text/html", request.get_header("Accept"))
                     self.assertIn("en", request.get_header("Accept-language"))
+
+    def test_browser_verifies_content_but_not_errors_or_challenges(self):
+        class BrowserError(Exception):
+            pass
+
+        module = SimpleNamespace(Error=BrowserError)
+        for status, title, error, expected in (
+            (200, "An article", None, None),
+            (403, "Forbidden", None, "browser returned HTTP 403"),
+            (200, "Just a moment...", None, "browser encountered an access challenge"),
+            (200, "An article", BrowserError("navigation timed out"), "browser verification failed"),
+        ):
+            with self.subTest(status=status, title=title, error=error):
+                page = Mock()
+                page.goto.return_value.status = status
+                page.goto.side_effect = error
+                page.title.return_value = title
+                page.locator.return_value.count.return_value = 0
+                page.locator.return_value.inner_text.return_value = "Actual article text"
+                context = Mock()
+                context.new_page.return_value = page
+                with patch.dict(sys.modules, {"playwright.sync_api": module}):
+                    result = checker.check_browser("https://example.test/", context)
+                if expected is None:
+                    self.assertIsNone(result)
+                else:
+                    self.assertEqual(result.kind, "UNCHECKED")
+                    self.assertIn(expected, result.detail)
+                    self.assertFalse(result.fixable)
+                page.close.assert_called_once()
+
+    def test_browser_fallback_only_verifies_persistent_403s(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            page = root / "index.html"
+            urls = ["https://example.test/ok", "https://example.test/blocked", "https://example.test/missing"]
+            page.write_text('<div class="post-content">' + "".join(
+                f'<a href="{url}">link</a>' for url in urls
+            ) + "</div>")
+            results = {
+                urls[0]: checker.ExternalResult("UNCHECKED", "HTTP 403", False),
+                urls[1]: checker.ExternalResult("UNCHECKED", "HTTP 403", False),
+                urls[2]: checker.ExternalResult("DEAD", "HTTP 404", True),
+            }
+            output = io.StringIO()
+            context = Mock()
+            with (
+                patch.object(sys, "argv", ["check_dead_links.py"]),
+                patch.object(checker, "rendered_pages", return_value=[
+                    ("content/posts/one.md", date(2020, 1, 1), "https://blog.test/one/", root, page),
+                ]),
+                patch.object(checker, "check_external", side_effect=results.get),
+                patch.object(checker, "browser_verification",
+                             return_value=contextlib.nullcontext(context)) as start,
+                patch.object(checker, "check_browser", side_effect=lambda url, browser: (
+                    None if url == urls[0] else checker.ExternalResult(
+                        "UNCHECKED", "HTTP 403; browser encountered an access challenge", False
+                    )
+                )) as verify,
+                contextlib.redirect_stdout(output),
+                contextlib.redirect_stderr(io.StringIO()),
+            ):
+                self.assertEqual(checker.main(), 1)
+            start.assert_called_once_with()
+            self.assertEqual({call.args[0] for call in verify.call_args_list}, set(urls[:2]))
+            self.assertTrue(all(call.args[1] is context for call in verify.call_args_list))
+            self.assertNotIn("Unchanged: " + urls[0], output.getvalue())
+            self.assertIn("1 dead, 1 unchanged", output.getvalue())
+
+    def test_browser_reports_missing_playwright_explicitly(self):
+        with (
+            patch.dict(sys.modules, {"playwright.sync_api": None}),
+            self.assertRaisesRegex(RuntimeError, "Browser verification requires Playwright"),
+        ):
+            with checker.browser_verification():
+                self.fail("Missing Playwright must not silently disable verification")
+
+    def test_browser_is_not_started_without_403s(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            page = root / "index.html"
+            page.write_text('<div class="post-content"><a href="https://example.test/">link</a></div>')
+            with (
+                patch.object(sys, "argv", ["check_dead_links.py"]),
+                patch.object(checker, "rendered_pages", return_value=[
+                    ("content/posts/one.md", date(2020, 1, 1), "https://blog.test/one/", root, page),
+                ]),
+                patch.object(checker, "check_external", return_value=None),
+                patch.object(checker, "browser_verification") as start,
+                contextlib.redirect_stdout(io.StringIO()),
+                contextlib.redirect_stderr(io.StringIO()),
+            ):
+                self.assertEqual(checker.main(), 0)
+            start.assert_not_called()
 
     def test_permanent_redirects_require_a_working_final_destination(self):
         destination = self.base + "/ok?answer=42"
@@ -586,6 +681,8 @@ class DeadLinkTests(unittest.TestCase):
                         ("content/posts/one.md", date(2020, 1, 1), "https://blog.test/one/", root, page),
                     ]),
                     patch.object(checker, "check_external", side_effect=results.get),
+                    patch.object(checker, "browser_verification", return_value=contextlib.nullcontext(Mock())),
+                    patch.object(checker, "check_browser", return_value=results["https://example.test/forbidden"]),
                     patch.object(checker, "closest_archive", return_value=archived) as find,
                     contextlib.redirect_stdout(output),
                     contextlib.redirect_stderr(io.StringIO()),

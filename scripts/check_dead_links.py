@@ -16,6 +16,10 @@ Plain-text URLs are ignored; explicit Markdown links, autolinks, and HTML anchor
 are checked.
 External checks use two workers, paced requests, and standard Accept headers.
 GET requests omit Range; persistent HTTP 403 responses get one delayed retry.
+Remaining 403s are automatically verified with Playwright and a visible Google
+Chrome window using a fresh browser context, not your personal browser profile.
+Run with a Python environment containing Playwright. Browser challenges and failed
+navigations remain Unchanged; browser verification does not rewrite links.
 """
 
 import argparse
@@ -27,6 +31,7 @@ import sys
 import tempfile
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from contextlib import ExitStack, contextmanager
 from datetime import datetime, time
 from http.client import HTTPException
 from html.parser import HTMLParser
@@ -201,6 +206,51 @@ def check_external(url):
             reason = error.reason if isinstance(error, URLError) else error
             return ExternalResult("UNCHECKED", str(error), isinstance(reason, (TimeoutError, gaierror)))
     raise RuntimeError(f"No HTTP result for {url}")
+
+
+@contextmanager
+def browser_verification():
+    try:
+        from playwright.sync_api import Error, sync_playwright
+    except ImportError as error:
+        raise RuntimeError(
+            f"Browser verification requires Playwright in the Python environment running this script ({sys.executable})"
+        ) from error
+    try:
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(channel="chrome", headless=False)
+            try:
+                with browser.new_context(locale="en-GB") as context:
+                    yield context
+            finally:
+                browser.close()
+    except Error as error:
+        raise RuntimeError(f"Browser verification could not run: {error}") from error
+
+
+def check_browser(url, context):
+    from playwright.sync_api import Error
+
+    page = context.new_page()
+    try:
+        response = page.goto(url, wait_until="domcontentloaded", timeout=30000)
+        if response is None:
+            detail = "browser navigation returned no HTTP response"
+        elif not 200 <= response.status < 300:
+            detail = f"browser returned HTTP {response.status}"
+        elif page.title().strip().casefold() in (
+            "just a moment...", "attention required! | cloudflare", "access denied",
+        ) or page.locator("#challenge-form, #cf-challenge-running, #px-captcha").count():
+            detail = "browser encountered an access challenge"
+        elif not page.locator("body").inner_text(timeout=5000).strip():
+            detail = "browser returned an empty page"
+        else:
+            return None
+        return ExternalResult("UNCHECKED", f"HTTP 403; {detail}", False)
+    except Error as error:
+        return ExternalResult("UNCHECKED", f"HTTP 403; browser verification failed: {error}", False)
+    finally:
+        page.close()
 
 
 def closest_archive(url, post_date):
@@ -496,11 +546,16 @@ def main():
 
         print(f"Checking {len(external)} external URLs...", file=sys.stderr, flush=True)
         snapshots = {}
-        with ThreadPoolExecutor(max_workers=2) as executor:
+        with ExitStack() as browsers, ThreadPoolExecutor(max_workers=2) as executor:
+            browser = None
             futures = {executor.submit(check_external, url): url for url in external}
             for future in as_completed(futures):
                 url = futures[future]
                 result = future.result()
+                if result == ExternalResult("UNCHECKED", "HTTP 403", False):
+                    if browser is None:
+                        browser = browsers.enter_context(browser_verification())
+                    result = check_browser(url, browser)
                 if result:
                     kind, detail, fixable = result
                     if kind == "REDIRECT" and not args.fix:
