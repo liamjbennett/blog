@@ -16,10 +16,11 @@ Plain-text URLs are ignored; explicit Markdown links, autolinks, and HTML anchor
 are checked.
 External checks use two workers, paced requests, and standard Accept headers.
 GET requests omit Range; persistent HTTP 403 responses get one delayed retry.
-Remaining 403s are automatically verified with Playwright and a visible Google
-Chrome window using a fresh browser context, not your personal browser profile.
-Run with a Python environment containing Playwright. Browser challenges and failed
-navigations remain Unchanged; browser verification does not rewrite links.
+Manually verified hostnames in data/dead-link-exclusions.json are skipped for
+60 days after their last-checked date. The file maps exact hostnames (no scheme
+or path) to YYYY-MM-DD dates, for example {"www.example.com": "2026-12-20"}.
+Subdomains need their own entries. Expired entries are checked normally.
+HTTP 403 responses for non-excluded hosts remain Unchanged; no browser is opened.
 """
 
 import argparse
@@ -31,8 +32,7 @@ import sys
 import tempfile
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from contextlib import ExitStack, contextmanager
-from datetime import datetime, time
+from datetime import date, datetime, time
 from http.client import HTTPException
 from html.parser import HTMLParser
 from pathlib import Path
@@ -50,8 +50,8 @@ from archive_links import rendered_pages
 USER_AGENT = "liamjbennett-blog-link-checker/1.0"
 TIMEOUT = 15
 CDX_URL = "https://web.archive.org/cdx/search/cdx"
-STATUS_LABELS = {"DEAD": "Dead", "UNCHECKED": "Unchanged", "FIXED": "Fixed"}
-STATUS_COLOURS = {"Dead": "31", "Unchanged": "33", "Fixed": "32"}
+STATUS_LABELS = {"DEAD": "Dead", "UNCHECKED": "Unchanged", "FIXED": "Fixed", "SKIPPED": "Skipped"}
+STATUS_COLOURS = {"Dead": "31", "Unchanged": "33", "Fixed": "32", "Skipped": "36"}
 
 
 class ExternalResult(NamedTuple):
@@ -208,49 +208,37 @@ def check_external(url):
     raise RuntimeError(f"No HTTP result for {url}")
 
 
-@contextmanager
-def browser_verification():
-    try:
-        from playwright.sync_api import Error, sync_playwright
-    except ImportError as error:
-        raise RuntimeError(
-            f"Browser verification requires Playwright in the Python environment running this script ({sys.executable})"
-        ) from error
-    try:
-        with sync_playwright() as playwright:
-            browser = playwright.chromium.launch(channel="chrome", headless=False)
-            try:
-                with browser.new_context(locale="en-GB") as context:
-                    yield context
-            finally:
-                browser.close()
-    except Error as error:
-        raise RuntimeError(f"Browser verification could not run: {error}") from error
-
-
-def check_browser(url, context):
-    from playwright.sync_api import Error
-
-    page = context.new_page()
-    try:
-        response = page.goto(url, wait_until="domcontentloaded", timeout=30000)
-        if response is None:
-            detail = "browser navigation returned no HTTP response"
-        elif not 200 <= response.status < 300:
-            detail = f"browser returned HTTP {response.status}"
-        elif page.title().strip().casefold() in (
-            "just a moment...", "attention required! | cloudflare", "access denied",
-        ) or page.locator("#challenge-form, #cf-challenge-running, #px-captcha").count():
-            detail = "browser encountered an access challenge"
-        elif not page.locator("body").inner_text(timeout=5000).strip():
-            detail = "browser returned an empty page"
-        else:
-            return None
-        return ExternalResult("UNCHECKED", f"HTTP 403; {detail}", False)
-    except Error as error:
-        return ExternalResult("UNCHECKED", f"HTTP 403; browser verification failed: {error}", False)
-    finally:
-        page.close()
+def load_exclusions(today):
+    path = archive_links.ROOT / "data" / "dead-link-exclusions.json"
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise RuntimeError(f"{path}: exclusions must map hostnames to YYYY-MM-DD dates")
+    exclusions = {}
+    seen = set()
+    for host, checked in data.items():
+        normalized = host.lower().rstrip(".")
+        labels = normalized.split(".")
+        if (not re.fullmatch(r"[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?", normalized)
+                or len(normalized) > 253
+                or any(not label or len(label) > 63 or label.startswith("-") or label.endswith("-")
+                       for label in labels)):
+            raise RuntimeError(f"{path}: invalid hostname {host!r}; use no scheme, port, or path")
+        if normalized in seen:
+            raise RuntimeError(f"{path}: duplicate hostname {host!r}")
+        seen.add(normalized)
+        if not isinstance(checked, str):
+            raise RuntimeError(f"{path}: last-checked date for {host!r} must be YYYY-MM-DD")
+        try:
+            checked_date = date.fromisoformat(checked)
+        except ValueError as error:
+            raise RuntimeError(f"{path}: invalid last-checked date for {host!r}: {checked!r}") from error
+        if checked_date.isoformat() != checked or checked_date > today:
+            raise RuntimeError(f"{path}: last-checked date for {host!r} must be YYYY-MM-DD and not in the future")
+        if (today - checked_date).days < 60:
+            exclusions[normalized] = checked_date
+    return exclusions
 
 
 def closest_archive(url, post_date):
@@ -492,6 +480,8 @@ def main():
     parser.add_argument("paths", nargs="*", help="Limit to specific content paths")
     args = parser.parse_args()
     try:
+        exclusions = load_exclusions(date.today())
+        excluded = {}
         external = {}
         references = {}
         local = {}
@@ -516,6 +506,10 @@ def main():
                     if is_archive_url(url):
                         skipped_archive += 1
                         continue
+                    host = (urlsplit(url).hostname or "").rstrip(".")
+                    if host != site_host and host in exclusions:
+                        excluded.setdefault(urldefrag(url).url, set()).add(path)
+                        continue
                     if urlsplit(url).hostname == site_host:
                         if url not in local:
                             result = check_local(url, root, anchor_cache)
@@ -537,6 +531,9 @@ def main():
             raise RuntimeError(f"Content paths not found: {', '.join(sorted(missing_paths))}")
 
         dead = unchecked = fixed = 0
+        for url, paths in sorted(excluded.items()):
+            checked = exclusions[(urlsplit(url).hostname or "").rstrip(".")]
+            report("SKIPPED", url, f"manually checked {checked}; excluded for 60 days", paths)
         for url, (result, paths) in sorted(local.items()):
             if result:
                 kind, detail = result
@@ -546,16 +543,11 @@ def main():
 
         print(f"Checking {len(external)} external URLs...", file=sys.stderr, flush=True)
         snapshots = {}
-        with ExitStack() as browsers, ThreadPoolExecutor(max_workers=2) as executor:
-            browser = None
+        with ThreadPoolExecutor(max_workers=2) as executor:
             futures = {executor.submit(check_external, url): url for url in external}
             for future in as_completed(futures):
                 url = futures[future]
                 result = future.result()
-                if result == ExternalResult("UNCHECKED", "HTTP 403", False):
-                    if browser is None:
-                        browser = browsers.enter_context(browser_verification())
-                    result = check_browser(url, browser)
                 if result:
                     kind, detail, fixable = result
                     if kind == "REDIRECT" and not args.fix:
@@ -602,7 +594,7 @@ def main():
         fixed_summary = f"{fixed} fixed, " if args.fix else ""
         print(f"Checked {len(local)} local and {len(external)} external URLs: "
               f"{fixed_summary}{dead} dead, {unchecked} unchanged; {skipped} non-HTTP and "
-              f"{skipped_archive} archive.org links skipped.")
+              f"{skipped_archive} archive.org links skipped; {len(excluded)} manually verified URLs skipped.")
         return 1 if dead or unchecked else 0
     except (OSError, RuntimeError, ValueError) as error:
         archive_links.print_status("Error", str(error), file=sys.stderr)

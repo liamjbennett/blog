@@ -61,7 +61,7 @@ The second most difficult challenge in moving to a model that includes outsourci
 
 ## Introducing change in small steps
 
-There are a lot of [general change management](https://open.lib.umn.edu/organizationalbehavior/chapter/14-3-organizational-change/) tips that I would quickly summarise here in the context of switching IT operating models:
+There are a lot of general change management tips that I would quickly summarise here in the context of switching IT operating models:
 
 - Single team and application at the time - Create small wins and time to adapt, learn and make mistakes.
 - Communicate early and often - Show the first map, discuss it, change it and build trust.
