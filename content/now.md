@@ -24,8 +24,8 @@ Writing all the time (see: [writing](/pages#writing))
 ## Watching
 
 {{< bookcovergrid >}}
-{{< bookcover src="https://m.media-amazon.com/images/M/MV5BNWJhMTg4NTItYzNhYy00ZDViLTk0NTAtOGMyZTE4YWUxZmM3XkEyXkFqcGc@._V1_.jpg" title="Station Eleven" url="https://www.imdb.com/title/tt10574236/" >}}
-{{< bookcover src="https://m.media-amazon.com/images/M/MV5BMTU4YTgzNDMtMDM0OC00NzRiLWE2MDgtZjRiMmM3ZTU3ZmJkXkEyXkFqcGc@._V1_.jpg" title="The Resident - S03" url="https://www.imdb.com/title/tt6483832/" >}}
+{{< bookcover src="https://m.media-amazon.com/images/M/MV5BMTU4YTgzNDMtMDM0OC00NzRiLWE2MDgtZjRiMmM3ZTU3ZmJkXkEyXkFqcGc@._V1_.jpg" title="The Resident - S04+S05" url="https://www.imdb.com/title/tt6483832/" >}}
+{{< bookcover src="https://m.media-amazon.com/images/M/MV5BYWMxNjEyM2MtMjk2Zi00ZjcyLWFmN2EtYWFhNDMyMjJkNGQ3XkEyXkFqcGc@._V1_.jpg" title="Sweatpea - S02" url="https://www.imdb.com/title/tt11218290/" >}}
 {{< /bookcovergrid >}}
 
 ## Listening
@@ -37,4 +37,4 @@ Writing all the time (see: [writing](/pages#writing))
 {{< spotify url="https://open.spotify.com/playlist/7dd6lGDBBm2f7fs3lPlNEu" title="Spotify Listening" height="370" >}}
 
 ---
-Last Updated: 15-Dec-2026
+Last Updated: 20-Dec-2026

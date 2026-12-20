@@ -13,6 +13,7 @@ UPDATE_SCRIPTS = [
     "update-podroll.py",
     "update-readwise-bookmarks.py",
     "update-theme.py",
+    "archive_links.py",
 ]
 
 
