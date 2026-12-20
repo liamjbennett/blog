@@ -6,12 +6,11 @@ Only published posts and weeknotes are scanned. The resulting data file is
 used by the Markdown link render hook. Warnings identify links that need manual
 attention; network errors cause a nonzero exit. Confirmed matches are saved
 as they are found, so a stopped run can be resumed with the same command.
-IMDb, Goodreads and youtu.be links use the closest capture regardless of age;
-other links require a capture within one calendar month of the post date.
+The closest available capture to the post date is used regardless of its age.
+Status labels are coloured on terminals unless NO_COLOR is set.
 """
 
 import argparse
-import calendar
 import csv
 import json
 import os
@@ -30,39 +29,28 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data" / "wayback.json"
 USER_AGENT = "liamjbennett-blog-archive-maintenance/1.0"
 WAYBACK_HOST = "web.archive.org"
-CLOSEST_CAPTURE_DOMAINS = ("imdb.com", "goodreads.com", "youtu.be")
+STATUS_COLOURS = {"Archived": "32", "Warning": "33", "Error": "31"}
 
 
 class ServiceUnavailable(RuntimeError):
     pass
 
 
-def shift_month(day, offset):
-    month = day.year * 12 + day.month - 1 + offset
-    year, month = divmod(month, 12)
-    month += 1
-    return date(year, month, min(day.day, calendar.monthrange(year, month)[1]))
+def print_status(status, message, *, file, flush=False):
+    label = f"{status}:"
+    if file.isatty() and not os.environ.get("NO_COLOR") and os.environ.get("TERM") != "dumb":
+        label = f"\033[{STATUS_COLOURS[status]}m{label}\033[0m"
+    print(f"{label} {message}", file=file, flush=flush)
 
 
-def in_window(post_date, timestamp):
-    if len(timestamp) != 14 or not timestamp.isascii() or not timestamp.isdigit():
+def validate_timestamp(timestamp):
+    if not isinstance(timestamp, str) or len(timestamp) != 14 or not timestamp.isascii() or not timestamp.isdigit():
         raise ValueError(f"Invalid Internet Archive timestamp: {timestamp!r}")
-    capture_date = datetime.strptime(timestamp, "%Y%m%d%H%M%S").date()
-    return shift_month(post_date, -1) <= capture_date <= shift_month(post_date, 1)
+    datetime.strptime(timestamp, "%Y%m%d%H%M%S")
 
 
 def is_wayback(url):
     return (urlsplit(url).hostname or "").lower() == WAYBACK_HOST
-
-
-def use_closest_capture(url):
-    host = (urlsplit(url).hostname or "").lower().rstrip(".")
-    return any(host == domain or host.endswith("." + domain) for domain in CLOSEST_CAPTURE_DOMAINS)
-
-
-def valid_capture(url, post_date, timestamp):
-    within_window = in_window(post_date, timestamp)
-    return within_window or use_closest_capture(url)
 
 
 class ContentLinks(HTMLParser):
@@ -149,7 +137,7 @@ def request_json(url, params):
     if not isinstance(timestamp, str) or not isinstance(url, str) or not is_wayback(url):
         raise RuntimeError("Internet Archive returned an invalid snapshot.")
     try:
-        datetime.strptime(timestamp, "%Y%m%d%H%M%S")
+        validate_timestamp(timestamp)
     except ValueError as error:
         raise RuntimeError(f"Invalid Internet Archive timestamp: {timestamp!r}") from error
     return {"timestamp": timestamp, "url": url.replace("http://", "https://", 1)}
@@ -157,26 +145,14 @@ def request_json(url, params):
 
 def find_snapshot(url, post_date):
     url = urldefrag(url).url
-
-    def lookup(day, time="000000"):
-        return request_json(
-            "https://archive.org/wayback/available",
-            {"url": url, "timestamp": day.strftime("%Y%m%d") + time},
-        )
-
-    nearest = lookup(post_date)
+    nearest = request_json(
+        "https://archive.org/wayback/available",
+        {"url": url, "timestamp": post_date.strftime("%Y%m%d") + "000000"},
+    )
     if nearest is None:
-        nearest = request_json("https://archive.org/wayback/available", {"url": url})
-        if nearest is not None and use_closest_capture(url):
+        if request_json("https://archive.org/wayback/available", {"url": url}) is not None:
             raise RuntimeError(f"Internet Archive could not find a date-specific closest capture for {url}.")
-    if nearest is None or valid_capture(url, post_date, nearest["timestamp"]):
-        return nearest, nearest is not None
-    # Calendar-month windows may have different lengths on either side.
-    for boundary, time in ((shift_month(post_date, -1), "000000"), (shift_month(post_date, 1), "235959")):
-        candidate = lookup(boundary, time)
-        if candidate and in_window(post_date, candidate["timestamp"]):
-            return candidate, True
-    return nearest, False
+    return nearest
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -208,7 +184,7 @@ def request_capture(url):
     if not is_wayback(capture_url) or len(segments) < 4 or segments[1] != "web":
         raise RuntimeError(f"Internet Archive returned an invalid capture URL for {url}: {capture_url}")
     try:
-        datetime.strptime(segments[2], "%Y%m%d%H%M%S")
+        validate_timestamp(segments[2])
     except ValueError as error:
         raise RuntimeError(f"Internet Archive returned an invalid capture timestamp for {url}.") from error
     return {"url": capture_url, "timestamp": segments[2]}
@@ -219,8 +195,7 @@ def process_url(url, dates):
     capture_error = None
     for post_date, paths in dates.items():
         try:
-            snapshot, valid = find_snapshot(url, post_date)
-            warning = None
+            snapshot = find_snapshot(url, post_date)
             if snapshot is None:
                 if capture_error:
                     raise RuntimeError(capture_error)
@@ -233,18 +208,13 @@ def process_url(url, dates):
                         capture_error = str(error)
                         raise
                 snapshot = capture
-                valid = valid_capture(url, post_date, snapshot["timestamp"])
-                if not valid:
-                    warning = "new capture is outside the date window"
-            elif not valid:
-                warning = f"only out-of-window captures found (closest: {snapshot['timestamp']})"
-            if valid and urlsplit(url).fragment:
+            if urlsplit(url).fragment:
                 snapshot = {**snapshot, "url": urldefrag(snapshot["url"]).url + "#" + urlsplit(url).fragment}
-            yield post_date, paths, snapshot if valid else None, warning, None
+            yield post_date, paths, snapshot, None
         except ServiceUnavailable as error:
             raise ServiceUnavailable(f"{url}: {error}") from error
         except RuntimeError as error:
-            yield post_date, paths, None, None, str(error)
+            yield post_date, paths, None, str(error)
 
 
 def write_data(data):
@@ -276,33 +246,31 @@ def main():
             if host == "www.liamjbennett.me":
                 continue
             if is_wayback(url):
-                print(f"Warning: {path}: existing Wayback link needs manual review: {url}", file=sys.stderr)
+                print_status("Warning", f"{path}: existing Wayback link needs manual review: {url}", file=sys.stderr)
                 continue
             if not rendered_by_hook:
-                print(f"Warning: {path}: link bypasses the Markdown render hook: {url}", file=sys.stderr)
+                print_status("Warning", f"{path}: link bypasses the Markdown render hook: {url}", file=sys.stderr)
                 continue
             existing = data.get(post_date.isoformat(), {}).get(url)
-            if (existing and valid_capture(url, post_date, existing["timestamp"])
-                    and (not use_closest_capture(url) or existing.get("closest_to_post_date") is True)):
-                continue
+            if existing:
+                validate_timestamp(existing["timestamp"])
+                if existing.get("closest_to_post_date") is True:
+                    continue
             pending.setdefault(url, {}).setdefault(post_date, set()).add(path)
         for url, dates in pending.items():
-            for post_date, paths, snapshot, warning, error in process_url(url, dates):
+            for post_date, paths, snapshot, error in process_url(url, dates):
                 for path in sorted(paths):
-                    if warning:
-                        print(f"Warning: {path}: {warning}: {url}", file=sys.stderr, flush=True)
                     if error:
                         errors += 1
-                        print(f"Error: {path}: {url}: {error}", file=sys.stderr, flush=True)
+                        print_status("Error", f"{path}: {url}: {error}", file=sys.stderr, flush=True)
                 if snapshot:
-                    if use_closest_capture(url):
-                        snapshot = {**snapshot, "closest_to_post_date": True}
+                    snapshot = {**snapshot, "closest_to_post_date": True}
                     data.setdefault(post_date.isoformat(), {})[url] = snapshot
                     write_data(data)
-                    print(f"Archived: {', '.join(sorted(paths))}: {url}", flush=True)
+                    print_status("Archived", f"{', '.join(sorted(paths))}: {url}", file=sys.stdout, flush=True)
         return 1 if errors else 0
     except (RuntimeError, OSError, ValueError, KeyError) as error:
-        print(f"Error: {error}", file=sys.stderr)
+        print_status("Error", str(error), file=sys.stderr)
         return 1
 
 

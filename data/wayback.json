@@ -1,202 +1,308 @@
 {
   "2021-08-21": {
     "http://feedly.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20210820201655",
       "url": "https://web.archive.org/web/20210820201655/https://feedly.com/"
     },
     "http://twitter.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20210821000049",
       "url": "https://web.archive.org/web/20210821000049/https://twitter.com/"
     },
     "https://getpocket.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20210821000335",
       "url": "https://web.archive.org/web/20210821000335/https://getpocket.com/"
     },
     "https://news.ycombinator.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20210821000402",
       "url": "https://web.archive.org/web/20210821000402/https://news.ycombinator.com/"
     },
     "https://slashdot.org/": {
+      "closest_to_post_date": true,
       "timestamp": "20210820221107",
       "url": "https://web.archive.org/web/20210820221107/https://slashdot.org/"
     },
     "https://www.pocketcasts.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20210816002932",
       "url": "https://web.archive.org/web/20210816002932/https://www.pocketcasts.com/"
     },
     "https://www.reddit.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20210820235550",
       "url": "https://web.archive.org/web/20210820235550/https://www.reddit.com/"
     }
   },
   "2022-02-16": {
     "https://hbr.org/2019/10/why-reverse-mentoring-works-and-how-to-do-it-right": {
+      "closest_to_post_date": true,
       "timestamp": "20220225132305",
       "url": "https://web.archive.org/web/20220225132305/https://hbr.org/2019/10/why-reverse-mentoring-works-and-how-to-do-it-right"
     },
     "https://skamille.medium.com/structural-lessons-in-engineering-management-f32b5ffaa1aa": {
+      "closest_to_post_date": true,
       "timestamp": "20220202170844",
       "url": "https://web.archive.org/web/20220202170844/https://skamille.medium.com/structural-lessons-in-engineering-management-f32b5ffaa1aa"
     }
   },
   "2022-03-28": {
     "https://blog.gardeviance.org/2015/03/on-pioneers-settlers-town-planners-and.html": {
+      "closest_to_post_date": true,
       "timestamp": "20220427102822",
       "url": "https://web.archive.org/web/20220427102822/https://blog.gardeviance.org/2015/03/on-pioneers-settlers-town-planners-and.html"
     }
   },
   "2022-07-13": {
     "https://liamjbennett.me/posts/2022-03-28-operating-models-1/": {
+      "closest_to_post_date": true,
       "timestamp": "20220713124255",
       "url": "https://web.archive.org/web/20220713124255/https://www.liamjbennett.me/posts/2022-03-28-operating-models-1/"
     },
     "https://sdtimes.com/devops/the-most-important-tool-in-devops-value-stream-mapping/": {
+      "closest_to_post_date": true,
       "timestamp": "20220706165816",
       "url": "https://web.archive.org/web/20220706165816/https://sdtimes.com/devops/the-most-important-tool-in-devops-value-stream-mapping/"
     }
   },
+  "2022-11-16": {
+    "https://devopsdays.org/events/2022-london/welcome/": {
+      "closest_to_post_date": true,
+      "timestamp": "20221004123903",
+      "url": "https://web.archive.org/web/20221004123903/https://devopsdays.org/events/2022-london/welcome/"
+    },
+    "https://netflixtechblog.com/the-netflix-simian-army-16e57fbab116": {
+      "closest_to_post_date": true,
+      "timestamp": "20200915133425",
+      "url": "https://web.archive.org/web/20200915133425/https://netflixtechblog.com/the-netflix-simian-army-16e57fbab116"
+    }
+  },
   "2022-12-23": {
     "https://blog.readwise.io/readwise-reading-app/": {
+      "closest_to_post_date": true,
       "timestamp": "20221220192207",
       "url": "https://web.archive.org/web/20221220192207/https://blog.readwise.io/readwise-reading-app/"
     },
     "https://en.wikipedia.org/wiki/Acquisition_of_Twitter_by_Elon_Musk#Post-acquisition": {
+      "closest_to_post_date": true,
       "timestamp": "20221223034801",
       "url": "https://web.archive.org/web/20221223034801/https://en.wikipedia.org/wiki/Acquisition_of_Twitter_by_Elon_Musk#Post-acquisition"
     },
+    "https://www.androidpolice.com/2021/07/16/pocket-casts-has-a-new-owner-again/": {
+      "closest_to_post_date": true,
+      "timestamp": "20230715180308",
+      "url": "https://web.archive.org/web/20230715180308/https://www.androidpolice.com/2021/07/16/pocket-casts-has-a-new-owner-again/"
+    },
     "https://www.theverge.com/2022/12/20/23518325/mastodon-monthly-active-users-twitter-elon-musk": {
+      "closest_to_post_date": true,
       "timestamp": "20221222093748",
       "url": "https://web.archive.org/web/20221222093748/https://www.theverge.com/2022/12/20/23518325/mastodon-monthly-active-users-twitter-elon-musk"
     }
   },
   "2023-02-17": {
     "https://blog.gardeviance.org/2016/07/what-makes-map.html": {
+      "closest_to_post_date": true,
       "timestamp": "20230127101545",
       "url": "https://web.archive.org/web/20230127101545/https://blog.gardeviance.org/2016/07/what-makes-map.html"
     },
     "https://edition.cnn.com/2023/01/18/tech/microsoft-layoffs/index.html": {
+      "closest_to_post_date": true,
       "timestamp": "20230208122727",
       "url": "https://web.archive.org/web/20230208122727/https://edition.cnn.com/2023/01/18/tech/microsoft-layoffs/index.html"
     },
+    "https://github.com/liamjbennett/skills-mapping": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219172050",
+      "url": "https://web.archive.org/web/20261219172050/https://github.com/liamjbennett/skills-mapping"
+    },
     "https://jvns.ca/blog/brag-documents/": {
+      "closest_to_post_date": true,
       "timestamp": "20230215100134",
       "url": "https://web.archive.org/web/20230215100134/https://jvns.ca/blog/brag-documents/"
     },
     "https://learnwardleymapping.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20230223152426",
       "url": "https://web.archive.org/web/20230223152426/https://learnwardleymapping.com/"
     },
     "https://learnwardleymapping.com/landscape/": {
+      "closest_to_post_date": true,
       "timestamp": "20230205041853",
       "url": "https://web.archive.org/web/20230205041853/https://learnwardleymapping.com/landscape/"
     },
     "https://www.reuters.com/business/retail-consumer/amazon-lay-off-over-17000-workers-wsj-2023-01-04/": {
+      "closest_to_post_date": true,
       "timestamp": "20230216161033",
       "url": "https://web.archive.org/web/20230216161033/https://www.reuters.com/business/retail-consumer/amazon-lay-off-over-17000-workers-wsj-2023-01-04/"
     }
   },
   "2023-05-06": {
     "https://blog.gardeviance.org/2014/03/on-mapping-and-evolution-axis.html": {
+      "closest_to_post_date": true,
       "timestamp": "20230602211403",
       "url": "https://web.archive.org/web/20230602211403/https://blog.gardeviance.org/2014/03/on-mapping-and-evolution-axis.html"
+    },
+    "https://github.com/liamjbennett/skills-mapping/blob/main/architecture.wm": {
+      "closest_to_post_date": true,
+      "timestamp": "20250405102342",
+      "url": "https://web.archive.org/web/20250405102342/https://github.com/liamjbennett/skills-mapping/blob/main/architecture.wm"
+    },
+    "https://wardleypedia.org/mediawiki/index.php/Gameplay_Patterns": {
+      "closest_to_post_date": true,
+      "timestamp": "20231023172946",
+      "url": "https://web.archive.org/web/20231023172946/https://wardleypedia.org/mediawiki/index.php/Gameplay_Patterns"
     }
   },
   "2024-03-26": {
+    "https://hachyderm.io/@m@lgbtqia.space/111835234619621312": {
+      "closest_to_post_date": true,
+      "timestamp": "20261220100356",
+      "url": "https://web.archive.org/web/20261220100356/https://hachyderm.io/redirect/statuses/111835234619621312"
+    },
     "https://openrss.org/": {
+      "closest_to_post_date": true,
       "timestamp": "20240324183445",
       "url": "https://web.archive.org/web/20240324183445/https://openrss.org/"
     },
     "https://openrss.org/blog/how-google-helped-destroy-adoption-of-rss-feeds": {
+      "closest_to_post_date": true,
       "timestamp": "20240327022527",
       "url": "https://web.archive.org/web/20240327022527/https://openrss.org/blog/how-google-helped-destroy-adoption-of-rss-feeds"
     },
     "https://rss.com/blog/how-do-rss-feeds-work/": {
+      "closest_to_post_date": true,
       "timestamp": "20240325213947",
       "url": "https://web.archive.org/web/20240325213947/https://rss.com/blog/how-do-rss-feeds-work/"
     }
   },
   "2024-04-05": {
     "http://Risky.Biz": {
+      "closest_to_post_date": true,
       "timestamp": "20240405072920",
       "url": "https://web.archive.org/web/20240405072920/https://risky.biz/"
     },
     "https://blog.annkempster.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20240324142307",
       "url": "https://web.archive.org/web/20240324142307/https://blog.annkempster.com/"
     },
     "https://en.wikipedia.org/wiki/Rubber_duck_debugging": {
+      "closest_to_post_date": true,
       "timestamp": "20240404035758",
       "url": "https://web.archive.org/web/20240404035758/https://en.wikipedia.org/wiki/Rubber_Duck_Debugging"
     },
     "https://en.wikipedia.org/wiki/The_Murderbot_Diaries": {
+      "closest_to_post_date": true,
       "timestamp": "20240329064242",
       "url": "https://web.archive.org/web/20240329064242/https://en.wikipedia.org/wiki/The_Murderbot_Diaries"
     }
   },
   "2024-04-12": {
     "https://changelog.com/practicalai": {
+      "closest_to_post_date": true,
       "timestamp": "20240411174107",
       "url": "https://web.archive.org/web/20240411174107/https://changelog.com/practicalai"
     },
     "https://open.spotify.com/album/0RQPuyaKyrEG8lSkl089zC": {
+      "closest_to_post_date": true,
       "timestamp": "20240412101902",
       "url": "https://web.archive.org/web/20240412101902/https://open.spotify.com/album/0RQPuyaKyrEG8lSkl089zC"
     },
     "https://theprogressivecio.com/revisiting-patrick-lencionis-first-team-its-a-fractal/": {
+      "closest_to_post_date": true,
       "timestamp": "20240413222552",
       "url": "https://web.archive.org/web/20240413222552/https://theprogressivecio.com/revisiting-patrick-lencionis-first-team-its-a-fractal/"
     },
+    "https://www.amazon.co.uk/dp/B0CMQH1B16": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219171615",
+      "url": "https://web.archive.org/web/20261219171615/https://www.amazon.co.uk/dp/B0CMQH1B16"
+    },
+    "https://www.apple.com/uk/tv-pr/originals/for-all-mankind/": {
+      "closest_to_post_date": true,
+      "timestamp": "20240224115450",
+      "url": "https://web.archive.org/web/20240224115450/https://www.apple.com/uk/tv-pr/originals/for-all-mankind/"
+    },
     "https://www.denofgeek.com/tv/for-all-mankind-creators-discuss-their-seven-season-plan/": {
+      "closest_to_post_date": true,
       "timestamp": "20240411132240",
       "url": "https://web.archive.org/web/20240411132240/https://www.denofgeek.com/tv/for-all-mankind-creators-discuss-their-seven-season-plan/"
     },
     "https://www.independent.co.uk/life-style/dr-andrew-huberman-girlfriend-podcast-cheating-b2522631.html": {
+      "closest_to_post_date": true,
       "timestamp": "20240410103323",
       "url": "https://web.archive.org/web/20240410103323/https://www.independent.co.uk/life-style/dr-andrew-huberman-girlfriend-podcast-cheating-b2522631.html"
     },
     "https://www.netflix.com/gb/title/81600418": {
+      "closest_to_post_date": true,
       "timestamp": "20240410110727",
       "url": "https://web.archive.org/web/20240410110727/https://www.netflix.com/gb/title/81600418"
+    },
+    "https://www.rubensprivatewealth.com/resources/2022/06/28/nudge-theory-and-the-power-of-positive-patterns": {
+      "closest_to_post_date": true,
+      "timestamp": "20240618014331",
+      "url": "https://web.archive.org/web/20240618014331/https://www.rubensprivatewealth.com/resources/2022/06/28/nudge-theory-and-the-power-of-positive-patterns"
     }
   },
   "2024-04-19": {
+    "https://hacdias.com/blogroll/": {
+      "closest_to_post_date": true,
+      "timestamp": "20240520124353",
+      "url": "https://web.archive.org/web/20240520124353/https://hacdias.com/blogroll/"
+    },
     "https://risky.biz/": {
+      "closest_to_post_date": true,
       "timestamp": "20240419124831",
       "url": "https://web.archive.org/web/20240419124831/https://risky.biz/"
     },
     "https://www.stefanjudis.com/blogroll/": {
+      "closest_to_post_date": true,
       "timestamp": "20240329095220",
       "url": "https://web.archive.org/web/20240329095220/https://www.stefanjudis.com/blogroll/"
     }
   },
   "2024-04-26": {
     "https://alondoninheritance.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20240423012904",
       "url": "https://web.archive.org/web/20240423012904/http://alondoninheritance.com/"
     },
     "https://basicappleguy.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20240422093426",
       "url": "https://web.archive.org/web/20240422093426/https://basicappleguy.com/"
     },
     "https://brenebrown.com/podcast-show/unlocking-us/": {
+      "closest_to_post_date": true,
       "timestamp": "20240426065857",
       "url": "https://web.archive.org/web/20240426065857/https://brenebrown.com/podcast-show/unlocking-us/"
     },
     "https://www.amazon.co.uk/Fallout-Season-1/dp/B0CN4H661T": {
+      "closest_to_post_date": true,
       "timestamp": "20240423103404",
       "url": "https://web.archive.org/web/20240423103404/https://www.amazon.co.uk/Fallout-Season-1/dp/B0CN4H661T"
     },
     "https://www.bbc.co.uk/iplayer/episodes/p0f2cxpr/blue-lights": {
+      "closest_to_post_date": true,
       "timestamp": "20240425202901",
       "url": "https://web.archive.org/web/20240425202901/https://www.bbc.co.uk/iplayer/episodes/p0f2cxpr/blue-lights"
     },
+    "https://www.forbes.com/sites/forbesbusinesscouncil/2021/07/29/the-curse-of-the-reorg-stop-overhauling-every-few-years-and-make-change-stick/": {
+      "closest_to_post_date": true,
+      "timestamp": "20230602032120",
+      "url": "https://web.archive.org/web/20230602032120/https://www.forbes.com/sites/forbesbusinesscouncil/2021/07/29/the-curse-of-the-reorg-stop-overhauling-every-few-years-and-make-change-stick/"
+    },
     "https://www.hashicorp.com/blog/hashicorp-joins-ibm": {
+      "closest_to_post_date": true,
       "timestamp": "20240425195430",
       "url": "https://web.archive.org/web/20240425195430/https://www.hashicorp.com/blog/hashicorp-joins-ibm"
     }
   },
   "2024-05-03": {
     "https://jamesclear.com/atomic-habits": {
+      "closest_to_post_date": true,
       "timestamp": "20240503023300",
       "url": "https://web.archive.org/web/20240503023300/https://jamesclear.com/atomic-habits"
     },
@@ -205,204 +311,364 @@
       "url": "https://web.archive.org/web/20240428184007/https://www.lastweekinai.com/"
     },
     "https://www.netflix.com/gb/title/81024821": {
+      "closest_to_post_date": true,
       "timestamp": "20240423135350",
       "url": "https://web.archive.org/web/20240423135350/https://www.netflix.com/gb/title/81024821"
     },
     "https://www.synthesia.io/avatars": {
+      "closest_to_post_date": true,
       "timestamp": "20240427110621",
       "url": "https://web.archive.org/web/20240427110621/https://www.synthesia.io/avatars"
     }
   },
   "2024-05-10": {
     "https://arxiv.org/pdf/1706.03762": {
+      "closest_to_post_date": true,
       "timestamp": "20240508231342",
       "url": "https://web.archive.org/web/20240508231342/https://arxiv.org/pdf/1706.03762"
     },
     "https://arxiv.org/pdf/2404.15758": {
+      "closest_to_post_date": true,
       "timestamp": "20240508071636",
       "url": "https://web.archive.org/web/20240508071636/http://arxiv.org/pdf/2404.15758"
     },
     "https://tv.apple.com/gb/show/slow-horses/umc.cmc.2szz3fdt71tl1ulnbp8utgq5o": {
+      "closest_to_post_date": true,
       "timestamp": "20240509192457",
       "url": "https://web.archive.org/web/20240509192457/https://tv.apple.com/gb/show/slow-horses/umc.cmc.2szz3fdt71tl1ulnbp8utgq5o"
     }
   },
   "2024-05-15": {
     "https://brandingstrategyinsider.com/uniting-innovation-and-branding-in-a-down-market/": {
+      "closest_to_post_date": true,
       "timestamp": "20240615174400",
       "url": "https://web.archive.org/web/20240615174400/https://brandingstrategyinsider.com/uniting-innovation-and-branding-in-a-down-market/"
     },
     "https://en.wikipedia.org/wiki/Acqui-hiring": {
+      "closest_to_post_date": true,
       "timestamp": "20240430123412",
       "url": "https://web.archive.org/web/20240430123412/https://en.wikipedia.org/wiki/Acqui-hiring"
     },
     "https://en.wikipedia.org/wiki/Open-source_intelligence": {
+      "closest_to_post_date": true,
       "timestamp": "20240515065148",
       "url": "https://web.archive.org/web/20240515065148/https://en.wikipedia.org/wiki/Open-source_intelligence"
     },
+    "https://wearetechwomen.com/skills-shortage-impacting-technology-growth-in-the-uk/": {
+      "closest_to_post_date": true,
+      "timestamp": "20240620191114",
+      "url": "https://web.archive.org/web/20240620191114/https://wearetechwomen.com/skills-shortage-impacting-technology-growth-in-the-uk/"
+    },
+    "https://www.amazon.co.uk/7-Powers-Foundations-Business-Strategy/dp/0998116319": {
+      "closest_to_post_date": true,
+      "timestamp": "20250108150410",
+      "url": "https://web.archive.org/web/20250108150410/https://www.amazon.co.uk/7-Powers-Foundations-Business-Strategy/dp/0998116319"
+    },
     "https://www.claranet.com/uk/claranet-secures-position-gartner-magic-quadrant": {
+      "closest_to_post_date": true,
       "timestamp": "20240525022150",
       "url": "https://web.archive.org/web/20240525022150/https://www.claranet.com/uk/claranet-secures-position-gartner-magic-quadrant"
     },
     "https://www.corporate-rebels.com/blog/why-haier-introduced-ecosystems-and-how-they-work": {
+      "closest_to_post_date": true,
       "timestamp": "20240530185928",
       "url": "https://web.archive.org/web/20240530185928/https://www.corporate-rebels.com/blog/why-haier-introduced-ecosystems-and-how-they-work"
     },
+    "https://www.flowable.com/blog/business/hyperautomation-trends": {
+      "closest_to_post_date": true,
+      "timestamp": "20240722172631",
+      "url": "https://web.archive.org/web/20240722172631/https://www.flowable.com/blog/business/hyperautomation-trends"
+    },
     "https://www.reply.com/en": {
+      "closest_to_post_date": true,
       "timestamp": "20240512224629",
       "url": "https://web.archive.org/web/20240512224629/https://www.reply.com/en"
+    },
+    "https://www.thoughtworks.com/en-gb/insights/looking-glass/platforms-as-products": {
+      "closest_to_post_date": true,
+      "timestamp": "20240309013000",
+      "url": "https://web.archive.org/web/20240309013000/https://www.thoughtworks.com/en-gb/insights/looking-glass/platforms-as-products"
     }
   },
   "2024-05-17": {
     "https://apps.apple.com/us/app/oak-meditation-breathing/id1210209691": {
+      "closest_to_post_date": true,
       "timestamp": "20240522053755",
       "url": "https://web.archive.org/web/20240522053755/https://apps.apple.com/us/app/oak-meditation-breathing/id1210209691"
     },
     "https://buttondown.email/ainews/archive/": {
+      "closest_to_post_date": true,
       "timestamp": "20240515024152",
       "url": "https://web.archive.org/web/20240515024152/https://buttondown.email/ainews/archive/"
     },
     "https://www.bbc.co.uk/iplayer/episodes/p0b61z9j/the-responder?seriesId=m001yzpz": {
+      "closest_to_post_date": true,
       "timestamp": "20240517020207",
       "url": "https://web.archive.org/web/20240517020207/https://www.bbc.co.uk/iplayer/episodes/p0b61z9j/the-responder?seriesId=m001yzpz"
     },
     "https://www.youtube.com/watch?v=GLKoDkbS1Cg": {
+      "closest_to_post_date": true,
       "timestamp": "20240517213242",
       "url": "https://web.archive.org/web/20240517213242/https://www.youtube.com/watch?v=GLKoDkbS1Cg"
     }
   },
   "2024-05-24": {
     "https://news.microsoft.com/build-2024-book-of-news/": {
+      "closest_to_post_date": true,
       "timestamp": "20240523195321",
       "url": "https://web.archive.org/web/20240523195321/https://news.microsoft.com/build-2024-book-of-news/"
     },
     "https://slashpages.net/": {
+      "closest_to_post_date": true,
       "timestamp": "20240524010412",
       "url": "https://web.archive.org/web/20240524010412/https://slashpages.net/"
     },
     "https://taylor.lnk.to/TTPD-theanthology": {
+      "closest_to_post_date": true,
       "timestamp": "20240522174327",
       "url": "https://web.archive.org/web/20240522174327/https://taylor.lnk.to/ttpd-theanthology"
     },
+    "https://tv.apple.com/gb/show/foundation/": {
+      "closest_to_post_date": true,
+      "timestamp": "20221016175141",
+      "url": "https://web.archive.org/web/20221016175141/https://tv.apple.com/gb/show/foundation"
+    },
     "https://www.bbc.co.uk/iplayer/episodes/p0gglvqn/doctor-who": {
+      "closest_to_post_date": true,
       "timestamp": "20240523015412",
       "url": "https://web.archive.org/web/20240523015412/https://www.bbc.co.uk/iplayer/episodes/p0gglvqn/doctor-who"
     }
   },
   "2024-05-31": {
+    "https://amyhupe.co.uk/weeknotes/weeknote-1/": {
+      "closest_to_post_date": true,
+      "timestamp": "20221205155345",
+      "url": "https://web.archive.org/web/20221205155345/https://amyhupe.co.uk/weeknotes/weeknote-1/"
+    },
+    "https://blog.mattedgar.com/tag/weeknotes/": {
+      "closest_to_post_date": true,
+      "timestamp": "20240223111620",
+      "url": "https://web.archive.org/web/20240223111620/https://blog.mattedgar.com/tag/weeknotes/"
+    },
     "https://dberkholz.com/2024/02/05/the-lazy-technologists-guide-to-fitness/": {
+      "closest_to_post_date": true,
       "timestamp": "20240515190816",
       "url": "https://web.archive.org/web/20240515190816/https://dberkholz.com/2024/02/05/the-lazy-technologists-guide-to-fitness/"
     },
     "https://gilest.org/weeknotes-tips.html": {
+      "closest_to_post_date": true,
       "timestamp": "20240627160809",
       "url": "https://web.archive.org/web/20240627160809/https://gilest.org/weeknotes-tips.html"
     },
     "https://indieweb.org/week_note": {
+      "closest_to_post_date": true,
       "timestamp": "20240520033843",
       "url": "https://web.archive.org/web/20240520033843/https://indieweb.org/week_note"
     },
     "https://maggieappleton.com/garden-history": {
+      "closest_to_post_date": true,
       "timestamp": "20240530002600",
       "url": "https://web.archive.org/web/20240530002600/https://maggieappleton.com/garden-history"
     },
     "https://walkolution.com/pages/animated-motion-video-backgrounds-for-video-meetings": {
+      "closest_to_post_date": true,
       "timestamp": "20240620080110",
       "url": "https://web.archive.org/web/20240620080110/https://walkolution.com/pages/animated-motion-video-backgrounds-for-video-meetings"
     },
+    "https://www.amazon.co.uk/dp/B0CMQH1B16": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219171615",
+      "url": "https://web.archive.org/web/20261219171615/https://www.amazon.co.uk/dp/B0CMQH1B16"
+    },
     "https://www.disneyplus.com/en-gb/series/greys-anatomy/6P4ZI3bWwSDj": {
+      "closest_to_post_date": true,
       "timestamp": "20240514224912",
       "url": "https://web.archive.org/web/20240514224912/https://www.disneyplus.com/en-gb/series/greys-anatomy/6P4ZI3bWwSDj"
+    },
+    "https://www.disneyplus.com/en-gb/series/station-19/3de52zcRJZGt": {
+      "closest_to_post_date": true,
+      "timestamp": "20240424131109",
+      "url": "https://web.archive.org/web/20240424131109/https://www.disneyplus.com/en-gb/series/station-19/3de52zcRJZGt"
+    },
+    "https://www.picoxr.com/uk/blog/how-to-minimize-vr-motion-sickness": {
+      "closest_to_post_date": true,
+      "timestamp": "20240417014937",
+      "url": "https://web.archive.org/web/20240417014937/https://www.picoxr.com/uk/blog/how-to-minimize-vr-motion-sickness"
+    },
+    "https://www.reddit.com/r/migraine/comments/175mr6z/digital_backgrounds_triggers_migraines/": {
+      "closest_to_post_date": true,
+      "timestamp": "20231011194055",
+      "url": "https://web.archive.org/web/20231011194055/https://www.reddit.com/r/migraine/comments/175mr6z/digital_backgrounds_triggers_migraines/"
+    },
+    "https://www.youtube.com/watch?v=anElD39rJJE": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219171729",
+      "url": "https://web.archive.org/web/20261219171729/https://www.youtube.com/watch?v=anElD39rJJE"
     }
   },
   "2024-06-07": {
     "https://en.wikipedia.org/wiki/The_Murderbot_Diaries": {
+      "closest_to_post_date": true,
       "timestamp": "20240627205023",
       "url": "https://web.archive.org/web/20240627205023/https://en.wikipedia.org/wiki/The_Murderbot_Diaries"
     },
     "https://open.spotify.com/album/5htcBxqWfEWaZ7CCETXcH9": {
+      "closest_to_post_date": true,
       "timestamp": "20240523012547",
       "url": "https://web.archive.org/web/20240523012547/https://open.spotify.com/album/5htcBxqWfEWaZ7CCETXcH9"
+    },
+    "https://tv.apple.com/gb/show/foundation/": {
+      "closest_to_post_date": true,
+      "timestamp": "20221016175141",
+      "url": "https://web.archive.org/web/20221016175141/https://tv.apple.com/gb/show/foundation"
     }
   },
   "2024-06-14": {
     "https://www.netflix.com/title/81284301": {
+      "closest_to_post_date": true,
       "timestamp": "20240612195545",
       "url": "https://web.archive.org/web/20240612195545/https://www.netflix.com/title/81284301"
     }
   },
+  "2024-06-21": {
+    "https://www.linkedin.com/posts/activity-7208409055927635968-pQb2": {
+      "closest_to_post_date": true,
+      "timestamp": "20261220100213",
+      "url": "https://web.archive.org/web/20261220100213/https://www.linkedin.com/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Factivity-7208409055927635968-pQb2"
+    },
+    "https://www.unisys.com/blog-post/cis/how-advanced-ai-strategies-can-transform-application-maintenance-and-support/": {
+      "closest_to_post_date": true,
+      "timestamp": "20240520144731",
+      "url": "https://web.archive.org/web/20240520144731/https://www.unisys.com/blog-post/cis/how-advanced-ai-strategies-can-transform-application-maintenance-and-support/"
+    }
+  },
   "2024-06-28": {
+    "https://open.spotify.com/user/liamjbennett": {
+      "closest_to_post_date": true,
+      "timestamp": "20261220100139",
+      "url": "https://web.archive.org/web/20261220100139/https://open.spotify.com/user/liamjbennett"
+    },
     "https://www.bbc.co.uk/iplayer/episodes/p0gglvqn/doctor-who": {
+      "closest_to_post_date": true,
       "timestamp": "20240628032348",
       "url": "https://web.archive.org/web/20240628032348/https://www.bbc.co.uk/iplayer/episodes/p0gglvqn/doctor-who"
     }
   },
   "2024-07-12": {
     "https://arxiv.org/": {
+      "closest_to_post_date": true,
       "timestamp": "20240711231506",
       "url": "https://web.archive.org/web/20240711231506/http://arxiv.org/"
     },
     "https://endoflife.date/": {
+      "closest_to_post_date": true,
       "timestamp": "20240711122253",
       "url": "https://web.archive.org/web/20240711122253/https://endoflife.date/"
+    },
+    "https://www.youtube.com/@BBCMusic/search?query=Glastonbury%202024": {
+      "closest_to_post_date": true,
+      "timestamp": "20261220100110",
+      "url": "https://web.archive.org/web/20261220100110/https://www.youtube.com/bbcmusic/search?query=Glastonbury+2024"
+    },
+    "https://www.youtube.com/watch?v=zNSehDJ9ApE&t=3s": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219171441",
+      "url": "https://web.archive.org/web/20261219171441/https://www.youtube.com/watch?v=zNSehDJ9ApE&t=3s"
     }
   },
   "2024-07-19": {
     "https://www.mimecast.com/resources/press-releases/mimecast-hrm-platform/": {
+      "closest_to_post_date": true,
       "timestamp": "20240717180336",
       "url": "https://web.archive.org/web/20240717180336/https://www.mimecast.com/resources/press-releases/mimecast-hrm-platform/"
     },
+    "https://www.youtube.com/@AgilityRobotics": {
+      "closest_to_post_date": true,
+      "timestamp": "20240604175009",
+      "url": "https://web.archive.org/web/20240604175009/https://www.youtube.com/@AgilityRobotics"
+    },
     "https://www.youtube.com/@figureai": {
+      "closest_to_post_date": true,
       "timestamp": "20240720175225",
       "url": "https://web.archive.org/web/20240720175225/https://www.youtube.com/@figureai"
     },
     "https://www.youtube.com/watch?v=E2ATOhL4ewg": {
+      "closest_to_post_date": true,
       "timestamp": "20240731105145",
       "url": "https://web.archive.org/web/20240731105145/https://www.youtube.com/watch?v=E2ATOhL4ewg"
     },
     "https://www.youtube.com/watch?v=OtpCyjQDW0w": {
+      "closest_to_post_date": true,
       "timestamp": "20240726095848",
       "url": "https://web.archive.org/web/20240726095848/https://www.youtube.com/watch?v=OtpCyjQDW0w"
     },
     "https://www.youtube.com/watch?v=xD7hAbBJst8": {
+      "closest_to_post_date": true,
       "timestamp": "20240717063910",
       "url": "https://web.archive.org/web/20240717063910/https://www.youtube.com/watch?v=xD7hAbBJst8"
     }
   },
   "2024-08-09": {
+    "https://thepihut.com/products/adafruit-bluefruit-le-sniffer-bluetooth-low-energy-ble-4-0-nrf51822": {
+      "closest_to_post_date": true,
+      "timestamp": "20241007205411",
+      "url": "https://web.archive.org/web/20241007205411/https://thepihut.com/products/adafruit-bluefruit-le-sniffer-bluetooth-low-energy-ble-4-0-nrf51822"
+    },
     "https://www.bentasker.co.uk/posts/blog/software-development/automatically-preserving-linked-urls-to-defend-against-link-rot.html": {
+      "closest_to_post_date": true,
       "timestamp": "20240812130124",
       "url": "https://web.archive.org/web/20240812130124/https://www.bentasker.co.uk/posts/blog/software-development/automatically-preserving-linked-urls-to-defend-against-link-rot.html"
+    },
+    "https://www.youtube.com/watch?v=GE7VDgR_J1g&si=Gm9KGfqWBNjPIx2B": {
+      "closest_to_post_date": true,
+      "timestamp": "20261220100045",
+      "url": "https://web.archive.org/web/20261220100045/https://www.youtube.com/watch?v=GE7VDgR_J1g&si=Gm9KGfqWBNjPIx2B"
     }
   },
   "2024-08-24": {
     "https://tv.apple.com/us/show/severance/umc.cmc.1srk2goyh2q2zdxcx605w8vtx": {
+      "closest_to_post_date": true,
       "timestamp": "20240824043320",
       "url": "https://web.archive.org/web/20240824043320/https://tv.apple.com/us/show/severance/umc.cmc.1srk2goyh2q2zdxcx605w8vtx"
     }
   },
   "2024-09-14": {
     "https://controlmonkey.io/": {
+      "closest_to_post_date": true,
       "timestamp": "20240914103525",
       "url": "https://web.archive.org/web/20240914103525/https://controlmonkey.io/"
+    },
+    "https://medium.com/@benjaminmaynard/building-cool-apps-with-national-rail-data-via-the-departureboard-io-rest-api-33b9576566be": {
+      "closest_to_post_date": true,
+      "timestamp": "20250823045613",
+      "url": "https://web.archive.org/web/20250823045613/https://medium.com/@benjaminmaynard/building-cool-apps-with-national-rail-data-via-the-departureboard-io-rest-api-33b9576566be"
     }
   },
   "2024-09-28": {
     "https://endoflife.date/": {
+      "closest_to_post_date": true,
       "timestamp": "20240922172100",
       "url": "https://web.archive.org/web/20240922172100/https://endoflife.date/"
     },
+    "https://github.com/endoflife-date/endoflife.date/pull/5720": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219171251",
+      "url": "https://web.archive.org/web/20261219171251/https://github.com/endoflife-date/endoflife.date/pull/5720"
+    },
     "https://learn.microsoft.com/en-us/sharepoint/troubleshoot/lists-and-libraries/items-exceeds-list-view-threshold": {
+      "closest_to_post_date": true,
       "timestamp": "20240926075218",
       "url": "https://web.archive.org/web/20240926075218/https://learn.microsoft.com/en-us/sharepoint/troubleshoot/lists-and-libraries/items-exceeds-list-view-threshold"
     }
   },
   "2024-10-05": {
     "https://youtube.com/watch?v=2ccPTpDq05A": {
+      "closest_to_post_date": true,
       "timestamp": "20241004181840",
       "url": "https://web.archive.org/web/20241004181840/https://www.youtube.com/watch?trk=public_post_comment-text&v=2ccPTpDq05A"
     },
     "https://youtube.com/watch?v=Sb6LMPXRdVc": {
+      "closest_to_post_date": true,
       "timestamp": "20241003073013",
       "url": "https://web.archive.org/web/20241003073013/https://www.youtube.com/watch?si=C3kxB-xnhjCDvLzW&v=Sb6LMPXRdVc&feature=youtu.be"
     }
@@ -429,115 +695,159 @@
       "url": "https://web.archive.org/web/20240926144706/https://www.goodreads.com/book/show/58330567-atlas-of-the-heart"
     },
     "https://www.hume.ai": {
+      "closest_to_post_date": true,
       "timestamp": "20241009211814",
       "url": "https://web.archive.org/web/20241009211814/https://www.hume.ai/"
     },
     "https://youtube.com/watch?v=XzK9bx3CSPE": {
+      "closest_to_post_date": true,
       "timestamp": "20241006235136",
       "url": "https://web.archive.org/web/20241006235136/https://www.youtube.com/watch?v=XzK9bx3CSPE"
     }
   },
   "2024-10-19": {
     "https://tv.apple.com/us/show/slow-horses/umc.cmc.2szz3fdt71tl1ulnbp8utgq5o": {
+      "closest_to_post_date": true,
       "timestamp": "20241018214541",
       "url": "https://web.archive.org/web/20241018214541/https://tv.apple.com/us/show/slow-horses/umc.cmc.2szz3fdt71tl1ulnbp8utgq5o"
     }
   },
   "2024-11-02": {
     "https://dnsdumpster.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20241102135947",
       "url": "https://web.archive.org/web/20241102135947/https://dnsdumpster.com/"
+    },
+    "https://mastodon.social/@azureshit": {
+      "closest_to_post_date": true,
+      "timestamp": "20241001105801",
+      "url": "https://web.archive.org/web/20241001105801/https://mastodon.social/@azureshit"
     }
   },
   "2024-11-16": {
     "https://github.com/BAndysc/AvaloniaVisualBasic6": {
+      "closest_to_post_date": true,
       "timestamp": "20241116013243",
       "url": "https://web.archive.org/web/20241116013243/https://github.com/BAndysc/AvaloniaVisualBasic6"
     },
     "https://satellitemap.space/?constellation=starlink": {
+      "closest_to_post_date": true,
       "timestamp": "20241116124318",
       "url": "https://web.archive.org/web/20241116124318/https://satellitemap.space/?constellation=starlink"
     }
   },
   "2024-11-23": {
     "https://aws-news.com/custom_feed/AdvXK": {
+      "closest_to_post_date": true,
       "timestamp": "20241121085726",
       "url": "https://web.archive.org/web/20241121085726/https://aws-news.com/custom_feed/AdvXK"
     },
     "https://aws.amazon.com/blogs/aws/centrally-managing-root-access-for-customers-using-aws-organizations/": {
+      "closest_to_post_date": true,
       "timestamp": "20241120164335",
       "url": "https://web.archive.org/web/20241120164335/https://aws.amazon.com/blogs/aws/centrally-managing-root-access-for-customers-using-aws-organizations/"
     },
     "https://news.microsoft.com/ignite-2024-book-of-news/": {
+      "closest_to_post_date": true,
       "timestamp": "20241123004053",
       "url": "https://web.archive.org/web/20241123004053/https://news.microsoft.com/ignite-2024-book-of-news/"
     },
     "https://www.disneyplus.com/en-gb/series/only-murders-in-the-building/2EfP45PYWY5s": {
+      "closest_to_post_date": true,
       "timestamp": "20241129111028",
       "url": "https://web.archive.org/web/20241129111028/https://www.disneyplus.com/en-gb/series/only-murders-in-the-building/2EfP45PYWY5s"
     },
     "https://www.disneyplus.com/en-gb/series/the-bear/52m6nx7HoP5F": {
+      "closest_to_post_date": true,
       "timestamp": "20241129110857",
       "url": "https://web.archive.org/web/20241129110857/https://www.disneyplus.com/en-gb/series/the-bear/52m6nx7HoP5F"
+    },
+    "https://www.linkedin.com/posts/michaelbranney_oh-polly-online-womens-fashion-clothes-activity-7264721756949504000-wKyb": {
+      "closest_to_post_date": true,
+      "timestamp": "20261220095924",
+      "url": "https://web.archive.org/web/20261220095924/https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Ffeed%2Fupdate%2Furn%3Ali%3Aactivity%3A7264721756949504000"
     }
   },
   "2024-12-07": {
     "https://www.itv.com/watch/joan/10a3918": {
+      "closest_to_post_date": true,
       "timestamp": "20241208185405",
       "url": "https://web.archive.org/web/20241208185405/https://www.itv.com/watch/joan/10a3918"
     },
     "https://www.netflix.com/gb/title/81059939": {
+      "closest_to_post_date": true,
       "timestamp": "20241203074935",
       "url": "https://web.archive.org/web/20241203074935/https://www.netflix.com/gb/title/81059939"
     }
   },
   "2024-12-14": {
     "https://abc.com/show/b7d90f97-dbb2-4ab5-b141-f9cbeae53581/season/21": {
+      "closest_to_post_date": true,
       "timestamp": "20241127034553",
       "url": "https://web.archive.org/web/20241127034553/https://abc.com/show/b7d90f97-dbb2-4ab5-b141-f9cbeae53581/season/21"
     }
   },
   "2024-12-22": {
     "https://londonhorseshow.com": {
+      "closest_to_post_date": true,
       "timestamp": "20241223080606",
       "url": "https://web.archive.org/web/20241223080606/https://londonhorseshow.com/"
     },
     "https://www.netflix.com/gb/title/80160037": {
+      "closest_to_post_date": true,
       "timestamp": "20241216205547",
       "url": "https://web.archive.org/web/20241216205547/https://www.netflix.com/gb/title/80160037"
     },
     "https://www.netflix.com/gb/title/81557196": {
+      "closest_to_post_date": true,
       "timestamp": "20241216190943",
       "url": "https://web.archive.org/web/20241216190943/https://www.netflix.com/gb/title/81557196"
     }
   },
+  "2024-12-28": {
+    "https://www.apple.com/uk/tv-pr/originals/bad-sisters/": {
+      "closest_to_post_date": true,
+      "timestamp": "20260307164511",
+      "url": "https://web.archive.org/web/20260307164511/https://www.apple.com/uk/tv-pr/originals/bad-sisters/"
+    }
+  },
   "2025-01-04": {
     "https://www.netflix.com/gb/title/81682935": {
+      "closest_to_post_date": true,
       "timestamp": "20241229120544",
       "url": "https://web.archive.org/web/20241229120544/https://www.netflix.com/gb/title/81682935"
     }
   },
   "2025-01-11": {
     "https://todoist.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20250111122756",
       "url": "https://web.archive.org/web/20250111122756/https://todoist.com/"
     },
     "https://www.itv.com/watch/playing-nice/10a4723": {
+      "closest_to_post_date": true,
       "timestamp": "20250112010336",
       "url": "https://web.archive.org/web/20250112010336/https://www.itv.com/watch/playing-nice/10a4723"
     },
     "https://www.netflix.com/gb/title/81040344": {
+      "closest_to_post_date": true,
       "timestamp": "20250110221139",
       "url": "https://web.archive.org/web/20250110221139/https://www.netflix.com/gb/title/81040344"
     }
   },
   "2025-01-12": {
     "https://maggieappleton.com/garden-history/": {
+      "closest_to_post_date": true,
       "timestamp": "20250114132354",
       "url": "https://web.archive.org/web/20250114132354/https://maggieappleton.com/garden-history"
     }
   },
   "2025-01-18": {
+    "https://www.bbc.co.uk/programmes/m0022wvz": {
+      "closest_to_post_date": true,
+      "timestamp": "20241203164611",
+      "url": "https://web.archive.org/web/20241203164611/https://www.bbc.co.uk/programmes/m0022wvz"
+    },
     "https://www.imdb.com/title/tt9252156/": {
       "closest_to_post_date": true,
       "timestamp": "20250322170754",
@@ -586,18 +896,28 @@
       "url": "https://web.archive.org/web/20250124182451/https://www.imdb.com/title/tt0167404/"
     }
   },
+  "2025-02-01": {
+    "https://www.sky.com/watch/intelligence": {
+      "closest_to_post_date": true,
+      "timestamp": "20240920150528",
+      "url": "https://web.archive.org/web/20240920150528/https://www.sky.com/watch/intelligence"
+    }
+  },
   "2025-02-08": {
     "https://dearevanhansen.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20250207185644",
       "url": "https://web.archive.org/web/20250207185644/https://dearevanhansen.com"
     },
     "https://www.disneyplus.com/en-gb/series/agatha-all-along/6Nf0RIVHbJnh": {
+      "closest_to_post_date": true,
       "timestamp": "20250217212048",
       "url": "https://web.archive.org/web/20250217212048/https://www.disneyplus.com/en-gb/series/agatha-all-along/6Nf0RIVHbJnh"
     }
   },
   "2025-02-15": {
     "https://www.amazon.co.uk/The-Rig-Season-1/dp/B0B8S82796": {
+      "closest_to_post_date": true,
       "timestamp": "20250128012511",
       "url": "https://web.archive.org/web/20250128012511/https://www.amazon.co.uk/The-Rig-Season-1/dp/B0B8S82796"
     },
@@ -684,6 +1004,7 @@
   },
   "2025-04-05": {
     "https://anbernic.com/en-gb/products/rg-40xxv": {
+      "closest_to_post_date": true,
       "timestamp": "20250429230550",
       "url": "https://web.archive.org/web/20250429230550/https://anbernic.com/en-gb/products/rg-40xxv"
     },
@@ -705,6 +1026,7 @@
   },
   "2025-04-12": {
     "https://loopio.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20250418223507",
       "url": "https://web.archive.org/web/20250418223507/https://loopio.com/"
     },
@@ -723,32 +1045,49 @@
   },
   "2025-04-24": {
     "https://countryhouselibrary.co.uk/collections/ladybird-all": {
+      "closest_to_post_date": true,
       "timestamp": "20250330204434",
       "url": "https://web.archive.org/web/20250330204434/https://countryhouselibrary.co.uk/collections/ladybird-all"
     },
     "https://en.wikipedia.org/wiki/Amstrad_CPC": {
+      "closest_to_post_date": true,
       "timestamp": "20250426044929",
       "url": "https://web.archive.org/web/20250426044929/https://en.wikipedia.org/wiki/Amstrad_CPC"
     },
     "https://en.wikipedia.org/wiki/Half-Life_%28video_game%29": {
+      "closest_to_post_date": true,
       "timestamp": "20250423231021",
       "url": "https://web.archive.org/web/20250423231021/https://en.wikipedia.org/wiki/Half-Life_(video_game)"
     },
     "https://en.wikipedia.org/wiki/ICQ": {
+      "closest_to_post_date": true,
       "timestamp": "20250424060531",
       "url": "https://web.archive.org/web/20250424060531/https://en.wikipedia.org/wiki/ICQ"
     },
     "https://en.wikipedia.org/wiki/MSN_Messenger": {
+      "closest_to_post_date": true,
       "timestamp": "20250420232438",
       "url": "https://web.archive.org/web/20250420232438/https://en.wikipedia.org/wiki/MSN_Messenger"
     },
     "https://en.wikipedia.org/wiki/Team_Fortress_Classic": {
+      "closest_to_post_date": true,
       "timestamp": "20250503230336",
       "url": "https://web.archive.org/web/20250503230336/https://en.wikipedia.org/wiki/Team_Fortress_Classic"
     },
+    "https://uk.pinterest.com/pin/64880050858632096/": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219170924",
+      "url": "https://web.archive.org/web/20261219170924/https://uk.pinterest.com/pin/64880050858632096/"
+    },
     "https://www.4corn.co.uk/archimedes.php": {
+      "closest_to_post_date": true,
       "timestamp": "20250423075047",
       "url": "https://web.archive.org/web/20250423075047/https://www.4corn.co.uk/archimedes.php"
+    },
+    "https://www.youtube.com/watch?v=qfwUR_5ga2c&ab_channel=Xyphoe": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219170906",
+      "url": "https://web.archive.org/web/20261219170906/https://www.youtube.com/watch?v=qfwUR_5ga2c&ab_channel=Xyphoe"
     }
   },
   "2025-04-26": {
@@ -799,6 +1138,7 @@
   },
   "2025-05-18": {
     "https://dubaifintechsummit.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20250514035937",
       "url": "https://web.archive.org/web/20250514035937/https://dubaifintechsummit.com/"
     },
@@ -815,18 +1155,27 @@
   },
   "2025-05-19": {
     "https://falconllm.tii.ae/": {
+      "closest_to_post_date": true,
       "timestamp": "20250505113901",
       "url": "https://web.archive.org/web/20250505113901/https://falconllm.tii.ae/"
     },
     "https://ifm.mbzuai.ac.ae/": {
+      "closest_to_post_date": true,
       "timestamp": "20250523142633",
       "url": "https://web.archive.org/web/20250523142633/https://ifm.mbzuai.ac.ae/"
     },
+    "https://internationalfinance.com/technology/if-insights-uaes-digital-transformation-faces-cybersecurity-challenges/": {
+      "closest_to_post_date": true,
+      "timestamp": "20250126160413",
+      "url": "https://web.archive.org/web/20250126160413/https://internationalfinance.com/technology/if-insights-uaes-digital-transformation-faces-cybersecurity-challenges/"
+    },
     "https://thefintechtimes.com/uae-among-most-targeted-countries-by-malware-attacks-reveals-acronis/": {
+      "closest_to_post_date": true,
       "timestamp": "20250613005707",
       "url": "https://web.archive.org/web/20250613005707/https://thefintechtimes.com/uae-among-most-targeted-countries-by-malware-attacks-reveals-acronis/"
     },
     "https://www.intelligentcio.com/me/2025/05/11/ransomware-attacks-in-uae-increased-32-yoy-in-2024-says-uae-cybersecurity-council/": {
+      "closest_to_post_date": true,
       "timestamp": "20250514064013",
       "url": "https://web.archive.org/web/20250514064013/https://www.intelligentcio.com/me/2025/05/11/ransomware-attacks-in-uae-increased-32-yoy-in-2024-says-uae-cybersecurity-council/"
     }
@@ -992,6 +1341,13 @@
       "url": "https://web.archive.org/web/20250810043121/https://www.imdb.com/title/tt5834204/"
     }
   },
+  "2025-08-24": {
+    "https://www.bbc.co.uk/iplayer/episodes/m002d2jv/shiftys": {
+      "closest_to_post_date": true,
+      "timestamp": "20261220095116",
+      "url": "https://web.archive.org/web/20261220095116/https://www.bbc.co.uk/iplayer/episodes/m002d2jv/shifty"
+    }
+  },
   "2025-08-31": {
     "https://www.imdb.com/title/tt13918776/": {
       "closest_to_post_date": true,
@@ -1082,6 +1438,11 @@
       "closest_to_post_date": true,
       "timestamp": "20251025020140",
       "url": "https://web.archive.org/web/20251025020140/https://www.imdb.com/title/tt4934214/"
+    },
+    "https://www.linkedin.com/posts/claranet_weve-moved-this-week-our-london-team-settled-activity-7376631348729454592-gYIo": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219170614",
+      "url": "https://web.archive.org/web/20261219170614/https://www.linkedin.com/posts/claranet_weve-moved-this-week-our-london-team-settled-activity-7376631348729454592-gYIo"
     }
   },
   "2025-10-11": {
@@ -1145,6 +1506,11 @@
       "closest_to_post_date": true,
       "timestamp": "20251102160236",
       "url": "https://web.archive.org/web/20251102160236/https://www.imdb.com/title/tt33248156/"
+    },
+    "https://www.youtube.com/watch?v=FuK5nbhaPXA": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219170456",
+      "url": "https://web.archive.org/web/20261219170456/https://www.youtube.com/watch?v=FuK5nbhaPXA"
     }
   },
   "2025-11-15": {
@@ -1240,6 +1606,11 @@
       "closest_to_post_date": true,
       "timestamp": "20260108101421",
       "url": "https://web.archive.org/web/20260108101421/https://www.imdb.com/title/tt8740790/"
+    },
+    "https://www.youtube.com/watch?v=0OZvfaCXeD8": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219170344",
+      "url": "https://web.archive.org/web/20261219170344/https://www.youtube.com/watch?v=0OZvfaCXeD8"
     }
   },
   "2025-12-28": {
@@ -1343,10 +1714,12 @@
   },
   "2026-01-17": {
     "https://en.wikipedia.org/wiki/ISO/IEC_20000": {
+      "closest_to_post_date": true,
       "timestamp": "20260114095852",
       "url": "https://web.archive.org/web/20260114095852/https://en.wikipedia.org/wiki/ISO/IEC_20000"
     },
     "https://www.boys-hall.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20260115062101",
       "url": "https://web.archive.org/web/20260115062101/https://www.boys-hall.com/"
     },
@@ -1380,6 +1753,7 @@
   },
   "2026-01-31": {
     "https://www.bbc.co.uk/news/articles/cx2ywzxlxnlo": {
+      "closest_to_post_date": true,
       "timestamp": "20260129083439",
       "url": "https://web.archive.org/web/20260129083439/https://www.bbc.co.uk/news/articles/cx2ywzxlxnlo"
     },
@@ -1390,6 +1764,11 @@
     }
   },
   "2026-02-07": {
+    "https://www.amazon.co.uk/Nicholas-Rossi-Predator-on-Trial/dp/B0FXY17YJ3": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219170118",
+      "url": "https://web.archive.org/web/20261219170118/https://www.amazon.co.uk/Nicholas-Rossi-Predator-on-Trial/dp/B0FXY17YJ3"
+    },
     "https://www.imdb.com/title/tt10228230/": {
       "closest_to_post_date": true,
       "timestamp": "20251224102245",
@@ -1427,6 +1806,7 @@
   },
   "2026-02-28": {
     "https://panzura.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20260303182051",
       "url": "https://web.archive.org/web/20260303182051/https://panzura.com/"
     },
@@ -1451,6 +1831,11 @@
       "closest_to_post_date": true,
       "timestamp": "20260307154319",
       "url": "https://web.archive.org/web/20260307154319/https://www.imdb.com/title/tt8740790/"
+    },
+    "https://www.quins.co.uk/match/harlequins-women-vs-saracens-women-premiership-womens-rugby-2026-03-07": {
+      "closest_to_post_date": true,
+      "timestamp": "20260519001659",
+      "url": "https://web.archive.org/web/20260519001659/https://www.quins.co.uk/match/harlequins-women-vs-saracens-women-premiership-womens-rugby-2026-03-07"
     }
   },
   "2026-03-14": {
@@ -1491,62 +1876,82 @@
   },
   "2026-03-31": {
     "https://adr.github.io/madr/": {
+      "closest_to_post_date": true,
       "timestamp": "20260317091836",
       "url": "https://web.archive.org/web/20260317091836/https://adr.github.io/madr/"
     },
     "https://agilemanifesto.org/": {
+      "closest_to_post_date": true,
       "timestamp": "20260329165727",
       "url": "https://web.archive.org/web/20260329165727/https://agilemanifesto.org/"
     },
+    "https://en.wikipedia.org/wiki/ArchiMate": {
+      "closest_to_post_date": true,
+      "timestamp": "20260513061908",
+      "url": "https://web.archive.org/web/20260513061908/https://en.wikipedia.org/wiki/ArchiMate"
+    },
     "https://en.wikipedia.org/wiki/C4_model": {
+      "closest_to_post_date": true,
       "timestamp": "20260416123805",
       "url": "https://web.archive.org/web/20260416123805/https://en.wikipedia.org/wiki/C4_model"
     },
     "https://en.wikipedia.org/wiki/Capability_Maturity_Model_Integration": {
+      "closest_to_post_date": true,
       "timestamp": "20260331140352",
       "url": "https://web.archive.org/web/20260331140352/https://en.wikipedia.org/wiki/Capability_Maturity_Model_Integration"
     },
     "https://en.wikipedia.org/wiki/ISO/IEC_12207": {
+      "closest_to_post_date": true,
       "timestamp": "20260403130719",
       "url": "https://web.archive.org/web/20260403130719/https://en.wikipedia.org/wiki/ISO/IEC_12207"
     },
     "https://en.wikipedia.org/wiki/ITIL": {
+      "closest_to_post_date": true,
       "timestamp": "20260326081410",
       "url": "https://web.archive.org/web/20260326081410/https://en.wikipedia.org/wiki/ITIL"
     },
     "https://en.wikipedia.org/wiki/MIL-STD-498": {
+      "closest_to_post_date": true,
       "timestamp": "20260416023052",
       "url": "https://web.archive.org/web/20260416023052/https://en.wikipedia.org/wiki/MIL-STD-498"
     },
     "https://en.wikipedia.org/wiki/Unified_Modeling_Language": {
+      "closest_to_post_date": true,
       "timestamp": "20260401104330",
       "url": "https://web.archive.org/web/20260401104330/https://en.wikipedia.org/wiki/Unified_Modeling_Language"
     },
     "https://github.com/lgazo/drawio-mcp-server": {
+      "closest_to_post_date": true,
       "timestamp": "20260311112236",
       "url": "https://web.archive.org/web/20260311112236/https://github.com/lgazo/drawio-mcp-server"
     },
     "https://github.com/patrickchugh/terravision": {
+      "closest_to_post_date": true,
       "timestamp": "20260328180354",
       "url": "https://web.archive.org/web/20260328180354/https://github.com/patrickchugh/terravision"
     },
     "https://martinfowler.com/bliki/ArchitectureDecisionRecord.html": {
+      "closest_to_post_date": true,
       "timestamp": "20260327040735",
       "url": "https://web.archive.org/web/20260327040735/https://martinfowler.com/bliki/ArchitectureDecisionRecord.html"
     },
     "https://mermaid.js.org/": {
+      "closest_to_post_date": true,
       "timestamp": "20260330212337",
       "url": "https://web.archive.org/web/20260330212337/https://mermaid.js.org/"
     },
     "https://thomasthornton.cloud/draw-io-mcp-for-diagram-generation-why-its-worth-using/": {
+      "closest_to_post_date": true,
       "timestamp": "20260319031847",
       "url": "https://web.archive.org/web/20260319031847/https://thomasthornton.cloud/draw-io-mcp-for-diagram-generation-why-its-worth-using/"
     },
     "https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions": {
+      "closest_to_post_date": true,
       "timestamp": "20260317091836",
       "url": "https://web.archive.org/web/20260317091836/https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions"
     },
     "https://www.drawio.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20260401015121",
       "url": "https://web.archive.org/web/20260401015121/https://www.drawio.com/"
     }
@@ -1609,37 +2014,80 @@
       "timestamp": "20260410002006",
       "url": "https://web.archive.org/web/20260410002006/https://www.imdb.com/title/tt8201186"
     },
+    "https://www.linkedin.com/feed/update/urn:li:share:7438236204803883008/": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219165910",
+      "url": "https://web.archive.org/web/20261219165910/https://www.linkedin.com/feed/update/urn:li:share:7438236204803883008/"
+    },
     "https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/09/copilot-cowork-a-new-way-of-getting-work-done/": {
+      "closest_to_post_date": true,
       "timestamp": "20260412001039",
       "url": "https://web.archive.org/web/20260412001039/https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/09/copilot-cowork-a-new-way-of-getting-work-done/"
     }
   },
   "2026-04-19": {
     "https://aws.amazon.com/fis/": {
+      "closest_to_post_date": true,
       "timestamp": "20260423054305",
       "url": "https://web.archive.org/web/20260423054305/https://aws.amazon.com/fis/"
     },
+    "https://azure.microsoft.com/en-us/products/chaos-studio": {
+      "closest_to_post_date": true,
+      "timestamp": "20260520221659",
+      "url": "https://web.archive.org/web/20260520221659/https://azure.microsoft.com/en-us/products/chaos-studio/"
+    },
+    "https://cyberpeaceinstitute.org/news/wannacry-is-not-history/": {
+      "closest_to_post_date": true,
+      "timestamp": "20250311064616",
+      "url": "https://web.archive.org/web/20250311064616/https://cyberpeaceinstitute.org/news/wannacry-is-not-history"
+    },
     "https://datamatters.sidley.com/2025/01/07/uk-operational-resilience-rules-are-you-ready-for-31-march-2025/": {
+      "closest_to_post_date": true,
       "timestamp": "20260412034440",
       "url": "https://web.archive.org/web/20260412034440/https://datamatters.sidley.com/2025/01/07/uk-operational-resilience-rules-are-you-ready-for-31-march-2025/"
     },
     "https://drj.com/industry_news/new-survey-highlights-gap-between-perceived-ai-readiness-and-tested-disaster-recovery-capability/": {
+      "closest_to_post_date": true,
       "timestamp": "20260421132703",
       "url": "https://web.archive.org/web/20260421132703/https://drj.com/industry_news/new-survey-highlights-gap-between-perceived-ai-readiness-and-tested-disaster-recovery-capability/"
     },
+    "https://hub.jhu.edu/2014/04/10/heartbleed-matthew-green/": {
+      "closest_to_post_date": true,
+      "timestamp": "20250920181423",
+      "url": "https://web.archive.org/web/20250920181423/https://hub.jhu.edu/2014/04/10/heartbleed-matthew-green/"
+    },
     "https://principlesofchaos.org/": {
+      "closest_to_post_date": true,
       "timestamp": "20260419050057",
       "url": "https://web.archive.org/web/20260419050057/https://principlesofchaos.org/"
     },
+    "https://securitybrief.co.uk/story/uk-leads-world-in-critical-cyber-attacks-but-risks-recovery-gap": {
+      "closest_to_post_date": true,
+      "timestamp": "20260611010003",
+      "url": "https://web.archive.org/web/20260611010003/https://securitybrief.co.uk/story/uk-leads-world-in-critical-cyber-attacks-but-risks-recovery-gap"
+    },
+    "https://spawn-queue.acm.org/doi/full/10.1145/3380774.3380776": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219165858",
+      "url": "https://web.archive.org/web/20261219165858/https://spawn-queue.acm.org/doi/full/10.1145/3380774.3380776"
+    },
+    "https://twc-it-solutions.com/blog/disaster-recovery-tips/disaster-recovery-statistics/": {
+      "closest_to_post_date": true,
+      "timestamp": "20260218081656",
+      "url": "https://web.archive.org/web/20260218081656/https://twc-it-solutions.com/blog/disaster-recovery-tips/disaster-recovery-statistics/"
+    },
     "https://www.bankofengland.co.uk/financial-stability/operational-resilience-of-the-financial-sector/cbest-threat-intelligence-led-assessments-implementation-guide": {
+      "closest_to_post_date": true,
       "timestamp": "20260515194405",
       "url": "https://web.archive.org/web/20260515194405/https://www.bankofengland.co.uk/financial-stability/operational-resilience-of-the-financial-sector/cbest-threat-intelligence-led-assessments-implementation-guide"
     },
     "https://www.bcs.org/articles-opinion-and-research/25-years-ago-the-iloveyou-worm/": {
+      "closest_to_post_date": true,
       "timestamp": "20260411221335",
       "url": "https://web.archive.org/web/20260411221335/https://www.bcs.org/articles-opinion-and-research/25-years-ago-the-iloveyou-worm/"
     },
     "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en": {
+      "closest_to_post_date": true,
       "timestamp": "20260412172019",
       "url": "https://web.archive.org/web/20260412172019/https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en"
     },
@@ -1647,6 +2095,11 @@
       "closest_to_post_date": true,
       "timestamp": "20260217233750",
       "url": "https://web.archive.org/web/20260217233750/https://www.goodreads.com/book/show/954674.Little_Brother"
+    },
+    "https://www.gresham.ac.uk/sites/default/files/2017-04-04-MartynThomas_Y2K-T.pdf": {
+      "closest_to_post_date": true,
+      "timestamp": "20260910171853",
+      "url": "https://web.archive.org/web/20260910171853/https://www.gresham.ac.uk/sites/default/files/2017-04-04-MartynThomas_Y2K-T.pdf"
     },
     "https://www.imdb.com/title/tt10982034/": {
       "closest_to_post_date": true,
@@ -1669,22 +2122,37 @@
       "url": "https://web.archive.org/web/20260423154913/https://www.imdb.com/title/tt8201186"
     },
     "https://www.isms.online/iso-27001/annex-a-2022/8-13-information-backup-2022/": {
+      "closest_to_post_date": true,
       "timestamp": "20260513161813",
       "url": "https://web.archive.org/web/20260513161813/https://www.isms.online/iso-27001/annex-a-2022/8-13-information-backup-2022/"
     },
+    "https://www.itpro.com/infrastructure/too-many-organizations-assume-theyre-more-resilient-than-they-actually-are-uk-firms-are-facing-huge-financial-losses-from-it-outages-and-downtime": {
+      "closest_to_post_date": true,
+      "timestamp": "20260209025704",
+      "url": "https://web.archive.org/web/20260209025704/https://www.itpro.com/infrastructure/too-many-organizations-assume-theyre-more-resilient-than-they-actually-are-uk-firms-are-facing-huge-financial-losses-from-it-outages-and-downtime"
+    },
     "https://www.prnewswire.co.uk/news-releases/organisations-in-the-us-uk-and-germany-unprepared-for-large-scale-digital-disruption-new-study-finds-302741040.html": {
+      "closest_to_post_date": true,
       "timestamp": "20260415032221",
       "url": "https://web.archive.org/web/20260415032221/https://www.prnewswire.co.uk/news-releases/organisations-in-the-us-uk-and-germany-unprepared-for-large-scale-digital-disruption-new-study-finds-302741040.html"
     },
+    "https://www.raconteur.net/technology/which-uk-retailers-have-been-hit-by-cyber-attacks-in-2025": {
+      "closest_to_post_date": true,
+      "timestamp": "20260308131751",
+      "url": "https://web.archive.org/web/20260308131751/https://www.raconteur.net/technology/which-uk-retailers-have-been-hit-by-cyber-attacks-in-2025"
+    },
     "https://www.theregister.com/off-prem/2025/10/20/aws-outage-exposes-achilles-heel-central-control-plane/1236001": {
+      "closest_to_post_date": true,
       "timestamp": "20260506100455",
       "url": "https://web.archive.org/web/20260506100455/https://www.theregister.com/off-prem/2025/10/20/aws-outage-exposes-achilles-heel-central-control-plane/1236001"
     },
     "https://www.theregister.com/off-prem/2025/10/29/microsoft-azure-challenges-aws-for-downtime-crown/1253365": {
+      "closest_to_post_date": true,
       "timestamp": "20260506185825",
       "url": "https://web.archive.org/web/20260506185825/https://www.theregister.com/off-prem/2025/10/29/microsoft-azure-challenges-aws-for-downtime-crown/1253365"
     },
     "https://www.yeswehack.com/news/cve-surge-record-jump-vulnerabilities": {
+      "closest_to_post_date": true,
       "timestamp": "20260416173739",
       "url": "https://web.archive.org/web/20260416173739/https://www.yeswehack.com/news/cve-surge-record-jump-vulnerabilities"
     }
@@ -1826,6 +2294,11 @@
       "closest_to_post_date": true,
       "timestamp": "20260608103155",
       "url": "https://web.archive.org/web/20260608103155/https://www.imdb.com/title/tt30826447/"
+    },
+    "https://www.wonderful-brilliant.com/": {
+      "closest_to_post_date": true,
+      "timestamp": "20250310204653",
+      "url": "https://web.archive.org/web/20250310204653/https://www.wonderful-brilliant.com/"
     }
   },
   "2026-06-13": {
@@ -1841,83 +2314,123 @@
     }
   },
   "2026-06-14": {
+    "https://blog.splibrarian.com/2021/01/25/pro-work-tip-for-2021-build-a-color-coded-work-calendar/": {
+      "closest_to_post_date": true,
+      "timestamp": "20241003035113",
+      "url": "https://web.archive.org/web/20241003035113/https://blog.splibrarian.com/2021/01/25/pro-work-tip-for-2021-build-a-color-coded-work-calendar/"
+    },
     "https://copilot.microsoft.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20260613205847",
       "url": "https://web.archive.org/web/20260613205847/https://copilot.microsoft.com/"
     },
     "https://ctl.stanford.edu/weekly-planning-time-blocking-method": {
+      "closest_to_post_date": true,
       "timestamp": "20260610004455",
       "url": "https://web.archive.org/web/20260610004455/https://ctl.stanford.edu/weekly-planning-time-blocking-method"
     },
     "https://github.com/features/copilot": {
+      "closest_to_post_date": true,
       "timestamp": "20260614012433",
       "url": "https://web.archive.org/web/20260614012433/https://github.com/features/copilot"
     },
+    "https://learn.microsoft.com/en-au/answers/questions/5890165/unable-to-select-transcribe-only-in-teams-meetings": {
+      "closest_to_post_date": true,
+      "timestamp": "20261219173112",
+      "url": "https://web.archive.org/web/20261219173112/https://learn.microsoft.com/en-au/answers/questions/5890165/unable-to-select-transcribe-only-in-teams-meetings"
+    },
     "https://learn.microsoft.com/en-us/agent-framework/agents/skills": {
+      "closest_to_post_date": true,
       "timestamp": "20260517203617",
       "url": "https://web.archive.org/web/20260517203617/https://learn.microsoft.com/en-us/agent-framework/agents/skills"
     },
     "https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-faq#can-i-create-my-own-custom-skills": {
+      "closest_to_post_date": true,
       "timestamp": "20260618000323",
       "url": "https://web.archive.org/web/20260618000323/https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-faq#can-i-create-my-own-custom-skills"
     },
     "https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-plugin-development#convert-an-existing-claude-plugin": {
+      "closest_to_post_date": true,
       "timestamp": "20260611212551",
       "url": "https://web.archive.org/web/20260611212551/https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-plugin-development#convert-an-existing-claude-plugin"
     },
     "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/": {
+      "closest_to_post_date": true,
       "timestamp": "20260702004843",
       "url": "https://web.archive.org/web/20260702004843/https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/"
     },
+    "https://m365.cloud.microsoft/chat/": {
+      "closest_to_post_date": true,
+      "timestamp": "20260728172633",
+      "url": "https://web.archive.org/web/20260728172633/https://m365.cloud.microsoft/chat"
+    },
     "https://openai.com/index/introducing-workspace-agents-in-chatgpt/": {
+      "closest_to_post_date": true,
       "timestamp": "20260610233835",
       "url": "https://web.archive.org/web/20260610233835/https://openai.com/index/introducing-workspace-agents-in-chatgpt/"
     },
     "https://robquickenden.blog/2026/06/what-is-microsoft-scout/": {
+      "closest_to_post_date": true,
       "timestamp": "20260615150310",
       "url": "https://web.archive.org/web/20260615150310/https://robquickenden.blog/2026/06/what-is-microsoft-scout/"
     },
     "https://support.claude.com/en/articles/13947068-assign-tasks-from-anywhere-in-claude-cowork": {
+      "closest_to_post_date": true,
       "timestamp": "20260615051711",
       "url": "https://web.archive.org/web/20260615051711/https://support.claude.com/en/articles/13947068-assign-tasks-from-anywhere-in-claude-cowork"
     },
     "https://support.microsoft.com/en-us/teams/copilot/facilitator-in-microsoft-teams-meetings": {
+      "closest_to_post_date": true,
       "timestamp": "20260614164519",
       "url": "https://web.archive.org/web/20260614164519/https://support.microsoft.com/en-US/teams/copilot/facilitator-in-microsoft-teams-meetings"
     },
     "https://www.anthropic.com/product/claude-cowork": {
+      "closest_to_post_date": true,
       "timestamp": "20260613030428",
       "url": "https://web.archive.org/web/20260613030428/https://www.anthropic.com/product/claude-cowork"
     },
     "https://www.britannica.com/procon/artificial-intelligence-AI-debate": {
+      "closest_to_post_date": true,
       "timestamp": "20260705193653",
       "url": "https://web.archive.org/web/20260705193653/https://www.britannica.com/procon/artificial-intelligence-AI-debate"
     },
     "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-program": {
+      "closest_to_post_date": true,
       "timestamp": "20260614010853",
       "url": "https://web.archive.org/web/20260614010853/https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-program"
     },
+    "https://www.microsoft.com/en-us/microsoft-365/blog/2019/05/06/build-2019-people-centered-experiences-microsoft-365-productivity-cloud/": {
+      "closest_to_post_date": true,
+      "timestamp": "20260419214046",
+      "url": "https://web.archive.org/web/20260419214046/https://www.microsoft.com/en-us/microsoft-365/blog/2019/05/06/build-2019-people-centered-experiences-microsoft-365-productivity-cloud/"
+    },
     "https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/09/copilot-cowork-a-new-way-of-getting-work-done/": {
+      "closest_to_post_date": true,
       "timestamp": "20260619230252",
       "url": "https://web.archive.org/web/20260619230252/https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/09/copilot-cowork-a-new-way-of-getting-work-done/"
     },
     "https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/30/copilot-cowork-now-available-in-frontier/": {
+      "closest_to_post_date": true,
       "timestamp": "20260601041259",
       "url": "https://web.archive.org/web/20260601041259/https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/30/copilot-cowork-now-available-in-frontier/"
     },
     "https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/": {
+      "closest_to_post_date": true,
       "timestamp": "20260614030102",
       "url": "https://web.archive.org/web/20260614030102/https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/"
     },
     "https://www.promptarmor.com/resources/microsoft-copilot-cowork-exfiltrates-files": {
+      "closest_to_post_date": true,
       "timestamp": "20260613060505",
       "url": "https://web.archive.org/web/20260613060505/https://www.promptarmor.com/resources/microsoft-copilot-cowork-exfiltrates-files"
     },
     "https://www.youtube.com/watch?v=0_mqsU7yh5Q": {
+      "closest_to_post_date": true,
       "timestamp": "20260605124918",
       "url": "https://web.archive.org/web/20260605124918/https://www.youtube.com/watch?v=0_mqsU7yh5Q&feature=youtu.be"
     },
     "https://www.youtube.com/watch?v=PoSWJl3xWrI": {
+      "closest_to_post_date": true,
       "timestamp": "20260606062745",
       "url": "https://web.archive.org/web/20260606062745/https://www.youtube.com/watch?v=PoSWJl3xWrI"
     }
@@ -1958,6 +2471,7 @@
   },
   "2026-07-04": {
     "https://www.claranet.com/uk/news/claranet-acquires-six-degrees/": {
+      "closest_to_post_date": true,
       "timestamp": "20260629131508",
       "url": "https://web.archive.org/web/20260629131508/https://www.claranet.com/uk/news/claranet-acquires-six-degrees/"
     },
@@ -2076,6 +2590,7 @@
   },
   "2026-08-22": {
     "https://www.goodreads.com/book/show/182733784-nuclear-war": {
+      "closest_to_post_date": true,
       "timestamp": "20260823090938",
       "url": "https://web.archive.org/web/20260823090938/https://www.goodreads.com/book/show/182733784-nuclear-war"
     },
@@ -2264,6 +2779,7 @@
   },
   "2026-10-31": {
     "https://blog.readwise.io/readwise-books/": {
+      "closest_to_post_date": true,
       "timestamp": "20261031040334",
       "url": "https://web.archive.org/web/20261031040334/https://blog.readwise.io/readwise-books/"
     },
@@ -2388,8 +2904,14 @@
   },
   "2026-12-19": {
     "https://beready.campaign.gov.uk/": {
+      "closest_to_post_date": true,
       "timestamp": "20261211081215",
       "url": "https://web.archive.org/web/20261211081215/https://beready.campaign.gov.uk/"
+    },
+    "https://glidebatterseapowerstation.co.uk/": {
+      "closest_to_post_date": true,
+      "timestamp": "20261106110030",
+      "url": "https://web.archive.org/web/20261106110030/https://glidebatterseapowerstation.co.uk/"
     },
     "https://www.goodreads.com/en/book/show/6088007-neuromancer": {
       "closest_to_post_date": true,
@@ -2407,10 +2929,12 @@
       "url": "https://web.archive.org/web/20261103112040/https://www.imdb.com/title/tt6483832/"
     },
     "https://www.nationalgallery.org.uk/": {
+      "closest_to_post_date": true,
       "timestamp": "20261217214722",
       "url": "https://web.archive.org/web/20261217214722/https://www.nationalgallery.org.uk/"
     },
     "https://www.npg.org.uk/": {
+      "closest_to_post_date": true,
       "timestamp": "20261207152009",
       "url": "https://web.archive.org/web/20261207152009/https://www.npg.org.uk/"
     }
