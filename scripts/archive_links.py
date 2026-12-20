@@ -7,6 +7,8 @@ used by the Markdown link render hook. Warnings identify links that need manual
 attention; network errors cause a nonzero exit. Confirmed matches are saved
 as they are found, so a stopped run can be resumed with the same command.
 The closest available capture to the post date is used regardless of its age.
+URLs listed in data/wayback-skip.json are skipped without an archive lookup;
+remove an entry from that file to retry it.
 Status labels are coloured on terminals unless NO_COLOR is set.
 """
 
@@ -27,9 +29,10 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data" / "wayback.json"
+SKIP_FILE = ROOT / "data" / "wayback-skip.json"
 USER_AGENT = "liamjbennett-blog-archive-maintenance/1.0"
 WAYBACK_HOST = "web.archive.org"
-STATUS_COLOURS = {"Archived": "32", "Warning": "33", "Error": "31"}
+STATUS_COLOURS = {"Archived": "32", "Skipped": "36", "Warning": "33", "Error": "31"}
 
 
 class ServiceUnavailable(RuntimeError):
@@ -239,6 +242,12 @@ def main():
         data = json.loads(DATA_FILE.read_text(encoding="utf-8")) if DATA_FILE.exists() else {}
         if not isinstance(data, dict):
             raise RuntimeError("Wayback data must be a JSON object.")
+        skipped = json.loads(SKIP_FILE.read_text(encoding="utf-8"))
+        if not isinstance(skipped, dict) or not all(
+            isinstance(url, str) and isinstance(reason, str) and reason
+            for url, reason in skipped.items()
+        ):
+            raise RuntimeError("Wayback skip data must map URLs to non-empty reasons.")
         pending = {}
         errors = 0
         for path, post_date, url, rendered_by_hook in published_links(set(args.paths)):
@@ -256,6 +265,10 @@ def main():
                 validate_timestamp(existing["timestamp"])
                 if existing.get("closest_to_post_date") is True:
                     continue
+            reason = skipped.get(urldefrag(url).url)
+            if reason:
+                print_status("Skipped", f"{path}: {url}: {reason}", file=sys.stdout, flush=True)
+                continue
             pending.setdefault(url, {}).setdefault(post_date, set()).add(path)
         for url, dates in pending.items():
             for post_date, paths, snapshot, error in process_url(url, dates):

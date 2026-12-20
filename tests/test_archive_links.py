@@ -7,6 +7,7 @@ import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
+from urllib.error import HTTPError
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -192,6 +193,69 @@ class ArchiveLinksTests(unittest.TestCase):
             self.assertEqual(archive.main(), 1)
             capture.assert_not_called()
         self.assertIn("content/posts/a.md: https://a.test: unavailable", errors.getvalue())
+
+    def test_confirmed_blocked_url_is_skipped_without_requests(self):
+        url = ("https://support.microsoft.com/en-gb/topic/"
+               "get-started-editing-with-copilot-in-office-6d043333-6eeb-49d8-a80c-681d29ab7c04")
+        output, errors = TerminalOutput(), io.StringIO()
+        with (
+            tempfile.TemporaryDirectory() as directory,
+            patch.dict(archive.os.environ, {"TERM": "xterm", "NO_COLOR": ""}),
+            patch.object(sys, "argv", ["archive_links.py"]),
+            patch.object(archive, "DATA_FILE", Path(directory) / "wayback.json"),
+            patch.object(archive, "published_links", return_value=[
+                ("post.md", date(2026, 6, 14), url, True),
+                ("other.md", date(2026, 6, 15), url + "#section", True),
+            ]),
+            patch.object(archive, "request_json") as lookup,
+            patch.object(archive, "request_capture") as capture,
+            contextlib.redirect_stdout(output),
+            contextlib.redirect_stderr(errors),
+        ):
+            self.assertEqual(archive.main(), 0)
+            self.assertEqual(archive.main(), 0)
+            lookup.assert_not_called()
+            capture.assert_not_called()
+            self.assertFalse(archive.DATA_FILE.exists())
+        self.assertEqual(output.getvalue(), (
+            f"\033[36mSkipped:\033[0m post.md: {url}: Target blocks the Internet Archive crawler\n"
+            f"\033[36mSkipped:\033[0m other.md: {url}#section: Target blocks the Internet Archive crawler\n"
+        ) * 2)
+        self.assertEqual(errors.getvalue(), "")
+
+    def test_unconfirmed_520_remains_an_error(self):
+        url = "https://example.com/page"
+        errors = io.StringIO()
+        with (
+            tempfile.TemporaryDirectory() as directory,
+            patch.object(sys, "argv", ["archive_links.py"]),
+            patch.object(archive, "DATA_FILE", Path(directory) / "wayback.json"),
+            patch.object(archive, "published_links", return_value=[
+                ("post.md", date(2026, 6, 14), url, True),
+            ]),
+            patch.object(archive, "find_snapshot", return_value=None),
+            patch.object(archive, "build_opener") as opener,
+            contextlib.redirect_stderr(errors),
+        ):
+            opener.return_value.open.side_effect = HTTPError(url, 520, "UNKNOWN", {}, None)
+            self.assertEqual(archive.main(), 1)
+            self.assertFalse(archive.DATA_FILE.exists())
+        self.assertIn("Error: post.md: https://example.com/page:", errors.getvalue())
+        self.assertIn("HTTP Error 520: UNKNOWN", errors.getvalue())
+
+    def test_invalid_skip_data_is_reported(self):
+        errors = io.StringIO()
+        with tempfile.TemporaryDirectory() as directory:
+            skip_file = Path(directory) / "skip.json"
+            skip_file.write_text('{"https://example.com/": ""}')
+            with (
+                patch.object(sys, "argv", ["archive_links.py"]),
+                patch.object(archive, "DATA_FILE", Path(directory) / "wayback.json"),
+                patch.object(archive, "SKIP_FILE", skip_file),
+                contextlib.redirect_stderr(errors),
+            ):
+                self.assertEqual(archive.main(), 1)
+        self.assertIn("Wayback skip data must map URLs to non-empty reasons", errors.getvalue())
 
     def test_main_colours_status_labels_for_terminal_output(self):
         post_date = date(2024, 1, 15)

@@ -307,6 +307,7 @@
       "url": "https://web.archive.org/web/20240503023300/https://jamesclear.com/atomic-habits"
     },
     "https://www.lastweekinai.com/": {
+      "closest_to_post_date": true,
       "timestamp": "20240428184007",
       "url": "https://web.archive.org/web/20240428184007/https://www.lastweekinai.com/"
     },
@@ -632,6 +633,13 @@
       "url": "https://web.archive.org/web/20240824043320/https://tv.apple.com/us/show/severance/umc.cmc.1srk2goyh2q2zdxcx605w8vtx"
     }
   },
+  "2024-09-07": {
+    "https://www.imdb.com/title/tt12327578/": {
+      "closest_to_post_date": true,
+      "timestamp": "20240906102509",
+      "url": "https://web.archive.org/web/20240906102509/https://www.imdb.com/title/tt12327578/"
+    }
+  },
   "2024-09-14": {
     "https://controlmonkey.io/": {
       "closest_to_post_date": true,
@@ -712,6 +720,13 @@
       "url": "https://web.archive.org/web/20241018214541/https://tv.apple.com/us/show/slow-horses/umc.cmc.2szz3fdt71tl1ulnbp8utgq5o"
     }
   },
+  "2024-10-26": {
+    "https://www.imdb.com/title/tt12327578/": {
+      "closest_to_post_date": true,
+      "timestamp": "20241027063143",
+      "url": "https://web.archive.org/web/20241027063143/https://www.imdb.com/title/tt12327578/"
+    }
+  },
   "2024-11-02": {
     "https://dnsdumpster.com/": {
       "closest_to_post_date": true,
@@ -722,6 +737,16 @@
       "closest_to_post_date": true,
       "timestamp": "20241001105801",
       "url": "https://web.archive.org/web/20241001105801/https://mastodon.social/@azureshit"
+    },
+    "https://www.imdb.com/title/tt12327578/": {
+      "closest_to_post_date": true,
+      "timestamp": "20241027063143",
+      "url": "https://web.archive.org/web/20241027063143/https://www.imdb.com/title/tt12327578/"
+    },
+    "https://www.imdb.com/title/tt21906238/": {
+      "closest_to_post_date": true,
+      "timestamp": "20241104114720",
+      "url": "https://web.archive.org/web/20241104114720/https://www.imdb.com/title/tt21906238/"
     }
   },
   "2024-11-16": {
@@ -812,6 +837,16 @@
     }
   },
   "2025-01-04": {
+    "https://www.imdb.com/title/tt10986410/": {
+      "closest_to_post_date": true,
+      "timestamp": "20250111133822",
+      "url": "https://web.archive.org/web/20250111133822/https://www.imdb.com/title/tt10986410/"
+    },
+    "https://www.imdb.com/title/tt27995113/": {
+      "closest_to_post_date": true,
+      "timestamp": "20241216232004",
+      "url": "https://web.archive.org/web/20241216232004/https://www.imdb.com/title/tt27995113/"
+    },
     "https://www.netflix.com/gb/title/81682935": {
       "closest_to_post_date": true,
       "timestamp": "20241229120544",
@@ -1332,6 +1367,11 @@
       "closest_to_post_date": true,
       "timestamp": "20250522153507",
       "url": "https://web.archive.org/web/20250522153507/https://www.imdb.com/title/tt1416765"
+    },
+    "https://imdb.com/title/tt21441010/": {
+      "closest_to_post_date": true,
+      "timestamp": "20250810044010",
+      "url": "https://web.archive.org/web/20250810044010/https://www.imdb.com/title/tt21441010/"
     }
   },
   "2025-08-15": {
@@ -1935,6 +1975,11 @@
       "timestamp": "20260327040735",
       "url": "https://web.archive.org/web/20260327040735/https://martinfowler.com/bliki/ArchitectureDecisionRecord.html"
     },
+    "https://media.repository.chds.hsph.harvard.edu/static/filer_public/ca/62/ca625803-3d73-4855-b3e1-765870ce3772/2023_jwaxman_monograph_cogtheory_multimed.pdf": {
+      "closest_to_post_date": true,
+      "timestamp": "20260522134909",
+      "url": "https://web.archive.org/web/20260522134909/https://media.repository.chds.hsph.harvard.edu/static/filer_public/ca/62/ca625803-3d73-4855-b3e1-765870ce3772/2023_jwaxman_monograph_cogtheory_multimed.pdf"
+    },
     "https://mermaid.js.org/": {
       "closest_to_post_date": true,
       "timestamp": "20260330212337",
@@ -1954,6 +1999,11 @@
       "closest_to_post_date": true,
       "timestamp": "20260401015121",
       "url": "https://web.archive.org/web/20260401015121/https://www.drawio.com/"
+    },
+    "https://www.praxisframework.org/files/royce1970.pdf": {
+      "closest_to_post_date": true,
+      "timestamp": "20260311043942",
+      "url": "https://web.archive.org/web/20260311043942/https://www.praxisframework.org/files/royce1970.pdf"
     }
   },
   "2026-04-04": {
@@ -2763,6 +2813,7 @@
   },
   "2026-10-24": {
     "https://learn.microsoft.com/en-us/microsoft-365/managed-apps/?view=o365-worldwide": {
+      "closest_to_post_date": true,
       "timestamp": "20261028135614",
       "url": "https://web.archive.org/web/20261028135614/https://learn.microsoft.com/en-us/microsoft-365/managed-apps/?view=o365-worldwide"
     },
