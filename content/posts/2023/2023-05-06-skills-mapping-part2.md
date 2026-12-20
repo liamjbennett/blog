@@ -34,7 +34,7 @@ Why was this interesting when viewed through the lens of a wardley map? Well, be
 ## Finding you passion and building your moat
 
 The last area of mapping that I found interesting in the context of skills development, is that of gameplay, in particular the idea of "tower and moat".
-[Gameplay](https://wardleypedia.org/mediawiki/index.php/Gameplay_Patterns) are actions that you can take to influence the market or ecosystem. Think of them as the strategic moves on your career chess board. The basic idea of the Tower, is that you take a capability (in this case a skill) and pull in adjacent capabilities and build on top of those combined things too add more value. The Moat is the high-order/more visibility capabilities that build an ecosystem that if difficult or impossible to leave and/or compete with.
+[Gameplay](https://web.archive.org/web/20231023172946/https://wardleypedia.org/mediawiki/index.php/Gameplay_Patterns) are actions that you can take to influence the market or ecosystem. Think of them as the strategic moves on your career chess board. The basic idea of the Tower, is that you take a capability (in this case a skill) and pull in adjacent capabilities and build on top of those combined things too add more value. The Moat is the high-order/more visibility capabilities that build an ecosystem that if difficult or impossible to leave and/or compete with.
 
 AWS is the typical example of a tower and moat gameplay, whereby their commodity service of EC2 virtual machines is the foundation element upon which all their other services are built and once you're inside the ecosystem and start to use the other high-value/more-visible services it becomes increasingly difficult to leave. 
 

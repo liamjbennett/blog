@@ -71,7 +71,7 @@ There two common themes of branding - “safe and stable” (*giving customers w
 
 The slightly darker side of branding is that a good brand and shiny modern marketing can often be enough to cover the patchwork of complexity and corporate issues that hide inside any large organisations. When MSPs and GSIs are made up of a patchwork of acquired companies across different countries - strong, well understood mission and consistent brand marketing can make it all seem a lot better than it is and can make you stand out vs the competition.
 
-Branding is also very much “pay to play” where [Garnet Magic Quadrants](https://www.claranet.com/uk/claranet-secures-position-gartner-magic-quadrant) matter and which events you go to matter. 
+Branding is also very much “pay to play” where [Garnet Magic Quadrants](https://web.archive.org/web/20240525022150/https://www.claranet.com/uk/claranet-secures-position-gartner-magic-quadrant) matter and which events you go to matter. 
 
 Brand is a long-term investment but the upsides are often the ability to price services higher as the value of your brand means more than the competition.
 

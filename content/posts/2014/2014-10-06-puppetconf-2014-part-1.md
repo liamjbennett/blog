@@ -42,18 +42,18 @@ Here is a quick overview of the lightening talks from the module track:
 
 
 #### Puppet Analytics (Spencer Krum [@nibalizer](https://twitter.com/nibalizer))
-Spencer gave a quick demonstration of his latest project [puppet-analytics](http://puppet-analytics.org/). This problem that this tool was aiming to
+Spencer gave a quick demonstration of his latest project [puppet-analytics](https://web.archive.org/web/20151009105843/http://puppet-analytics.org/). This problem that this tool was aiming to
 solve was that at the present time the are no good analytics for the forge modules. The number of downloads listed for each module is very inaccurate
 and can be easily inflated by (for example) an automated CI process. The point of this web app and it’s corresponding client
 [puppet-analytics-client](https://github.com/nibalizer/puppet-analytics-client) was to be built into an existing tool chain and for end users to report
 which modules and versions they were using. It also has the added benefit that we could also get stats for teams using private forges.
 
 Ryan also commented that PuppetLabs has some metrics it uses for it’s own modules that can be found here:
-[http://forge-module-metrics.herokuapp.com/](http://forge-module-metrics.herokuapp.com/)
+* http://forge-module-metrics.herokuapp.com/
 
 
 #### Puppet Community (Daniele Sluijters [@daenney](https://twitter.com/daenney))
-Discussion of the shared namespace for community modules: [puppet-community](http://puppet-community.github.io/). This talk was about a community project
+Discussion of the shared namespace for community modules: http://puppet-community.github.io/. This talk was about a community project
 to keep modules in a shared namespace so that everyone can work on them independent of company ownership. There are limitations right now with
 regards to the forge e.g. no shared accounts and no easy migration path to move modules between namespaces but working with Ryan on that.
 
@@ -63,8 +63,8 @@ This is how the boxen project works and it seems to work pretty well.
 #### Beaker Testing Windows Environments (Liam Bennett [@liamjbennett](https://twitter.com/liamjbennett)) - me!!
 My talk on hacking beaker to work better for testing windows environments.
 
-Demos and PRs. Discussed more in some of our earlier posts: [Testing Puppet with Beaker pt.2 - The Windows story](/blog/2014/09/01/testing-puppet-with-beaker-pt-dot-2-the-windows-story/)
-and [Testing Puppet with Beaker pt.3 - Testing Roles](/blog/2014/09/01/testing-puppet-with-beaker-pt-dot-3-testing-roles/)
+Demos and PRs. Discussed more in some of our earlier posts: [Testing Puppet with Beaker pt.2 - The Windows story](/posts/2014/2014-09-01-testing-puppet-with-beaker-pt-dot-2-the-windows-story/)
+and [Testing Puppet with Beaker pt.3 - Testing Roles](/posts/2014/2014-09-02-testing-puppet-with-beaker-pt-dot-3-testing-roles/)
 
 
 #### Module Anti-Patterns (Peter Souter [@petems](https://twitter.com/petems)) - [Slides](http://www.slideshare.net/petems/puppet-module-anti-patterns)
@@ -82,7 +82,7 @@ adding support for puppet 3.7 into our test matrix of our travis.yml file. 1 lin
 
 
 #### Strict Variables (Tomas Doran [@bobtfish](https://twitter.com/bobtfish))
-Tomas has one very good point to make here: enable [strict_variables](https://docs.puppetlabs.com/references/latest/configuration.html#strictvariables). Many
+Tomas has one very good point to make here: enable [strict_variables](https://web.archive.org/web/20150103111304/https://docs.puppetlabs.com/references/latest/configuration.html#strictvariables). Many
 languages have a strict option and Puppet’s makes sure to check for those unknown variable references. The latest version of the
 [puppetlabs_spec_helper](https://github.com/puppetlabs/puppetlabs_spec_helper) supports adding this setting with an environment variable so that you can now
 add this into your testing matrix.

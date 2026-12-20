@@ -35,7 +35,7 @@ The most extreme example of this I've been able to come up with has been: organi
 
 ## What's different to Anthropic Cowork
 
-Despite being based on the customer product by Anthropic ([Claude Cowork](https://www.anthropic.com/product/claude-cowork)), there are some key differences.
+Despite being based on the customer product by Anthropic ([Claude Cowork](https://claude.com/product/cowork)), there are some key differences.
 
 * Claude Cowork is a consumer product and therefore has hundreds of MCP connectors for virtually any service your using. This is only of note if you're a company that uses some of these services such the Google Suite, Slack or JIRA. I suspect that Copilot Cowork will expand it's reach of out-the-box MCP servers but it'll likely be take a little while longer. 
 

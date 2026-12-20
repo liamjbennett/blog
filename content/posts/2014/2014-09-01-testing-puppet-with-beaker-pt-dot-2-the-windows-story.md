@@ -19,7 +19,7 @@ This was originally posted at: http://tech.opentable.co.uk/blog/2014/09/01/testi
 
 ---
 
-In [part one](/blog/2014/04/04/testing-puppet-with-beaker/) we discussed our first steps into the world of acceptance testing our Puppet manifests.
+In [part one](/posts/2014/2014-04-04-testing-puppet-with-beaker/) we discussed our first steps into the world of acceptance testing our Puppet manifests.
 By using Beaker we able to test managing local users on our Linux boxes. This was a positive experience for us. It allowed us to get to grips with the basics of configuring
 Beaker to run tests and configuring our node sets to run those tests against. In this post, we will be discussing how we went about getting Beaker working with Windows.
 
@@ -37,20 +37,20 @@ or from the outside in via SSH. What we needed to know was did it support Window
 
 ### Packer
 Step two was to build some Windows Vagrant boxes to test against. The documentation on the [wiki](http://github.com/puppetlabs/beaker/wiki) was (at the time) a bit slim when it came
-to building test boxes but we knew we needed Cygwin so we went ahead and created the boxes that we needed. All our boxes are created with Packer [and are open sourced on GitHub](http://github.com/opentable/packer-images). They have also been [published to Vagrant Cloud](http://vagrantcloud.com/opentable)
+to building test boxes but we knew we needed Cygwin so we went ahead and created the boxes that we needed. All our boxes are created with Packer [and are open sourced on GitHub](https://web.archive.org/web/20180611004938/http://github.com/opentable/packer-images). They have also been [published to Vagrant Cloud](https://web.archive.org/web/20181003110824/https://app.vagrantup.com/opentable)
 so you can download pre-built images and get up and running quickly (version 1.x images contain the Cygwin installation).
 
 ### Beaker
 So far, so good. We hit a couple of issues in our initial test runs with Beaker: missing module_path, installation using the msi and 32-bit Windows support - but these were very
 small issues and we were happy to be able to contribute back some changes ([234](https://github.com/puppetlabs/beaker/pull/234),
 [235](https://github.com/puppetlabs/beaker/pull/235), [236](https://github.com/puppetlabs/beaker/pull/236)). We were very happy and managed to get out first module tested,
-the [cross-platform module puppet-puppetversion](http://github.com/opentable/puppet-puppetversion/) for doing Puppet upgrades.
+the [cross-platform module puppet-puppetversion](https://web.archive.org/web/20180611025737/http://github.com/opentable/puppet-puppetversion/) for doing Puppet upgrades.
 
 ## The First Example
 Let's take a more detailed look at those puppetversion tests, how we configured Beaker to run and how it changed for the Windows support. I am going to assume at this point that
-you already have some familiarity with Beaker; if not and this is your first steps into the testing tool then I would suggest going back and read [part one](/blog/2014/04/04/testing-puppet-with-beaker/) of this series which contains a little bit of background to this and some useful resources for getting started.
+you already have some familiarity with Beaker; if not and this is your first steps into the testing tool then I would suggest going back and read [part one](/posts/2014/2014-04-04-testing-puppet-with-beaker/) of this series which contains a little bit of background to this and some useful resources for getting started.
 
-The first thing that we needed to change for Windows was our [spec_accepentance.rb file](https://raw.githubusercontent.com/opentable/puppet-puppetversion/master/spec/spec_helper_acceptance.rb).
+The first thing that we needed to change for Windows was our [spec_accepentance.rb file](https://web.archive.org/web/20200813000812/https://raw.githubusercontent.com/opentable/puppet-puppetversion/master/spec/spec_helper_acceptance.rb).
 
 Step one was to include the appropriate Serverspec helpers. What this does is let Serverspec know that we are executing on Windows so that underlying resources work correctly. We are also telling
 server spec here to communicate using WinRM.
@@ -197,7 +197,7 @@ The test we have implemented in this module looks like this:
 This module was a little more tricky. Why? Installing Windows features requires elevated permissions. What this meant is that when Beaker attempted to SSH into our Windows box and our Puppet module ran its underlying PowerShell we were faced with a harsh and non-descriptive **"Access is denied error"**.
 
 ## SSH
-Not all SSH daemons are created equal. To understand the "Access is denied error" we were seeing and why it happens you need to understand a little bit about how sshd on Cygwin works. You can read all about the details from the Cygwin forum archives ([[1]](http://cygwin.com/ml/cygwin/2004-09/msg00087.html), [[2]](http://cygwin.com/ml/cygwin/2006-06/msg00862.html), [[3]](http://thread.gmane.org/gmane.os.cygwin/128472), [[4]](https://cygwin.com/cygwin-ug-net/ntsec.html#ntsec-nopasswd1)) but TLDR; is that you need to use a username and password rather than private key authentication in order to get reasonable admin permissions. Having said all that, and having read all the documentation about the issue above we were still facing the same problem so we had to look at alternative options.
+Not all SSH daemons are created equal. To understand the "Access is denied error" we were seeing and why it happens you need to understand a little bit about how sshd on Cygwin works. You can read all about the details from the Cygwin forum archives ([[1]](http://cygwin.com/ml/cygwin/2004-09/msg00087.html), [[2]](http://cygwin.com/ml/cygwin/2006-06/msg00862.html), [[3]](https://web.archive.org/web/20171026224753/http://thread.gmane.org/gmane.os.cygwin/128472), [[4]](https://cygwin.com/cygwin-ug-net/ntsec.html#ntsec-nopasswd1)) but TLDR; is that you need to use a username and password rather than private key authentication in order to get reasonable admin permissions. Having said all that, and having read all the documentation about the issue above we were still facing the same problem so we had to look at alternative options.
 
 There are several paths you can go down and I want to tell you about them here to save you a similar yak shave:
 
@@ -211,7 +211,7 @@ A thinner alternative than having to install the full Cygwin stack using OpenSSH
 Could we do away with SSH altogether? It eliminates the problem we were facing and also means we don’t have to install anything on our Windows boxes - it’s all built in already. This would be an ideal solution but does all our tooling support it? I’ll discuss this in a little bit more detail later.
 
 ### Not use Beaker at all
-The nuclear option. If we couldn’t get anything to work we could not use Beaker at all, we could try and use Test Kitchen (with [test-kitchen-puppet](https://github.com/neillturner/kitchen-puppet)) or some hand-rolled solution. Not the best idea, for us or the community but we though we might have to go down this path at one point. We even added [Windows support to test-kitchen-puppet](https://github.com/liamjbennett/kitchen-puppet/tree/Windows_support) as part our diversion in this direction.
+The nuclear option. If we couldn’t get anything to work we could not use Beaker at all, we could try and use Test Kitchen (with [test-kitchen-puppet](https://github.com/neillturner/kitchen-puppet)) or some hand-rolled solution. Not the best idea, for us or the community but we though we might have to go down this path at one point. We even added [Windows support to test-kitchen-puppet](https://github.com/liamjbennett/kitchen-puppet/tree/windows_support) as part our diversion in this direction.
 
 ## What worked in the end:
 So we went down all these avenues and decided that the best option for us was to use Bitvise. It fixed the problem we were facing but it meant that we had some work ahead of us:

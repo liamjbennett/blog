@@ -18,7 +18,7 @@ This was originally published at: http://tech.opentable.co.uk/blog/2014/10/06/pu
 ---
 ## Day 2
 
-This is our summary of PuppetConf 2014. In our [previous post](/blog/2014/10/06/puppetconf-2014-part-2/) we gave an overview of the first day of the conference. This post will provide an
+This is our summary of PuppetConf 2014. In our [previous post](/posts/2014/2014-10-06-puppetconf-2014-part-2/) we gave an overview of the first day of the conference. This post will provide an
 overview of the final day.
 
 There were even more inspiring keynotes and lots more talks which have given us plenty of ideas to go home and think about.
@@ -156,7 +156,7 @@ improves this as option for most people.
 
 This was a basic introduction to Puppet on windows. It covers what is possible and the many edge cases that you might run into. It was also the time to
 re-announce the recent support for 64-bit puppet on windows. Thanks to Josh we also got a shout-out for the work we have done with our
-[forge modules](forge.puppetlabs.com/opentable)
+[forge modules](https://forge.puppetlabs.com/modules/opentable)
 
 * Basic intro
 * powershell, registry_key
@@ -220,7 +220,7 @@ achieving that.
 * Intro to Using MCollective - Devon Peters, Jive Software - [Slides](http://www.slideshare.net/PuppetLabs/intro-to-using-mcollective-puppetconf-2014)
 * How Puppet Enables the Use of Lightweight Virtualised Containers - Jeff McCune, Puppet Labs - [Slides](http://www.slideshare.net/PuppetLabs/how-puppet-enables-the-use-of-lightweight-virtualized-containers-jeff-mc-cune-puppet-labs)
 * Server Locality Using Razor and LLDP - Jonas Rosland, EMC - [Slides](http://www.slideshare.net/PuppetLabs/server-locality-withrazorandlldp)
-* Node Classifier Fundamentals - Dan Lidral-Porter, Puppet Labs - [Slides](http://www.slideshare.net/PuppetLabs/node-classifier-fundamentals-dan-lidralporter-puppet-lab)
+* Node Classifier Fundamentals - Dan Lidral-Porter, Puppet Labs - [Video](https://www.youtube.com/watch?v=4F1pH3cTja8)
 * What's Next for Puppet Enterprise - Lindsey Smith, Puppet Labs & Susannah Axelrod, Puppet Labs - [Slides](http://www.slideshare.net/PuppetLabs/whats-next-for-puppet-enterprise-and-beyond)
 * The DevOps Field Guide to Cognitive Biases (2nd Edition) - Lindsay Holmwood, Bulletproof Networks
 * Delegated Configuration with Multiple Hiera Databases - Robert Terhaar, Atlantic Dynamic - [Slides](http://www.slideshare.net/PuppetLabs/rob-terhaar-puppetconf2014)
@@ -249,18 +249,18 @@ achieving that.
 
 ### Other Interesting Links
 
-* [http://blog.superk.org/2014/09/puppet-conf-2014-review.html](http://blog.superk.org/2014/09/puppet-conf-2014-review.html)
+* [http://blog.superk.org/2014/09/puppet-conf-2014-review.html](https://web.archive.org/web/20150820085850/http://blog.superk.org:80/2014/09/puppetconf-2014-review.html)
 * [http://www.olindata.com/blog/2014/09/first-impressions-new-cfacter](http://www.olindata.com/blog/2014/09/first-impressions-new-cfacter)
 * [http://cwebber.net/blog/2014/09/26/i-am-not-a-coder/](http://cwebber.net/blog/2014/09/26/i-am-not-a-coder/)
 * [http://www.slideshare.net/PuppetLabs/tag/puppetconf-2014](http://www.slideshare.net/PuppetLabs/tag/puppetconf-2014)
-* [http://puppetlabs.com/blog/puppetconf-2014-day-1-tips-treats-and-tweets](http://puppetlabs.com/blog/puppetconf-2014-day-1-tips-treats-and-tweets)
-* [http://puppetlabs.com/blog/puppetconf-2014-day-2-luke-q-and-a-devops-containers-and-more](http://puppetlabs.com/blog/puppetconf-2014-day-2-luke-q-and-a-devops-containers-and-more)
-* [http://puppetlabs.com/blog/puppetconf-2014-day-1-tips-treats-and-tweets](http://puppetlabs.com/blog/puppetconf-2014-day-1-tips-treats-and-tweets)
-* [http://puppetlabs.com/blog/puppet-conf-2014-wrap-up](http://puppetlabs.com/blog/puppet-conf-2014-wrap-up)
+* [http://puppetlabs.com/blog/puppetconf-2014-day-1-tips-treats-and-tweets](https://web.archive.org/web/20141016021303/http://puppetlabs.com/blog/puppetconf-2014-day-1-tips-treats-and-tweets)
+* [http://puppetlabs.com/blog/puppetconf-2014-day-2-luke-q-and-a-devops-containers-and-more](https://web.archive.org/web/20141014062529/http://puppetlabs.com/blog/puppetconf-2014-day-2-luke-q-and-a-devops-containers-and-more)
+* [http://puppetlabs.com/blog/puppetconf-2014-day-1-tips-treats-and-tweets](https://web.archive.org/web/20141016021303/http://puppetlabs.com/blog/puppetconf-2014-day-1-tips-treats-and-tweets)
+* [http://puppetlabs.com/blog/puppet-conf-2014-wrap-up](https://web.archive.org/web/20141230042837/http://puppetlabs.com/blog/puppet-conf-2014-wrap-up)
 * [https://forge.puppetlabs.com/approved/criteria](https://forge.puppetlabs.com/approved/criteria)
-* [http://puppetlabs.com/blog/puppet-server-bringing-soa-to-a-puppet-master-near-you](http://puppetlabs.com/blog/puppet-server-bringing-soa-to-a-puppet-master-near-you)
+* [http://puppetlabs.com/blog/puppet-server-bringing-soa-to-a-puppet-master-near-you](https://web.archive.org/web/20141002025708/http://puppetlabs.com/blog/puppet-server-bringing-soa-to-a-puppet-master-near-you)
 * [https://github.com/puppetlabs/puppetlabs-strings/](https://github.com/puppetlabs/puppetlabs-strings/)
-* [http://bitergia.dev.puppetlabs.com/browser/](http://bitergia.dev.puppetlabs.com/browser/)
+* [http://bitergia.dev.puppetlabs.com/browser/](https://web.archive.org/web/20141017043353/http://bitergia.dev.puppetlabs.com/browser/)
 * [https://www.flickr.com/photos/pleia2/sets/72157648049231891/](https://www.flickr.com/photos/pleia2/sets/72157648049231891)
 * [http://theshipshow.com/2014/10/the-pulse-of-puppetconf-2014/](http://theshipshow.com/2014/10/the-pulse-of-puppetconf-2014/)
 * [http://www.theregister.co.uk/2014/09/23/puppetconf_2014_keynote/](http://www.theregister.co.uk/2014/09/23/puppetconf_2014_keynote/)

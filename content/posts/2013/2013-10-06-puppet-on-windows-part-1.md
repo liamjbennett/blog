@@ -16,10 +16,10 @@ I have recently spent some time working with puppet, in particular working on wr
 ###Finding useful information
 When I got starting writing my first module the thing that I realised was that at the time there was very little information out there of people using puppet on Windows. Thankfully in the past few months this has changed and I wanted to point you in the direction of some very useful resources:
 
-* <a href="http://puppetlabs.com/blog/part-top-questions-on-puppet-and-windows">http://puppetlabs.com/blog/part-top-questions-on-puppet-and-windows</a>
-* <a href="http://www.slideshare.net/PuppetLabs/puppet-and-windowspuppetconf2013">http://www.slideshare.net/PuppetLabs/puppet-and-windowspuppetconf2013</a>
-* <a href="http://www.slideshare.net/PuppetLabs/chocolatey-puppet-conf2013">http://www.slideshare.net/PuppetLabs/chocolatey-puppet-conf2013</a>
-* <a href="http://vimeo.com/68226718">Paul Stack: Windows - Having its ass kicked by Puppet and PowerShell since 2012</a>
+* [http://puppetlabs.com/blog/part-top-questions-on-puppet-and-windows](https://web.archive.org/web/20130622110537/http://puppetlabs.com/blog/part-top-questions-on-puppet-and-windows)
+* [http://www.slideshare.net/PuppetLabs/puppet-and-windowspuppetconf2013"](http://www.slideshare.net/PuppetLabs/puppet-and-windowspuppetconf2013)
+* [http://www.slideshare.net/PuppetLabs/chocolatey-puppet-conf2013"](http://www.slideshare.net/PuppetLabs/chocolatey-puppet-conf2013)
+* [Paul Stack: Windows - Having its ass kicked by Puppet and PowerShell since 2012](http://vimeo.com/68226718)
 
 ###Your 3 new friends: Powershell, MSDN and the Registry
 This really depends what background your coming from. If your a developer or operations engineer from a Windows background and your just starting to use puppet, well then you probably know this already. If however your a coming from a Linux background and your looking to expand your puppet infrastructure to cover you Windows environments (and this was me) then you've got some learning to do.

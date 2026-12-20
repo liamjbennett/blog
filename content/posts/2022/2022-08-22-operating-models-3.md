@@ -51,7 +51,7 @@ When framed in the context of a specific application and discussed in collaborat
 
 Outsourcing can often be a difficult conversation with teams because it’s typically not delivered and executed in the manner I have described here. Often when people hear the term outsourcing - they think about £MM contracts, long procurement cycles, poor service experiences and … redundancies. The challenge with this in large organisations is that it’s typically executed as a cost-saving exercise by a management team not for strategic reasons based on a well discussed collective knowledge of the application landscape and lifecycle. 
 
-As mentioned previously, by focusing on the future in the conversation and moving folks on towards that future state in their day-to-day jobs you also set yourself up to avoid the ugliness of [TUPE]([https://www.hrreview.co.uk/hr-news/strategy-news/naomi-sansom-employment-law-outsourcing-tupe-not-tupe/56417](https://www.hrreview.co.uk/hr-news/strategy-news/naomi-sansom-employment-law-outsourcing-tupe-not-tupe/56417)) where employees can be transferred to the outsourced provider. This is common in some of these large GSI contracts.
+As mentioned previously, by focusing on the future in the conversation and moving folks on towards that future state in their day-to-day jobs you also set yourself up to avoid the ugliness of [TUPE][https://www.hrreview.co.uk/hr-news/strategy-news/naomi-sansom-employment-law-outsourcing-tupe-not-tupe/56417] where employees can be transferred to the outsourced provider. This is common in some of these large GSI contracts.
 
 Outsourcing like this does have its place however - these organisations (and at the time of writing I work for Claranet a large MSP in this space) a very adept at manage some of these legacy (typically EOL) applications. They can take a running service and it’s associated risk and package that up into a service and outcome for your business. This gives your team the time and freedom to work on the phase-2 process of killing off that application. 
 
@@ -61,10 +61,10 @@ The second most difficult challenge in moving to a model that includes outsourci
 
 ## Introducing change in small steps
 
-There are a lot of [general change management]([https://open.lib.umn.edu/organizationalbehavior/chapter/14-3-organizational-change/](https://open.lib.umn.edu/organizationalbehavior/chapter/14-3-organizational-change/)) tips that I would quickly summarise here in the context of switching IT operating models:
+There are a lot of [general change management](https://open.lib.umn.edu/organizationalbehavior/chapter/14-3-organizational-change/) tips that I would quickly summarise here in the context of switching IT operating models:
 
 - Single team and application at the time - Create small wins and time to adapt, learn and make mistakes.
 - Communicate early and often - Show the first map, discuss it, change it and build trust.
 - Explain the different models - Don’t assume that everyone understands everything about Agile, DevOps, SixSigma and Outsourcing. Don’t assume that everyone understands all the tools. Share the knowledge, share the context and work together.
 - Hubris of outsourcing - don’t outsource too much, too early. Learn who your vendors are, how they operate, build relationships and change if it’s not working.
-- Lead with purpose and value - [we all want meaningful work]([https://sloanreview.mit.edu/article/the-importance-of-meaningful-work/](https://sloanreview.mit.edu/article/the-importance-of-meaningful-work/)), so make sure changes to the application landscape and your operating models are done so from the perspective of what it means to the day-to-day lives of the people in those teams.
+- Lead with purpose and value - [we all want meaningful work](https://sloanreview.mit.edu/article/the-importance-of-meaningful-work/), so make sure changes to the application landscape and your operating models are done so from the perspective of what it means to the day-to-day lives of the people in those teams.

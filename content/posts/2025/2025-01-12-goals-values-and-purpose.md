@@ -23,4 +23,4 @@ So let's start at the beginning:
 * [Purpose](/me/purpose)
 * [Goals](/me/goals)
 
-Unlike some of the posts on this site, the pages linked above will be updated regularly (so more like a [digital garden](https://maggieappleton.com/garden-history/)) as I learn and grow both with age, experience and further coaching. I hope you find the content here useful and it helps you write some of the content like this of your own.
+Unlike some of the posts on this site, the pages linked above will be updated regularly (so more like a [digital garden](https://maggieappleton.com/garden-history)) as I learn and grow both with age, experience and further coaching. I hope you find the content here useful and it helps you write some of the content like this of your own.

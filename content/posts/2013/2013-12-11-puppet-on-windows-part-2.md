@@ -11,7 +11,7 @@ aliases:
   - /posts/2013-12-11-puppet-on-windows-part-2
 ---
 
-In <a href="/blog/2013/10/06/puppet-on-windows-part-1">part 1</a> of this series of posts I discussed some of the challenges when writing modules for puppet on windows: documentation, packaging, ISOs and reboots. In part 2 I will discuss how I learnt about this, about the modules that I have written, the learning outcomes and about contributing to the forge.
+In <a href="https://web.archive.org/web/20141012030636/https://www.liamjbennett.me/blog/2013/10/06/puppet-on-windows-part-1">part 1</a> of this series of posts I discussed some of the challenges when writing modules for puppet on windows: documentation, packaging, ISOs and reboots. In part 2 I will discuss how I learnt about this, about the modules that I have written, the learning outcomes and about contributing to the forge.
 
 There are many ways that you can contribute and extend puppet: classes, definitions, facts, types and providers. Of the modules that I have written I wanted to specifically look at the following:
 

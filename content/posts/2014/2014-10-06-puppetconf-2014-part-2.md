@@ -18,7 +18,7 @@ This was originally published at: http://tech.opentable.co.uk/blog/2014/10/06/pu
 ---
 
 ## Day 1
-This is our summary of PuppetConf 2014. In our [previous post](/blog/2014/10/06/puppetconf-2014-part-1/) we gave an overview of the contributor summit. This post will provide an overview
+This is our summary of PuppetConf 2014. In our [previous post](/posts/2014/2014-10-06-puppetconf-2014-part-1/) we gave an overview of the contributor summit. This post will provide an overview
 of the first day of PuppetConf.
 
 As you might expect there were great keynotes with plenty of announcements and too many talks for us to attend. We have provided an outline for all the talks
@@ -48,11 +48,11 @@ you can now plug Puppet into graphite.
 
 There have been plenty of follow-ups on this that you might be interested in reading:
 
- * [http://www.infoworld.com/article/2687553/devops/puppet-server-drops-ruby-for-clojure.html](http://www.infoworld.com/article/2687553/devops/puppet-server-drops-ruby-for-clojure.html)
- * [http://puppetlabs.com/blog/puppet-server-bringing-soa-to-a-puppet-master-near-you](http://puppetlabs.com/blog/puppet-server-bringing-soa-to-a-puppet-master-near-you)
- * [http://puppetlabs.com/blog/new-era-application-services-puppet-labs](http://puppetlabs.com/blog/new-era-application-services-puppet-labs)
+ * [http://www.infoworld.com/article/2687553/devops/puppet-server-drops-ruby-for-clojure.html](https://web.archive.org/web/20141004181231/http://www.infoworld.com/article/2687553/devops/puppet-server-drops-ruby-for-clojure.html)
+ * [http://puppetlabs.com/blog/puppet-server-bringing-soa-to-a-puppet-master-near-you](https://web.archive.org/web/20141002025708/http://puppetlabs.com/blog/puppet-server-bringing-soa-to-a-puppet-master-near-you)
+ * [http://puppetlabs.com/blog/new-era-application-services-puppet-labs](https://web.archive.org/web/20141025070103/http://puppetlabs.com/blog/new-era-application-services-puppet-labs)
  * [https://github.com/puppetlabs/puppet-server](https://github.com/puppetlabs/puppet-server)
- * [http://www.informationweek.com/cloud/software-as-a-service/puppet-servers-big-revamp/d/d-id/1315934](http://www.informationweek.com/cloud/software-as-a-service/puppet-servers-big-revamp/d/d-id/1315934)
+ * [http://www.informationweek.com/cloud/software-as-a-service/puppet-servers-big-revamp/d/d-id/1315934](https://www.informationweek.com/it-infrastructure/cloud-computing)
 
 Puppet Apps was the next big announcement. Puppet Apps is actually a fantastic piece of marketing around the idea that they are refactoring to a more micro-services
 style approach - splitting up the monolith that is currently the Puppet master into smaller applications that have their own release cadence and can be scaled
@@ -62,7 +62,7 @@ The first announcement from the "Apps" initiative is Puppet Node Manager the new
 to Puppet Enterprise. Given that Puppet has allowed external node classifiers to be written for a long time now (and there are many open source ones out there)
 it is good to see PuppetLabs stepping up and trying to own this more and improve the experience.
 
-[http://puppetlabs.com/about/press-releases/puppet-labs-kicks-puppetconf-announcements-major-updates-industrys-most-popular](http://puppetlabs.com/about/press-releases/puppet-labs-kicks-puppetconf-announcements-major-updates-industrys-most-popular)
+[http://puppetlabs.com/about/press-releases/puppet-labs-kicks-puppetconf-announcements-major-updates-industrys-most-popular](https://web.archive.org/web/20140929160455/http://puppetlabs.com/about/press-releases/puppet-labs-kicks-puppetconf-announcements-major-updates-industrys-most-popular)
 
 Another huge announcement (of which we got a preview at the contributors summit) was Puppet Approved Modules. Luke and the rest of PuppetLabs have the huge
 idea that 80% of what you're going to want to configure on your systems should be possible with what is available on the forge. Some of the bigger pieces have
@@ -85,7 +85,7 @@ Finalists:
 
 Winner
 
- * Erik Dalén ([@erik_dalen]((https://twitter.com/erik_dalen))
+ * Erik Dalén ([@erik_dalen](https://twitter.com/erik_dalen))
 
 The last part of the keynote was talking about some of the wider thoughts as we look to the next ten years of Puppet and what comes next. There is going to be
 more focus on the ubiquity of Puppet, on devices more network device partners and solving problems like orchestration. The next ten years is going to be about
@@ -156,7 +156,7 @@ Interesting tool, has some cross-over with the Beaker testing tool. PDK is more 
 #### Beaker: Automated, Cloud-Based Acceptance Testing - Alice Nodelman ([@alicenode](https://twitter.com/alicenode)), Puppet Labs - [Slides](http://www.slideshare.net/PuppetLabs/beaker-automated-cloudbased-acceptance-testing-puppetconf-2014)
 
 Having contributed to this tool, I was a little bias in attending this talk. Still plenty of interesting new things that came up though.
-If you haven’t heard of beaker yet you will also be interested in our [previous blog post](/blog/2014/04/04/testing-puppet-with-beaker/).
+If you haven’t heard of beaker yet you will also be interested in our [previous blog post](/posts/2014/2014-04-04-testing-puppet-with-beaker/).
 
  * basic introduction to what beaker is and how to use it.
  * rspec vs test dsl - both are still supported methods of writing tests.

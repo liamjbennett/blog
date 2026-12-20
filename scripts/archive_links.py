@@ -39,10 +39,10 @@ class ServiceUnavailable(RuntimeError):
     pass
 
 
-def print_status(status, message, *, file, flush=False):
+def print_status(status, message, *, file, flush=False, colours=STATUS_COLOURS):
     label = f"{status}:"
     if file.isatty() and not os.environ.get("NO_COLOR") and os.environ.get("TERM") != "dumb":
-        label = f"\033[{STATUS_COLOURS[status]}m{label}\033[0m"
+        label = f"\033[{colours[status]}m{label}\033[0m"
     print(f"{label} {message}", file=file, flush=flush)
 
 
@@ -79,7 +79,7 @@ class ContentLinks(HTMLParser):
             self.depth -= 1
 
 
-def rendered_pages(paths, *, include_unpublished=False):
+def rendered_pages(paths, *, include_unpublished=False, linkify=True):
     try:
         result = subprocess.run(
             ["hugo", "list", "all"], cwd=ROOT, text=True, capture_output=True, check=True
@@ -90,6 +90,7 @@ def rendered_pages(paths, *, include_unpublished=False):
                 command.extend(["--buildDrafts", "--buildFuture", "--buildExpired"])
             subprocess.run(
                 command, cwd=ROOT, text=True, capture_output=True, check=True,
+                env=None if linkify else {**os.environ, "HUGO_MARKUP_GOLDMARK_EXTENSIONS_LINKIFY": "false"},
             )
             for row in csv.DictReader(result.stdout.splitlines()):
                 path = row["path"]

@@ -25,13 +25,13 @@ This was not the first module that I had written for the Forge but it was the fi
 
 ## Beaker ##
 
-The purpose of Beaker is to allow you to write acceptance tests for your modules, that is to write some manifests that use your module and test them out on a virtual machine. Some of you may remember [rspec-system-puppet](https://github.com/puppetlabs/rspec-system-puppet) was previously used to accomplish this, well PuppetLabs has since deprecated that in favour of Beaker but the premise is very much the same.
+The purpose of Beaker is to allow you to write acceptance tests for your modules, that is to write some manifests that use your module and test them out on a virtual machine. Some of you may remember [rspec-system-puppet](https://web.archive.org/web/20180611035244/https://github.com/puppetlabs/rspec-system-puppet) was previously used to accomplish this, well PuppetLabs has since deprecated that in favour of Beaker but the premise is very much the same.
 
 Using rspec-puppet for unit testing your manifests really only goes so far. If you're just using the standard Puppet resources then it pretty safe to assume that it does what it says on the tin (I mean PuppetLabs really test their stuff!) but as soon as you start doing things that are a little more complex, using exec statements, custom facts, custom functions or targeting multiple operating systems then you're really going to want to make sure that once the catalogues compile that they are doing what they are meant to be doing and this is where your acceptance test suite will come in.
 
 With Beaker you can spin up a virtual machine, install modules, apply a manifest and then test what really happened.
 
-Beaker works with many different hypervisor technologies but most people will be using [Vagrant](http://www.vagrantup.com/) so that is what I will cover here.
+Beaker works with many different hypervisor technologies but most people will be using [Vagrant](https://developer.hashicorp.com/vagrant) so that is what I will cover here.
 
 ### Configuring Beaker ###
 

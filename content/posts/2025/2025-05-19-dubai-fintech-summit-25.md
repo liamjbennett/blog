@@ -70,7 +70,7 @@ Here is what came up:
 
 #### AI 
 
-* Like every talk or event since 2023, AI was going to be a big conversation point. On this panel we discussed the use-cases for FinTech and InsurTech (like fraud detection and claims management) as well as the importance of sovereignty. UAE is unique in this regard, in that they are making real progress in AI sovereignty with the [Institute of Foundation Models](https://ifm.mbzuai.ac.ae/) and new models like [Falcon 3](https://falconllm.tii.ae/) based directly in the UAE. I feel like other countries around the world should be looking at this and perhaps speed up their own progress.
+* Like every talk or event since 2023, AI was going to be a big conversation point. On this panel we discussed the use-cases for FinTech and InsurTech (like fraud detection and claims management) as well as the importance of sovereignty. UAE is unique in this regard, in that they are making real progress in AI sovereignty with the [Institute of Foundation Models](https://ifm.ai) and new models like [Falcon 3](https://falconllm.tii.ae/) based directly in the UAE. I feel like other countries around the world should be looking at this and perhaps speed up their own progress.
 * AI ethics and compliance, was another important topic mentioned. There was a lot of be said on this and certainly this could have been a panel on it's own, but I feel like there is certainly a lot of be done in terms of the speed of laws keeping up with the pace of AI development. The EU is making a lot of progress but perhaps the unique legal framework of the UAE may have some advantages here too.
 
 ## Dubai

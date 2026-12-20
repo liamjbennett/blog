@@ -18,7 +18,7 @@ This is one of those posts that I have been meaning to write for while. Over the
 
 ## The history
 
-Like most engineers of my age, when I started, keeping up to date on tech meant a daily browse of [slashdot](https://slashdot.org/) however that soon became [hackernews](https://news.ycombinator.com/), [reddit](https://www.reddit.com/) and [twitter](http://twitter.com/) which poured more and more news and updates into my life. I quickly started using RSS feeds and Google Reader (Rest in Peace) to pull all of this together, in addition to many of the more popular tech news sites being referenced and linked to. This was ok but it was still limited, and still required a lot of context switching between the sites that supported RSS and those that didn't.
+Like most engineers of my age, when I started, keeping up to date on tech meant a daily browse of [slashdot](https://slashdot.org/) however that soon became [hackernews](https://news.ycombinator.com/), [reddit](https://www.reddit.com/) and [twitter](https://twitter.com/) which poured more and more news and updates into my life. I quickly started using RSS feeds and Google Reader (Rest in Peace) to pull all of this together, in addition to many of the more popular tech news sites being referenced and linked to. This was ok but it was still limited, and still required a lot of context switching between the sites that supported RSS and those that didn't.
 
 My routine was simple - daily check on feeds, bookmark interesting material for later and spend an hour (or two) on the weekend with a tea and laptop screen.
 
