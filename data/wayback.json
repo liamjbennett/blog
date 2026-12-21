@@ -676,6 +676,11 @@
     }
   },
   "2024-09-07": {
+    "https://www.theguardian.com/guardian-live-events/article/2024/jul/08/in-conversation-with-tim-minchin-live-in-london-and-online": {
+      "manually_checked": "2026-12-21",
+      "timestamp": "20240715043554",
+      "url": "https://web.archive.org/web/20240715043554/https://www.theguardian.com/guardian-live-events/article/2024/jul/08/in-conversation-with-tim-minchin-live-in-london-and-online"
+    },
     "https://www.imdb.com/title/tt12327578/": {
       "closest_to_post_date": true,
       "timestamp": "20240906102509",
@@ -851,6 +856,11 @@
     }
   },
   "2024-12-07": {
+    "https://www.imdb.com/title/tt23541316/": {
+      "closest_to_post_date": true,
+      "timestamp": "20241127060544",
+      "url": "https://web.archive.org/web/20241127060544/https://www.imdb.com/title/tt23541316/"
+    },
     "https://www.itv.com/watch/joan/10a3918": {
       "closest_to_post_date": true,
       "timestamp": "20241208185405",
@@ -915,6 +925,11 @@
       "closest_to_post_date": true,
       "timestamp": "20250111122756",
       "url": "https://web.archive.org/web/20250111122756/https://todoist.com/"
+    },
+    "https://www.imdb.com/title/tt30135004/": {
+      "closest_to_post_date": true,
+      "timestamp": "20250119061901",
+      "url": "https://web.archive.org/web/20250119061901/https://www.imdb.com/title/tt30135004/"
     },
     "https://www.itv.com/watch/playing-nice/10a4723": {
       "closest_to_post_date": true,
@@ -1136,6 +1151,11 @@
       "closest_to_post_date": true,
       "timestamp": "20250219142804",
       "url": "https://web.archive.org/web/20250219142804/https://www.imdb.com/title/tt31122777/"
+    },
+    "https://www.theguardian.com/lifeandstyle/2023/nov/27/the-buddy-boost-how-accountability-partners-make-you-healthy-happy-and-more-successful": {
+      "manually_checked": "2026-12-20",
+      "timestamp": "20251203070712",
+      "url": "https://web.archive.org/web/20251203070712/https://www.theguardian.com/lifeandstyle/2023/nov/27/the-buddy-boost-how-accountability-partners-make-you-healthy-happy-and-more-successful"
     }
   },
   "2025-04-19": {
@@ -1260,6 +1280,11 @@
       "closest_to_post_date": true,
       "timestamp": "20250505113901",
       "url": "https://web.archive.org/web/20250505113901/https://falconllm.tii.ae/"
+    },
+    "https://ifm.ai": {
+      "closest_to_post_date": true,
+      "timestamp": "20251209165508",
+      "url": "https://web.archive.org/web/20251209165508/https://ifm.ai/"
     },
     "https://ifm.mbzuai.ac.ae/": {
       "closest_to_post_date": true,

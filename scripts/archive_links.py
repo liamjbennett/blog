@@ -7,8 +7,13 @@ used by the Markdown link render hook. Warnings identify links that need manual
 attention; network errors cause a nonzero exit. Confirmed matches are saved
 as they are found, so a stopped run can be resumed with the same command.
 The closest available capture to the post date is used regardless of its age.
+Existing Wayback links are accepted as valid alternatives and silently skipped.
 URLs listed in data/wayback-skip.json are skipped without an archive lookup;
 remove an entry from that file to retry it.
+data/wayback-manual.json maps original URLs to a verified Wayback "url" and a
+"last_checked" date (YYYY-MM-DD). These captures bypass lookup for 60 days.
+Expired entries warn for manual review instead of attempting another lookup;
+renew last_checked after verification. Expired manually cached references are removed.
 Status labels are coloured on terminals unless NO_COLOR is set.
 """
 
@@ -30,6 +35,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data" / "wayback.json"
 SKIP_FILE = ROOT / "data" / "wayback-skip.json"
+MANUAL_FILE = ROOT / "data" / "wayback-manual.json"
 USER_AGENT = "liamjbennett-blog-archive-maintenance/1.0"
 WAYBACK_HOST = "web.archive.org"
 STATUS_COLOURS = {"Archived": "32", "Skipped": "36", "Warning": "33", "Error": "31"}
@@ -54,6 +60,42 @@ def validate_timestamp(timestamp):
 
 def is_wayback(url):
     return (urlsplit(url).hostname or "").lower() == WAYBACK_HOST
+
+
+def load_manual_captures(today):
+    if not MANUAL_FILE.exists():
+        return {}
+    data = json.loads(MANUAL_FILE.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise RuntimeError(f"{MANUAL_FILE}: manual captures must map original URLs to records.")
+    captures = {}
+    for original, record in data.items():
+        source = urlsplit(original)
+        if source.scheme not in ("http", "https") or not source.hostname or source.fragment:
+            raise RuntimeError(f"{MANUAL_FILE}: invalid original URL: {original}")
+        if not isinstance(record, dict):
+            raise RuntimeError(f"{MANUAL_FILE}: invalid manual capture for {original}.")
+        capture_url, checked = record.get("url"), record.get("last_checked")
+        if not isinstance(capture_url, str) or not isinstance(checked, str):
+            raise RuntimeError(f"{MANUAL_FILE}: {original} requires url and last_checked.")
+        parts = urlsplit(capture_url)
+        segments = parts.path.split("/", 3)
+        if (parts.scheme not in ("http", "https") or not is_wayback(capture_url)
+                or len(segments) != 4 or segments[1] != "web"):
+            raise RuntimeError(f"{MANUAL_FILE}: invalid Wayback URL for {original}.")
+        validate_timestamp(segments[2])
+        target = segments[3] + (f"?{parts.query}" if parts.query else "")
+        if target != original:
+            raise RuntimeError(f"{MANUAL_FILE}: Wayback capture does not match {original}.")
+        try:
+            checked_date = date.fromisoformat(checked)
+        except ValueError as error:
+            raise RuntimeError(f"{MANUAL_FILE}: invalid last_checked for {original}: {checked}") from error
+        if checked_date.isoformat() != checked or checked_date > today:
+            raise RuntimeError(f"{MANUAL_FILE}: last_checked must be YYYY-MM-DD and not in the future.")
+        captures[original] = {"timestamp": segments[2], "url": capture_url.replace("http://", "https://", 1),
+                              "last_checked": checked_date}
+    return captures
 
 
 class ContentLinks(HTMLParser):
@@ -240,6 +282,8 @@ def main():
     parser.add_argument("paths", nargs="*", help="Limit to specific published content paths")
     args = parser.parse_args()
     try:
+        today = date.today()
+        manual = load_manual_captures(today)
         data = json.loads(DATA_FILE.read_text(encoding="utf-8")) if DATA_FILE.exists() else {}
         if not isinstance(data, dict):
             raise RuntimeError("Wayback data must be a JSON object.")
@@ -256,12 +300,33 @@ def main():
             if host == "www.liamjbennett.me":
                 continue
             if is_wayback(url):
-                print_status("Warning", f"{path}: existing Wayback link needs manual review: {url}", file=sys.stderr)
                 continue
             if not rendered_by_hook:
                 print_status("Warning", f"{path}: link bypasses the Markdown render hook: {url}", file=sys.stderr)
                 continue
             existing = data.get(post_date.isoformat(), {}).get(url)
+            override = manual.get(urldefrag(url).url)
+            if override:
+                checked = override["last_checked"]
+                if (today - checked).days >= 60:
+                    if existing and "manually_checked" in existing:
+                        del data[post_date.isoformat()][url]
+                        write_data(data)
+                    print_status("Warning", f"{path}: {url}: manual archive capture last checked {checked}; "
+                                 f"verification is due after 60 days. Update {MANUAL_FILE.name}.",
+                                 file=sys.stderr, flush=True)
+                    continue
+                capture_url = override["url"]
+                if urlsplit(url).fragment:
+                    capture_url = urldefrag(capture_url).url + "#" + urlsplit(url).fragment
+                snapshot = {"timestamp": override["timestamp"], "url": capture_url,
+                            "manually_checked": checked.isoformat()}
+                if existing != snapshot:
+                    data.setdefault(post_date.isoformat(), {})[url] = snapshot
+                    write_data(data)
+                    print_status("Archived", f"{path}: {url}: manually checked {checked}",
+                                 file=sys.stdout, flush=True)
+                continue
             if existing:
                 validate_timestamp(existing["timestamp"])
                 if existing.get("closest_to_post_date") is True:

@@ -5,7 +5,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from urllib.error import HTTPError
 from unittest.mock import patch
@@ -20,6 +20,121 @@ class TerminalOutput(io.StringIO):
 
 
 class ArchiveLinksTests(unittest.TestCase):
+    def test_existing_wayback_links_are_silently_accepted_without_lookup(self):
+        url = "https://web.archive.org/web/20250207185644/https://dearevanhansen.com/"
+        output, errors = io.StringIO(), io.StringIO()
+        with (
+            tempfile.TemporaryDirectory() as directory,
+            patch.object(sys, "argv", ["archive_links.py"]),
+            patch.object(archive, "DATA_FILE", Path(directory) / "wayback.json"),
+            patch.object(archive, "published_links", return_value=[
+                ("post.md", date(2025, 2, 8), url, True),
+                ("raw.md", date(2025, 2, 8), url + "#section", False),
+            ]),
+            patch.object(archive, "request_json") as lookup,
+            patch.object(archive, "request_capture") as capture,
+            contextlib.redirect_stdout(output),
+            contextlib.redirect_stderr(errors),
+        ):
+            self.assertEqual(archive.main(), 0)
+            lookup.assert_not_called()
+            capture.assert_not_called()
+            self.assertFalse(archive.DATA_FILE.exists())
+        self.assertEqual(output.getvalue(), "")
+        self.assertEqual(errors.getvalue(), "")
+
+    def test_manual_capture_overrides_cached_lookup_and_preserves_fragment(self):
+        url = "https://example.test/page?one=1&two=2"
+        capture_url = "https://web.archive.org/web/20251203070712/" + url
+        checked = date.today() - timedelta(days=59)
+        with tempfile.TemporaryDirectory() as directory:
+            manual_file = Path(directory) / "wayback-manual.json"
+            manual_file.write_text(json.dumps({url: {"url": capture_url, "last_checked": checked.isoformat()}}))
+            data_file = Path(directory) / "wayback.json"
+            data_file.write_text(json.dumps({"2024-01-15": {url + "#section": {
+                "url": "https://web.archive.org/web/20200101000000/" + url,
+                "timestamp": "20200101000000", "closest_to_post_date": True,
+            }}}))
+            output = io.StringIO()
+            with (
+                patch.object(sys, "argv", ["archive_links.py"]),
+                patch.object(archive, "MANUAL_FILE", manual_file),
+                patch.object(archive, "DATA_FILE", data_file),
+                patch.object(archive, "published_links", return_value=[
+                    ("post.md", date(2024, 1, 15), url + "#section", True),
+                ]),
+                patch.object(archive, "find_snapshot") as find,
+                patch.object(archive, "request_capture") as capture,
+                contextlib.redirect_stdout(output),
+                contextlib.redirect_stderr(io.StringIO()),
+            ):
+                self.assertEqual(archive.main(), 0)
+                self.assertEqual(archive.main(), 0)
+            find.assert_not_called()
+            capture.assert_not_called()
+            self.assertEqual(json.loads(data_file.read_text())["2024-01-15"][url + "#section"], {
+                "url": capture_url + "#section", "timestamp": "20251203070712",
+                "manually_checked": checked.isoformat(),
+            })
+            self.assertEqual(output.getvalue().count("Archived:"), 1)
+
+    def test_expired_manual_capture_warns_and_removes_manual_cache_without_lookup(self):
+        url = "https://example.test/page"
+        capture_url = "https://web.archive.org/web/20251203070712/" + url
+        checked = date.today() - timedelta(days=60)
+        with tempfile.TemporaryDirectory() as directory:
+            manual_file = Path(directory) / "wayback-manual.json"
+            manual_file.write_text(json.dumps({url: {"url": capture_url, "last_checked": checked.isoformat()}}))
+            data_file = Path(directory) / "wayback.json"
+            data_file.write_text(json.dumps({"2024-01-15": {url: {
+                "url": capture_url, "timestamp": "20251203070712",
+                "manually_checked": checked.isoformat(), "closest_to_post_date": True,
+            }}}))
+            errors = io.StringIO()
+            with (
+                patch.object(sys, "argv", ["archive_links.py"]),
+                patch.object(archive, "MANUAL_FILE", manual_file),
+                patch.object(archive, "DATA_FILE", data_file),
+                patch.object(archive, "published_links", return_value=[
+                    ("post.md", date(2024, 1, 15), url, True),
+                ]),
+                patch.object(archive, "find_snapshot") as find,
+                patch.object(archive, "request_capture") as capture,
+                contextlib.redirect_stdout(io.StringIO()),
+                contextlib.redirect_stderr(errors),
+            ):
+                self.assertEqual(archive.main(), 0)
+            find.assert_not_called()
+            capture.assert_not_called()
+            self.assertEqual(json.loads(data_file.read_text()), {"2024-01-15": {}})
+            self.assertIn(f"Warning: post.md: {url}: manual archive capture last checked {checked}", errors.getvalue())
+            self.assertIn("verification is due after 60 days", errors.getvalue())
+
+    def test_invalid_manual_capture_entries_fail_before_scanning(self):
+        url = "https://example.test/page"
+        capture_url = "https://web.archive.org/web/20251203070712/" + url
+        for record in (
+            {"url": capture_url, "last_checked": "not-a-date"},
+            {"url": capture_url, "last_checked": (date.today() + timedelta(days=1)).isoformat()},
+            {"url": capture_url.replace("example.test", "other.test"), "last_checked": date.today().isoformat()},
+            {"url": "https://example.test/page", "last_checked": date.today().isoformat()},
+        ):
+            with self.subTest(record=record), tempfile.TemporaryDirectory() as directory:
+                manual_file = Path(directory) / "wayback-manual.json"
+                manual_file.write_text(json.dumps({url: record}))
+                errors = io.StringIO()
+                with (
+                    patch.object(sys, "argv", ["archive_links.py"]),
+                    patch.object(archive, "MANUAL_FILE", manual_file),
+                    patch.object(archive, "published_links") as scan,
+                    contextlib.redirect_stdout(io.StringIO()),
+                    contextlib.redirect_stderr(errors),
+                ):
+                    self.assertEqual(archive.main(), 1)
+                scan.assert_not_called()
+                self.assertIn("Error:", errors.getvalue())
+                self.assertIn("wayback-manual.json", errors.getvalue())
+
     def test_all_domains_use_closest_capture_regardless_of_age(self):
         for timestamp in ("20200116000000", "20281219000000"):
             closest = {"timestamp": timestamp, "url": f"https://web.archive.org/web/{timestamp}/x"}
@@ -283,8 +398,6 @@ class ArchiveLinksTests(unittest.TestCase):
             "\033[32mArchived:\033[0m post.md: https://b.test\n"
         ))
         self.assertEqual(errors.getvalue(), (
-            "\033[33mWarning:\033[0m existing.md: existing Wayback link needs manual review: "
-            "https://web.archive.org/web/1/https://a.test\n"
             "\033[33mWarning:\033[0m raw.md: link bypasses the Markdown render hook: https://raw.test\n"
             "\033[31mError:\033[0m post.md: https://c.test: unavailable\n"
         ))
