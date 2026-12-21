@@ -1,19 +1,20 @@
 ---
 author: "liamjbennett"
-title: "DevLog 01"
+title: "Custom video backgrounds in Microsoft Teams"
 date: "2024-07-27"
 description: "Python script to replace video in Teams"
-series: ["devlog"]
+aliases:
+  - /devlog/2024-07-27-devlog-01/
 ShowToc: false
 ShowBreadCrumbs: false
 thumbnail: "/img/main/profile.jpg"
 ---
 
-First devlog should start with something small. This time it's a bit of a follow on to the blog post I made about my [walking treadmill](http://localhost:1313/posts/2024-05-31-walking-treadmill/). In that post, I mentioned that I use a video background in Microsoft Teams that moves to make it look like I'm walking along. There is a [series of videos](https://walkolution.com/pages/animated-motion-video-backgrounds-for-video-meetings) I've downloaded that provide different scenes - stops me getting bored.
+This is a bit of a follow on to the blog post I made about my [walking treadmill](/posts/2024-05-31-walking-treadmill/). In that post, I mentioned that I use a video background in Microsoft Teams that moves to make it look like I'm walking along. There is a [series of videos](https://walkolution.com/pages/animated-motion-video-backgrounds-for-video-meetings) I've downloaded that provide different scenes - stops me getting bored.
 
 Well, Microsoft Teams doesn't support importing custom videos and will only allow you to use it's built-in video backgrounds. The tick to make it work, was to replace the in-built videos with the custom ones I downloaded keeping the filenames the same the as the in-built ones. 
 
-I did this once and it was fine but it meant I could only have 4 videos but I had downloaded 12, so I wrote a little script to randomize them and stop me getting bored.
+I did this once and it was fine but it meant I could only have 4 videos but I had downloaded 12, so I wrote a little script to randomise them and stop me getting bored.
 
 ```
 import os

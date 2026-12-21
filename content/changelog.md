@@ -15,6 +15,7 @@ categories:
 * Add additional rss feeds for snippets
 
 ## December 2026
+* Moved devlogs into posts and removed the separate devlog feed.
 * Added weeknotes and snippets to the homepage.
 * Added Internet Archive references to published posts and weeknotes where matching captures are available. IMDb links use the closest capture; other links require a capture within one month. Run `python3 scripts/archive_links.py` to update them and report links needing attention; rerun it to resume after a rate limit.
 * Added `python3 scripts/check_dead_links.py` to check links in posts and weeknotes, including drafts, while ignoring archive.org links.
@@ -51,7 +52,7 @@ categories:
  
 ## July 2024
 * Added /links page for all the things I find interesting on my travels.
-* Added [/devlogs](/devlogs) and first post
+* Added devlogs and first post
 * Added RSS feeds for weeknotes and devlogs
 * Added new [/feeds](/feeds) page to show all RSS feeds.
 * Added new [/now](/now) page

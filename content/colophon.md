@@ -26,4 +26,4 @@ I start with a oneliner whenever an idea strikes me, I let it sit there for a fe
 
 There are other pages on this site such as [/links](/links) or [/snippets](/snippets) that are developed in very different way. These are posts that are in th momenent - sharing an interesting bookmark or something I've posted on socail media.
 
-For these posts I use iOS shortcuts and the Working Copy app on my phone. I've shared these shortcuts and the process in a bit more details in [this devlog entry](https://www.liamjbennett.me/devlog/2025-06-06-devlog-02/).
+For these posts I use iOS shortcuts and the Working Copy app on my phone. I've shared these shortcuts and the process in a bit more details in [this post](/posts/2025/2025-06-06-using-shortcuts-to-cross-post/).

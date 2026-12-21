@@ -29,7 +29,6 @@ outputs:
       - RSS
       - AUDIO
       - WEEKNOTES
-      - DEVLOG
 
 outputFormats:
   RSS:
@@ -41,9 +40,6 @@ outputFormats:
   WEEKNOTES:
     mediatype: application/rss
     basename: weeknotes
-  DEVLOG:
-    mediatype: application/rss
-    basename: devlog
 
 params:
     env: production

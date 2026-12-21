@@ -35,7 +35,7 @@ I have also found that writing this way has some of the upsides of social media 
 
 Writing weeknotes certainly isn't perfect, some weeks were much more difficult than others, but I have found now that the original structure I adopted has become a bit limiting and repetitive in a way that I left was limiting my writing. So from week 17 onwards I removed the structure and adopted a slightly more free flowing format similar to how I write these posts. That isn't to say that what I read, what I listen to and the links to things that I am interested in won't be there, they are just not the main focus on the content any more. I have adopted [/links](/links) and [/now](/now) pages to keep that content on the site so now my weeknotes are much more about my main content of what I have don't and my thoughts and ideas for the week.
 
-So, now I have these blogs at [/posts](/posts) for long-form content, [/weeknotes](/weeknotes) for my weekly brain dumps and my next experiment is [/devlog](/devlog) for posts about various little technical projects that I do on the site. I have a few other post type ideas as well.
+So, now I have these blogs at [/posts](/posts) for long-form content, [/weeknotes](/weeknotes) for my weekly brain dumps and my next experiment is a devlog for posts about various little technical projects that I do on the site. I have a few other post type ideas as well.
 
 Overall the theme and the largest lesson I have learnt from weeknotes is that is encourages me to write more, which increases my productivity and my creativity and helps me connect with people about topics I am interested in.
 
