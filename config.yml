@@ -29,6 +29,7 @@ outputs:
       - RSS
       - AUDIO
       - WEEKNOTES
+      - SNIPPETS
 
 outputFormats:
   RSS:
@@ -40,6 +41,9 @@ outputFormats:
   WEEKNOTES:
     mediatype: application/rss
     basename: weeknotes
+  SNIPPETS:
+    mediatype: application/rss
+    baseName: snippets
 
 params:
     env: production

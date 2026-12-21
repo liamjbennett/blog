@@ -12,9 +12,10 @@ categories:
 ---
 
 ## Future
-* Add additional rss feeds for snippets
+* Support audio for posts with voice clone and qwen3-tts.
 
 ## December 2026
+* Added an RSS feed for snippets.
 * Moved devlogs into posts and removed the separate devlog feed.
 * Added weeknotes and snippets to the homepage.
 * Added Internet Archive references to published posts and weeknotes where matching captures are available. IMDb links use the closest capture; other links require a capture within one month. Run `python3 scripts/archive_links.py` to update them and report links needing attention; rerun it to resume after a rate limit.
